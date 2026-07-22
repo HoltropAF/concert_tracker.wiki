@@ -47,7 +47,7 @@ To change them, open `src/lib/data.js` and edit the `SAMPLE_CONCERTS` array. Eac
   type: 'concert',        // 'concert' or 'festival'
   friends: ['Sarah'],
   rating: 5,              // 1-5 (or 1-10 if you change the setting)
-  ticketPrice: 149,
+  tickets: [{ name: 'Ticket', price: 149 }],
   merch: [{ item: 'T-shirt', price: '45' }],
   genre: 'Pop',
   // ... and more optional fields
