@@ -16,6 +16,10 @@ You often don't have to type much at all. Paste a setlist.fm link into the box u
 
 A **festival** works a little differently. It has a name, a start and end date, and a site, but the part that matters is the list of acts. Add each artist you saw, or paste the festival's setlist.fm link to import the line-up in one go. For a multi-day festival you can say which day each act played, and mark your favourites with a heart. The acts are what count: a festival called "Lowlands 2024" never appears in your Artists tab, but every act you list under it does, combined with any other time you saw them.
 
+<p align="center">
+  <img src="images/lineup.png" alt="A festival's Lineup tab, with acts per day and hearts on the favourites" width="230">
+</p>
+
 To change a show later, tap it to open it and then tap **Edit** at the top right. Delete is at the bottom of the edit screen.
 
 ## Finding them again

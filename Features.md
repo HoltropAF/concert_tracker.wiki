@@ -3,6 +3,10 @@ settracker has five tabs along the bottom: Shows, Artists, Songs, Venues and Fri
 <p align="center">
   <img src="images/shows.png" alt="The Shows tab" width="180">
   <img src="images/artists.png" alt="The Artists tab" width="180">
+  <img src="images/songs.png" alt="The Songs tab" width="180">
+</p>
+<p align="center">
+  <img src="images/venues.png" alt="The Venues tab with its map" width="180">
   <img src="images/friends.png" alt="The Friends tab" width="180">
   <img src="images/stats.png" alt="Stats with charts" width="180">
 </p>
