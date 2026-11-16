@@ -1,6 +1,8 @@
-# Personalising your fork
+# Personalising your copy
 
-When you run your own copy, two things still carry the original creator's details: the social links and the demo concerts.
+When you have your own copy, two things still carry the original creator's details: the social links and the demo concerts. You can change both on the GitHub website, without installing anything.
+
+Your copy of the code is in your GitHub account, in the repository Vercel created during setup. To edit a file there, open it, click the pencil icon at the top right, make your change, and click **Commit changes**. Vercel notices and updates your live app within about a minute.
 
 The row of social icons appears twice, at the bottom of the sign-in screen and at the bottom of Settings, and each place has its own list. For the sign-in screen, open `src/components/AuthScreen.jsx` and search for the comment `social links`. You'll find entries like this one:
 
@@ -29,10 +31,4 @@ The demo concerts are what someone sees after tapping **Try the demo**. They liv
 }
 ```
 
-When you're done, save your files and push them to GitHub. Vercel notices and updates the live app within about a minute. If you'd like to see your changes before they go live, [[Local development]] shows how.
-
-```sh
-git add .
-git commit -m "personalise"
-git push
-```
+If you'd like to go further than this, or see your changes before they go live, the [[Developer guide]] shows how.

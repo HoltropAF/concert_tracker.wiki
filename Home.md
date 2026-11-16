@@ -6,8 +6,8 @@ Most people never need more than the app itself. Open [settracker](https://settr
 
 This wiki is for when you want to know more. If you use the app, [[Features]] is a tour of what it can do and [[Using the app]] explains the everyday things, such as adding a festival or importing a setlist. [[Backing up your data]] shows how to keep a copy of your shows, and [[Troubleshooting]] helps when something goes wrong.
 
-settracker is also open source, so you can run your own copy on a free database and free hosting. The [[Setup guide]] walks through that from zero. After that, [[Personalising your fork]] puts your own name and links on it, and [[Keeping your database alive]] stops the free database from going to sleep.
+settracker is also open source, so you can have your own copy on a free database and free hosting. The [[Setup guide]] gets you there in three steps, with no coding. After that, [[Personalising your copy]] puts your own name and links on it, and [[Keeping your database alive]] stops the free database from going to sleep.
 
-And if you want to change the code, [[How it works]] has the system map of where everything runs and lives, and [[Local development]] describes a quick way to try changes on your own computer before they go live.
+And if you want to change the code, [[How it works]] has the system map of where everything runs and lives, and [[Developer guide]] explains how to work on it on your own computer.
 
 Built by [@annuhfloor](https://www.threads.com/@annuhfloor).

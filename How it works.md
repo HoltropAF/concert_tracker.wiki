@@ -32,4 +32,4 @@ The server functions live in `api/`, one file each, with shared helpers in `serv
 
 The two Supabase values the app needs, `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`, are a different kind of key. They are built into the app and visible to anyone, which is safe because Supabase only ever hands out a person's own data. Server keys must never get the `VITE_` prefix, since that would publish them the same way.
 
-If you want to start changing things, [[Local development]] is the next page to read.
+If you want to start changing things, [[Developer guide]] is the next page to read.
