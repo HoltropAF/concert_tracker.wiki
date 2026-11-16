@@ -8,37 +8,7 @@ Where the app runs, where your data is kept, which outside services it talks to,
 
 The app itself runs in your browser. **Supabase** holds your account and your data. **Vercel** serves the app and runs a handful of small server functions. Everything else is an outside service that one of those reaches.
 
-```mermaid
-flowchart LR
-  subgraph Device["Your phone or browser"]
-    App["settracker app<br/>React + Vite, installable PWA"]
-    SW["Service worker<br/>keeps the app opening offline"]
-    Local["On-device storage<br/>library copy, unsent saves,<br/>ticket files, photo cache"]
-  end
-
-  subgraph Supabase
-    Auth["Auth<br/>emailed magic link"]
-    DB["Postgres<br/>concerts, settings"]
-    Photos["Storage<br/>private photos bucket"]
-  end
-
-  subgraph Vercel
-    Site["Static site<br/>the built app"]
-    Api["Serverless functions<br/>7 /api endpoints"]
-  end
-
-  GitHub["GitHub<br/>source, tests on every push"]
-  Direct["Spotify, MusicBrainz,<br/>OpenStreetMap"]
-  ViaApi["setlist.fm, Ticketmaster, SerpAPI,<br/>venue and promoter websites"]
-  Cron["cron-job.org<br/>optional keep-alive ping"]
-
-  App <-->|"sign-in, sync, photos"| Supabase
-  App -->|"loads the app, calls /api"| Vercel
-  App -->|"called straight from the app"| Direct
-  Api --> ViaApi
-  GitHub -->|"deploys on push"| Vercel
-  Cron --> Supabase
-```
+![System map: the settracker app on your device, Supabase, Vercel, GitHub and the outside services each one calls](https://raw.githubusercontent.com/HoltropAF/concert_tracker/main/docs/readme/system-map.png)
 
 ---
 
