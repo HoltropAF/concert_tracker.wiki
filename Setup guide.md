@@ -113,6 +113,8 @@ Vercel puts your app online for free.
 4. Click **Deploy** → wait about 60 seconds
 5. You get a URL like `concert-tracker-xyz.vercel.app` — this is your app!
 
+> **Optional extras.** Setlist import, venue lookup and artist photo search each need their own key, added here in the same way (`SETLISTFM_API_KEY`, `TICKETMASTER_API_KEY`, `SERPAPI_API_KEY`). The app works without them. See [[How it works]] for what each one unlocks.
+
 ---
 
 ## Step 7 — Finish Supabase auth setup
@@ -152,3 +154,4 @@ The app opens fullscreen like a native app.
 - [[Personalising your fork]] — update the social links to your own profiles
 - [[Keeping your database alive]] — prevent Supabase from sleeping
 - [[Backing up your data]] — export your concerts regularly
+- [[How it works]] — where everything lives, and the optional keys for setlist, venue and photo search

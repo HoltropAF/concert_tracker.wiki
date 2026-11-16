@@ -2,6 +2,8 @@
 
 Your concerts live in Supabase — but it's good practice to keep a local backup too.
 
+> **Ticket files are different.** PDFs and images you attach as tickets are stored only on the device you added them on. They are not in Supabase and not in an export, so keep the originals. [[How it works]] has the full list of what is stored where.
+
 ---
 
 ## Exporting

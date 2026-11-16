@@ -67,6 +67,27 @@ This can happen if a concert has an invalid rating value (e.g. from an old impor
 
 ---
 
+## A ticket I added isn't on my other device
+
+Ticket files are stored only on the device you added them on. They don't sync through Supabase.
+
+**Fix:** Add the file again on the other device. See [[How it works]] for what is stored where.
+
+---
+
+## Setlist import, venue lookup or artist photo search doesn't work
+
+Each of these goes through a server function that needs its own key in Vercel.
+
+**Fix:**
+1. Vercel → your project → **Settings → Environment Variables**
+2. Add the missing key: `SETLISTFM_API_KEY`, `TICKETMASTER_API_KEY` or `SERPAPI_API_KEY` (no `VITE_` prefix)
+3. Go to **Deployments** → **Redeploy**
+
+See [[How it works]] for which feature uses which key.
+
+---
+
 ## I lost my data
 
 If your Supabase project was deleted (not just paused), data can't be recovered from there. This is why regular exports are important.

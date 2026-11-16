@@ -68,7 +68,7 @@ The form itself opens with just the essentials (artist, date, venue) and tucks s
 
 ## Other
 
-- Works offline once loaded, installable as a PWA (add to home screen)
+- Works offline once loaded, installable as a PWA (add to home screen) -- changes made offline are sent when you're back online (see [[How it works]])
 - Android back button navigates within the app instead of closing it
 - Guest mode -- try the app with sample concerts, no account needed
 - "Database is napping" screen if Supabase is paused, with a direct restore link

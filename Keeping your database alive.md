@@ -2,6 +2,8 @@
 
 Supabase free tier **pauses projects after 7 days of no activity**. Your data is never deleted — the project just sleeps to save resources.
 
+Supabase is the one place your shows, settings and photos are kept long term (see [[How it works]]), so while it sleeps the app can only show the copy already on your device.
+
 ---
 
 ## If the app shows "database is napping"
