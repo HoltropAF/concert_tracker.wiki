@@ -1,5 +1,3 @@
-# Personalising your copy
-
 When you have your own copy, two things still carry the original creator's details: the social links and the demo concerts. You can change both on the GitHub website, without installing anything.
 
 Your copy of the code is in your GitHub account, in the repository Vercel created during setup. To edit a file there, open it, click the pencil icon at the top right, make your change, and click **Commit changes**. Vercel notices and updates your live app within about a minute.

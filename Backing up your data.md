@@ -1,5 +1,3 @@
-# Backing up your data
-
 Your shows are stored online, so losing your phone doesn't lose your log. It's still worth keeping a copy of your own, especially before a big import or before trying something new.
 
 To make a backup, go to **Settings**, scroll to **Data** and tap **Export as JSON**. A file downloads to your device. Put it somewhere safe, like Google Drive or iCloud, and do it again every few months or after adding a lot of shows. To put a backup back, choose **Select JSON file** under "Restore from backup" in the same place and pick the file you exported.

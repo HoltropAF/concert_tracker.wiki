@@ -1,5 +1,3 @@
-# Keeping your database alive
-
 This page only matters if you run your own copy of settracker.
 
 A free Supabase project goes to sleep after seven days without activity. Nothing is deleted. But Supabase is the one place your shows, settings and photos are kept, so while it sleeps the app can only show the copy that is already on your device, along with a "database is napping" screen.

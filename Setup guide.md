@@ -1,5 +1,3 @@
-# Setup guide
-
 You don't need this page to use settracker. Anyone can sign in to the [shared app](https://settracker-theta.vercel.app/) with an email address and start logging shows.
 
 This guide is for having your own copy, with your own database and your own web address. It takes about twenty minutes, costs nothing, and involves no coding: you click through three websites and copy two values from one to the other. You'll need a free **GitHub** account, which you can then also use to sign in to the other two, Supabase and Vercel.

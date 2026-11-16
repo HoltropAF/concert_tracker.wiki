@@ -1,5 +1,3 @@
-# Troubleshooting
-
 The first half of this page is for everyone. The second half only applies if you run your own copy. If your problem isn't here, open an issue at [github.com/HoltropAF/concert_tracker/issues](https://github.com/HoltropAF/concert_tracker/issues) and describe what happened.
 
 ## Using the app

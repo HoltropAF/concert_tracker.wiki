@@ -1,8 +1,6 @@
-# How it works
-
 This page explains where settracker runs, where your data is kept, and how the code is laid out. It's useful if you want to change something in your own copy, or if you're simply curious where your concerts actually are.
 
-![System map: the settracker app on your device, Supabase, Vercel, GitHub and the outside services each one calls](https://raw.githubusercontent.com/HoltropAF/concert_tracker/main/docs/readme/system-map.png)
+![System map: the settracker app on your device, Supabase, Vercel, GitHub and the outside services each one calls](images/system-map.png)
 
 The app itself runs on your phone or in your browser. It is a web app that installs like a normal app and keeps a copy of your shows on the device, which is why it opens and works without a connection. **Supabase** is the home of your account and your data: it handles sign-in by emailing you a link, stores your shows and settings in a database, and keeps your photos in private storage. **Vercel** serves the app to your device and runs a handful of small server functions. Those do the things a phone shouldn't do itself: they hold the keys for outside services, and they read websites such as setlist.fm, Ticketmaster and venue agendas on the app's behalf. A few services are simple enough that the app talks to them directly: Spotify, MusicBrainz and OpenStreetMap. The code lives on GitHub, where every push runs the tests and Vercel publishes the new version.
 

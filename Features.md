@@ -1,6 +1,11 @@
-# Features
-
 settracker has five tabs along the bottom: Shows, Artists, Songs, Venues and Friends. Stats sit behind the small chart icon at the top left, and Settings behind the **⋯** at the top right. This page is a tour of all of them; for step-by-step instructions, see [[Using the app]].
+
+<p align="center">
+  <img src="images/shows.png" alt="The Shows tab" width="180">
+  <img src="images/artists.png" alt="The Artists tab" width="180">
+  <img src="images/friends.png" alt="The Friends tab" width="180">
+  <img src="images/stats.png" alt="Stats with charts" width="180">
+</p>
 
 **Shows** is the heart of the app: one list with everything you've been to, everything you have tickets for, and everything you'd still like to see. You can search it, sort it by date, rating or price, and filter it by year, type, friend, venue, genre or country. There is a compact view for when the list gets long, and a calendar view for when you think in dates. A show can be a concert, a festival or a livestream, and it holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes. Shows you only hope to go to are saved as **Want to go**. They skip everything that doesn't exist yet, like a rating or a setlist, and turn into a normal show once you have a ticket.
 

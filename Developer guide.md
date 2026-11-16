@@ -1,5 +1,3 @@
-# Developer guide
-
 This page is for people who want to change the code, whether to tweak their own copy or to help improve settracker. If you only want the app running, the [[Setup guide]] is all you need.
 
 The simplest way to make a change is to edit a file on GitHub and wait a minute for Vercel to update the live app. That works for a one-line fix, but it is slow for anything more, and every mistake goes straight to the app you use. Running the app on your own computer lets you see each change the moment you save, before anything goes live.
