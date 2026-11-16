@@ -38,6 +38,12 @@ Go to **Settings → Data → Export as CSV**.
 
 ---
 
+## Importing from a spreadsheet
+
+If your concert history is in Excel or Google Sheets, go to **Settings → Data → Import from file**. Download the template first so the column names match.
+
+---
+
 ## Tip
 
 Export before making big changes (like importing new data or clearing everything), just in case.

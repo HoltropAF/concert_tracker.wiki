@@ -2,6 +2,8 @@
 
 The app has five tabs at the bottom: **Shows, Artists, Songs, Venues, Friends**. Stats live behind a small icon at the top-left of the header, and Settings behind the **⋯** icon at the top-right — both are reachable from any tab.
 
+For step-by-step instructions, see [[Using the app]].
+
 ## Logging a show
 
 Tap the **+** button (top right of the Shows list) to start. It walks you through three quick questions instead of one long form:
