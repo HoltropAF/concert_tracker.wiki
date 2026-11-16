@@ -1,86 +1,55 @@
 # How it works
 
-Where the app runs, where your data is kept, which outside services it talks to, and how the code is laid out. Useful if you want to change something in your fork, or just want to know where your concerts actually are.
-
----
-
-## The big picture
-
-The app itself runs in your browser. **Supabase** holds your account and your data. **Vercel** serves the app and runs a handful of small server functions. Everything else is an outside service that one of those reaches.
+This page explains where settracker runs, where your data is kept, and how the code is laid out. It's useful if you want to change something in your own copy, or if you're simply curious where your concerts actually are.
 
 ![System map: the settracker app on your device, Supabase, Vercel, GitHub and the outside services each one calls](https://raw.githubusercontent.com/HoltropAF/concert_tracker/main/docs/readme/system-map.png)
 
----
+## The three parts
 
-## Where each kind of data lives
+The app itself runs on your phone or in your browser. It is a web app that installs like a normal app and keeps a copy of your shows on the device, which is why it opens and works without a connection.
 
-| Data | Kept in | Good to know |
+**Supabase** is the home of your account and your data. It handles sign-in by emailing you a link, stores your shows and settings in a database, and keeps your photos in private storage.
+
+**Vercel** serves the app to your device and runs a handful of small server functions. Those functions do the things a phone shouldn't do itself: they hold the keys for outside services, and they read websites such as setlist.fm, Ticketmaster and venue agendas on the app's behalf. A few services are simple enough that the app talks to them directly: Spotify, MusicBrainz and OpenStreetMap.
+
+The code lives on GitHub. Every push runs the tests, and Vercel publishes the new version.
+
+## Where your data lives
+
+Each show is stored in Supabase as a single record holding everything about that night: the setlist, support acts, friends, costs and notes. Your settings are one more record. There are no separate lists of artists, venues, friends or songs anywhere. The app works those out from your shows every time it draws a screen, which is why fixing a misspelled artist in one show immediately fixes the Artists tab too.
+
+Photos are shrunk before upload and stored in a private folder that only your account can open. Every read and write in Supabase is limited to the signed-in person's own data, so one user can never see another's log.
+
+Two things never leave your device. Ticket files, the PDFs and images you attach as tickets, are stored only where you added them. And if you use the demo without signing in, everything you do stays in that one browser.
+
+For keeping your own copy of all this, see [[Backing up your data]].
+
+## What happens when you save
+
+When you edit a show, the app first writes the change to your device and updates the screen, so it feels instant and works offline. As soon as there is a connection it sends the change to Supabase. It sends only the fields you touched, and it checks that the show hasn't been changed from another device in the meantime; if it has, it fetches the latest version and applies your change on top. Changes made offline simply wait on the device until you're back online.
+
+## The server functions
+
+Each file in the `api/` folder is one function. The three keys are optional and are set in Vercel, never in the app itself. Without a key, the feature that needs it stops working and the rest of the app carries on.
+
+| Function | What it does | Key |
 |---|---|---|
-| Shows | Supabase table `concerts`, one row per show | The whole show is one JSON blob: setlist, support acts, friends, merch, notes. A copy sits on your device so the app works offline. |
-| Settings | Supabase table `settings`, one row per user | Also one JSON blob: tag lists, saved venues, friend groups, display choices. |
-| Artists, venues, friends, songs | Nowhere of their own | There are no tables for these. The app works them out from the text inside your shows each time it draws a screen. |
-| Photos | Supabase Storage, private `photos` bucket | Resized to 1280px before upload, stored under your user id, shown through temporary signed links. |
-| Ticket files | On the device only | Not synced to Supabase, so a ticket added on your phone is not on your laptop. |
-| Guest mode data | The browser's `localStorage` | Used when nobody is signed in. Stays in that one browser. |
-| Unsent changes | On the device | Edits made offline wait here and are sent when the connection returns. |
+| `/api/setlist` | Searches setlist.fm and imports a setlist | `SETLISTFM_API_KEY` |
+| `/api/festival` | Reads a festival's line-up from setlist.fm | none |
+| `/api/upcoming` | Finds upcoming shows on Ticketmaster and Mojo | `TICKETMASTER_API_KEY`, optional |
+| `/api/venues` | Looks up a venue by name and city | `TICKETMASTER_API_KEY` |
+| `/api/show-times` | Finds door and stage times for a show | `TICKETMASTER_API_KEY`, optional |
+| `/api/venue-updates` | Checks a venue's website for an artist you're waiting on | none |
+| `/api/artist-images` | Searches for an artist photo | `SERPAPI_API_KEY` |
 
-Row-level security in Supabase limits every read and write to the signed-in user's own rows. That is why the Supabase URL and anon key can safely be built into the app.
-
-See [[Backing up your data]] for getting a copy out, and [[Keeping your database alive]] for the free-plan pause.
-
----
-
-## How a saved change travels
-
-1. You edit a show. The app works out which fields changed, not the whole show.
-2. That change is written to the device first, and the screen updates straight away.
-3. When there is a connection, the app reads the current row from Supabase and applies only the changed fields to it.
-4. It writes the row back only if nothing else changed it in the meantime. If another device got there first, it re-reads and tries again, up to three times.
-5. Once Supabase confirms, the change is removed from the waiting list on the device.
-
----
-
-## The server functions on Vercel
-
-Each file in `api/` becomes one web address. They exist so API keys stay off the phone, and so the app can read websites that would refuse a browser.
-
-| Endpoint | What it is for | Reaches | Key needed |
-|---|---|---|---|
-| `/api/setlist` | Search for a concert, import a setlist by link or by artist and date | setlist.fm | `SETLISTFM_API_KEY` |
-| `/api/festival` | Read a festival page to import its line-up | setlist.fm | none |
-| `/api/upcoming` | Find upcoming shows | Ticketmaster, Mojo | `TICKETMASTER_API_KEY` (optional) |
-| `/api/venues` | Look up a venue by name and city | Ticketmaster | `TICKETMASTER_API_KEY` |
-| `/api/show-times` | Find door and stage times for a show | Ticketmaster, Mojo, venue websites | `TICKETMASTER_API_KEY` (optional) |
-| `/api/venue-updates` | Check a venue's own website for an artist you are waiting on | The venue's website | none |
-| `/api/artist-images` | Search for an artist photo and import the chosen one | SerpAPI | `SERPAPI_API_KEY` |
-
-### Keys and where they go
-
-| Key | Set in | Needed for |
-|---|---|---|
-| `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` | Vercel and your local `.env` | The app itself. Public by design. |
-| `SETLISTFM_API_KEY` | Vercel only | Setlist search and import |
-| `TICKETMASTER_API_KEY` | Vercel only | Venue lookup; better results for upcoming shows and show times |
-| `SERPAPI_API_KEY` | Vercel only | Artist photo search |
-| Spotify client ID | Settings, inside the app | Linking songs and making playlists. No secret is needed. |
-
-The three server keys are optional. Without one, that feature stops and the rest of the app carries on. Never give them a `VITE_` prefix: anything starting with `VITE_` is built into the app and visible to everyone.
-
----
+The two Supabase values the app needs, `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`, are a different kind of key. They are built into the app and visible to anyone, which is safe because Supabase only ever hands out a person's own data. Server keys must never get the `VITE_` prefix, since that would publish them the same way.
 
 ## How the code is organised
 
-| Path | What is in it |
-|---|---|
-| `src/main.jsx`, `src/App.jsx` | Start-up. Decides between the sign-in screen, guest mode and the app, and hands the data down. |
-| `src/components/ConcertTracker.jsx` | Most of the app in one large file: shows list and calendar, show detail and editor, artists, songs, venues, friends, stats, photo wall and settings. |
-| `src/components/` | Smaller pieces pulled out on their own: Spotify matching, ticket files, venue map, wishlist updates, sign-in screen, welcome flow. |
-| `src/hooks/` | `useSupabase.js` is the only place that reads and writes user data. `useOfflineLibrary.js` handles the device copy and the waiting list. |
-| `src/lib/` | Plain logic with no screen attached: setlist rows, show times, calendar export, backup, photos, Spotify login. Most files have a test file beside them. |
-| `api/` | The seven Vercel functions listed above. |
-| `server/` | Helpers the functions share: the Ticketmaster client, and readers for Mojo, Ziggo Dome, AFAS Live and other venue websites. |
-| `scripts/test.mjs` | Runs the tests. `npm run build` runs them first, so a failing test stops a deploy. |
-| `supabase-schema.sql` | The two tables, the photos bucket and the access rules. Run once when setting up a new Supabase project. |
-| `public/`, `docs/` | Icons, the changelog and the setup page; plans and audits. |
+Almost everything you see on screen is in one large file, `src/components/ConcertTracker.jsx`: the tabs, the show editor, the stats and the settings. Smaller pieces that were split off sit next to it in `src/components/`, such as the sign-in screen, the venue map and the Spotify matcher. `src/App.jsx` is the front door that decides whether to show sign-in, the demo or your log.
 
-Changing how a screen looks almost always means working in `ConcertTracker.jsx`. See [[Personalising your fork]] for the most common edits.
+All reading and writing of your data goes through `src/hooks/useSupabase.js`, with `useOfflineLibrary.js` looking after the copy on your device. The `src/lib/` folder holds logic that has no screen of its own, like setlist handling, backups and photos, and most of it comes with tests.
+
+On the server side, `api/` holds the functions from the table above and `server/` the helpers they share. `supabase-schema.sql` describes the database and is run once when you set up your own copy.
+
+If you want to start changing things, [[Local development]] is the next page to read.

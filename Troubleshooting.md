@@ -1,185 +1,71 @@
 # Troubleshooting
 
----
+The first half of this page is for everyone. The second half only applies if you run your own copy.
 
-## "Failed to fetch" on login
+## Using the app
 
-Your Supabase URL must end in `.co` — not `.com`. Double-check the `VITE_SUPABASE_URL` value in Vercel's environment variables.
+### The sign-in email never arrived
 
-**Fix:**
-1. Vercel → your project → **Settings → Environment Variables**
-2. Make sure the URL ends in `.supabase.co`
-3. Go to **Deployments** → **Redeploy**
+Check your spam folder first, and make sure the address was typed correctly. If you asked for several links in a row, wait a while before trying again; only a few emails can be sent per hour.
 
----
+### A show I added isn't in the list
 
-## Magic link doesn't work / login link is invalid
+It is most likely there, just not where you're looking. A show with a date in the future sits in the Upcoming section at the top, apart from past shows. If it really is missing, the form was probably closed before tapping **Save**.
 
-The Supabase auth redirect isn't configured correctly.
+### An artist shows up twice
 
-**Fix:**
-1. Supabase → your project → **Authentication → URL Configuration**
-2. Set **Site URL** to your exact Vercel URL (e.g. `https://concert-tracker-xyz.vercel.app`)
-3. Under **Redirect URLs**, add `https://concert-tracker-xyz.vercel.app/**`
-4. Save
+The name was typed slightly differently in two shows, for example `nick cave` and `Nick Cave`. Open each of the two entries in the Artists tab to see which shows belong to it, then edit the shows with the wrong spelling. Once the names match, the entries merge by themselves.
 
----
+### A festival act isn't in the Artists tab
 
-## "Email rate limit exceeded"
+Only artists listed under a festival's **Acts** are counted. Mentioning them in the notes isn't enough. Edit the festival and add them to the Acts section.
 
-Supabase limits magic link emails to **twice per hour** on the free plan.
+### A ticket I added isn't on my other device
 
-**Fix:** Wait an hour and try again. The app also shows this note on the login screen.
+That is how ticket files work: they are stored only on the device you added them on. Add the file again on the other device.
 
----
+### Changes in Settings aren't saving
 
-## Database is napping / blank loading screen
+Some settings, like the colour theme, apply right away. Most need the **Save** button at the top of the Settings page.
 
-Your Supabase project has been paused due to 7 days of inactivity.
+### Something else
 
-**Fix:**
-1. Go to **supabase.com** → your project
-2. Click **Restore project**
-3. Wait 30 seconds
-4. Tap **try again** in the app
+Open an issue at [github.com/HoltropAF/concert_tracker/issues](https://github.com/HoltropAF/concert_tracker/issues) and describe what happened.
 
-See [[Keeping your database alive]] to prevent this.
+## Running your own copy
 
----
+### The app says the database is napping
 
-## App looks broken or outdated after an update
+Your Supabase project was paused after a week without activity. Sign in at supabase.com, open the project, click **Restore project**, wait half a minute, and tap **try again** in the app. [[Keeping your database alive]] shows how to prevent it.
 
-Vercel may be serving an old deployment.
+### "Failed to fetch" when signing in
 
-**Fix:** Vercel → your project → **Deployments** → click the latest one → **Redeploy**
+The app can't reach your database, which nearly always means one of the two Supabase values in Vercel is wrong. In Vercel, open **Settings → Environment Variables** and check that the address ends in `.supabase.co`, that you used the **anon public** key, and that neither value has a stray space. Then open **Deployments** and redeploy.
 
----
+### The sign-in link is invalid or leads nowhere
 
-## Changes I made in Settings aren't saving
+Supabase doesn't know your app's address. In Supabase, open **Authentication → URL Configuration**, set **Site URL** to your exact Vercel address, and add that address followed by `/**` under **Redirect URLs**.
 
-Make sure you tap the **Save** button at the top of the Settings page after making changes. Some settings (like color theme) save instantly, but most require the Save button.
+### Setlist import, venue lookup or photo search doesn't work
 
----
+Each of these needs its own key in Vercel: `SETLISTFM_API_KEY`, `TICKETMASTER_API_KEY` or `SERPAPI_API_KEY`. Add the missing one under **Settings → Environment Variables**, without a `VITE_` prefix, and redeploy. [[How it works]] lists which feature uses which key.
 
-## Concert opens as a black screen
+### I pushed a change and the app looks broken
 
-This can happen if a concert has an invalid rating value (e.g. from an old import). The app now handles this gracefully — open the concert, tap **Edit**, and set the rating to a valid value.
+Give Vercel a minute to finish. If it's still broken, open **Deployments** in Vercel, find the last version that worked, and choose **Promote to Production** from its menu. Your app is back while you look for the cause.
 
----
+### I edited the code and now it won't start
 
-## A ticket I added isn't on my other device
+The browser can usually tell you what's wrong. Open the app on a computer, press **F12** (or Cmd + Option + I on a Mac) and click the **Console** tab. Errors are shown in red and usually name a file and a line number. A missing comma, bracket or quote mark is the usual culprit.
 
-Ticket files are stored only on the device you added them on. They don't sync through Supabase.
-
-**Fix:** Add the file again on the other device. See [[How it works]] for what is stored where.
-
----
-
-## Setlist import, venue lookup or artist photo search doesn't work
-
-Each of these goes through a server function that needs its own key in Vercel.
-
-**Fix:**
-1. Vercel → your project → **Settings → Environment Variables**
-2. Add the missing key: `SETLISTFM_API_KEY`, `TICKETMASTER_API_KEY` or `SERPAPI_API_KEY` (no `VITE_` prefix)
-3. Go to **Deployments** → **Redeploy**
-
-See [[How it works]] for which feature uses which key.
-
----
-
-## I lost my data
-
-If your Supabase project was deleted (not just paused), data can't be recovered from there. This is why regular exports are important.
-
-If you have a backup JSON file: **Settings → Data → Restore from backup**.
-
-See [[Backing up your data]] for how to export regularly.
-
----
-
-## Magic link email never arrived
-
-1. Check your spam folder
-2. Make sure you typed your email correctly
-3. If you requested several links, wait before trying again
-4. If you host the app yourself, check the project's email delivery and signup settings in Supabase
-
----
-
-## A concert I added isn't showing up
-
-The most common reason: the date is in the future, so it's in the Upcoming section at the top of the Shows list, not among the past shows.
-
-If the date is correct and it's still missing, check that you tapped **Save** before leaving the form.
-
----
-
-## An artist shows up twice in the Artists tab
-
-The name was typed slightly differently in two places, like `nick cave` and `Nick Cave`.
-
-**Fix:**
-1. Find both entries in the Artists tab
-2. Tap each one to see which shows are linked
-3. Open the shows with the wrong version → tap **Edit** → fix the name → **Save**
-
-The app ignores spaces at the end of a name, but extra spaces in the middle or different capitalisation still create duplicates.
-
----
-
-## A festival act isn't appearing in the Artists tab
-
-Check that you added them as an **Act** inside the festival, not just mentioned them in the notes.
-
-**Fix:** Open the festival → tap **Edit** → find the Acts section → make sure the artist is listed there.
-
----
-
-## I pushed a change and the app looks broken
-
-Wait about 60 seconds for Vercel to redeploy. If it's still broken:
-
-**Fix:** Vercel → your project → **Deployments** → find the last working deployment → click the three dots → **Promote to Production**.
-
-Then look for the cause with the browser console, described below.
-
----
-
-## I edited the code and now it crashes on startup
-
-1. Open the browser console (see below) and read the red error message
-2. It usually names a file and a line number, often with `SyntaxError`
-3. Open that file and look at that line. A missing comma, bracket, or quote mark is the usual culprit.
-4. Fix it → save → push again
-
-If you can't figure it out, undo your last change:
+If you can't find it, put the file back the way it was:
 
 ```sh
 git restore src/components/ConcertTracker.jsx
 ```
 
-Replace the filename with whichever file you edited. This puts it back to how it was.
+Use the name of whichever file you edited.
 
----
+### I lost my data
 
-## How to find errors in the browser
-
-If something isn't working, the browser's developer tools can tell you what went wrong.
-
-1. Open the app in Chrome or Firefox on a computer
-2. Press **F12** (Windows) or **Cmd + Option + I** (Mac)
-3. Click the **Console** tab
-4. Red text is an error. Copy the message and search for it online, or include it when asking for help.
-
-What to look for:
-
-- `TypeError` or `ReferenceError` — something in the code broke
-- `403` or `401` — usually a Supabase permission problem
-- `Failed to fetch` — usually a wrong URL in your `.env` file or Vercel settings
-
----
-
-## Something else
-
-Open an issue at [github.com/HoltropAF/concert_tracker/issues](https://github.com/HoltropAF/concert_tracker/issues) and describe what happened.
+A paused project keeps everything, but a deleted one is gone for good. If you have an export, restore it through **Settings → Data**. This is the reason to make one now and then; see [[Backing up your data]].

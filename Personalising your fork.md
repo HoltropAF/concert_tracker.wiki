@@ -1,67 +1,48 @@
 # Personalising your fork
 
-Since settracker is a fork of someone else's app, a few things contain the original creator's details. Here's what to update.
+When you run your own copy, a few things still carry the original creator's details. This page shows where they are.
 
----
+## Your social links
 
-## Social links
+The row of social icons appears twice: at the bottom of the sign-in screen and at the bottom of Settings. Each place has its own list.
 
-Social media icons appear in two places:
-- The **login screen** (bottom of the page)
-- The **Settings page** (bottom, "follow me on" section)
-
-### Update the login screen
-
-Open `src/components/AuthScreen.jsx` in a text editor.
-
-Find the section with the comment `social links` — it contains 5 entries like this:
+For the sign-in screen, open `src/components/AuthScreen.jsx` and search for the comment `social links`. You'll find entries like this one:
 
 ```js
 { href: 'https://www.threads.com/@annuhfloor', label: 'Threads', icon: ... },
 ```
 
-Replace each `href` with your own profile URL. Remove any entries you don't want, or add new ones.
+Replace each `href` with your own profile, and remove the entries you don't want. Then do the same in `src/components/ConcertTracker.jsx`, where the list sits under the comment `follow me on`.
 
-### Update the Settings page
+## The demo concerts
 
-Open `src/components/ConcertTracker.jsx` in a text editor.
-
-Search for the comment `follow me on` — it has the same 5 entries. Update the `href` values the same way.
-
----
-
-## Sample concerts (guest mode)
-
-When someone taps "or explore it first" on the login screen, they see 10 pre-loaded sample concerts. These are fictional but realistic.
-
-To change them, open `src/lib/data.js` and edit the `SAMPLE_CONCERTS` array. Each concert follows this shape:
+Someone who taps **Try the demo** sees a set of made-up sample concerts. They live in `src/lib/data.js`, in the list called `SAMPLE_CONCERTS`. Each one looks like this:
 
 ```js
 {
-  id: 'demo-1',           // unique ID, any string
+  id: 'demo-1',           // any unique text
   artist: 'Taylor Swift',
-  date: '2023-07-04',     // YYYY-MM-DD
+  date: '2023-07-04',     // year-month-day
   venue: 'Johan Cruyff Arena',
   city: 'Amsterdam',
   country: 'Netherlands',
   type: 'concert',        // 'concert' or 'festival'
   friends: ['Sarah'],
-  rating: 5,              // 1-5 (or 1-10 if you change the setting)
+  rating: 5,
   tickets: [{ name: 'Ticket', price: 149 }],
   merch: [{ item: 'T-shirt', price: '45' }],
   genre: 'Pop',
-  // ... and more optional fields
 }
 ```
 
----
+## Putting your changes online
 
-## Pushing your changes
-
-After editing any files, push to GitHub and Vercel will redeploy automatically:
+Save your files and push them to GitHub. Vercel notices and updates the live app within about a minute.
 
 ```sh
 git add .
 git commit -m "personalise"
 git push
 ```
+
+If you'd like to see your changes before they go live, [[Local development]] shows how.

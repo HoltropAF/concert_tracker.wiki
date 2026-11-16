@@ -1,49 +1,21 @@
 # Backing up your data
 
-Your concerts live in Supabase — but it's good practice to keep a local backup too.
+Your shows are stored online, so losing your phone doesn't lose your log. It's still worth keeping a copy of your own, especially before a big import or before trying something new.
 
-> **Ticket files are different.** PDFs and images you attach as tickets are stored only on the device you added them on. They are not in Supabase and not in an export, so keep the originals. [[How it works]] has the full list of what is stored where.
+## Making a backup
 
----
+Go to **Settings**, scroll to **Data** and tap **Export as JSON**. A file downloads to your device. Put it somewhere safe, like Google Drive or iCloud, and do it again every few months or after adding a lot of shows.
 
-## Exporting
+If you'd like to look at your shows in Excel or Google Sheets, **Export as CSV** in the same place gives you a spreadsheet instead.
 
-1. Open the app → **Settings** → scroll to **Data**
-2. Tap **Export as JSON**
-3. A `.json` file downloads to your device
-4. Save it somewhere safe — Google Drive, iCloud, a folder on your PC
+## Putting a backup back
 
-Do this every few months, or after adding a lot of shows.
+In **Settings → Data**, choose **Select JSON file** under "Restore from backup" and pick the file you exported.
 
----
+## Bringing in a spreadsheet
 
-## Importing / restoring
+If your concert history already lives in a spreadsheet, **Settings → Data → Import from file** can read it. Download the template there first, so your columns have the names the app expects.
 
-If you ever need to restore from a backup:
+## What a backup doesn't include
 
-1. Open the app → **Settings** → scroll to **Data**
-2. Tap **Select JSON file** under "Restore from backup"
-3. Pick your exported `.json` file
-4. Your concerts will be restored
-
-You can also paste the JSON directly into the text box if you have it copied.
-
----
-
-## CSV export
-
-The app also supports CSV export — useful if you want to open your data in Excel or Google Sheets.
-
-Go to **Settings → Data → Export as CSV**.
-
----
-
-## Importing from a spreadsheet
-
-If your concert history is in Excel or Google Sheets, go to **Settings → Data → Import from file**. Download the template first so the column names match.
-
----
-
-## Tip
-
-Export before making big changes (like importing new data or clearing everything), just in case.
+Ticket files are stored only on the device you added them on. They are not sent anywhere and are not part of an export, so keep the original PDFs and images. [[How it works]] explains what is stored where.

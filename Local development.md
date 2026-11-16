@@ -1,51 +1,51 @@
 # Local development
 
-For people changing the code in their own copy. If you only want to use the app, you can skip this page.
+This page is for changing the code of your own copy. If you only use the app, you can skip it.
 
-The basic way to make a change is: edit → commit → push → wait about 60 seconds for Vercel → check the live site. For anything more than a one-liner, that loop is slow. This page describes a faster one, using a `dev` branch and the local dev server, so you see changes instantly before anything touches `main` or the live app.
+The simplest way to make a change is to edit a file, push it to GitHub, wait a minute for Vercel, and look at the live app. That works for a one-line fix, but it is slow for anything more, and every mistake goes straight to the app you use. Running the app on your own computer lets you see each change the moment you save, before anything goes live.
 
-You need Node.js installed and a filled-in `.env` file. Both are covered in the [[Setup guide]].
+## Getting set up
 
----
+You need two free programs: **Node.js** (the LTS version from nodejs.org) and **Git** (from git-scm.com). Install both with the default options. Then open Terminal on a Mac or PowerShell on Windows, and download your fork:
 
-## 1. Create a dev branch
+```sh
+git clone https://github.com/YOUR_GITHUB_USERNAME/concert_tracker.git
+cd concert_tracker
+npm install
+```
 
-Branch off `main` so your work stays separate until it's ready:
+The app needs to know where your database is. In the project folder, copy the file `.env.example`, name the copy `.env`, and fill in the same two values you gave Vercel in the [[Setup guide]]:
+
+```
+VITE_SUPABASE_URL=https://xxxxxxxx.supabase.co
+VITE_SUPABASE_ANON_KEY=eyJ...your key here...
+```
+
+This file stays on your computer and is never uploaded.
+
+## Working on a change
+
+Start a separate branch, so your work stays apart from the live version until it's ready, and start the app:
 
 ```sh
 git checkout -b dev
-```
-
-## 2. Start the local dev server
-
-```sh
 npm run dev
 ```
 
-It prints a local address, usually `http://localhost:5173/`. Open it in your browser. This copy reads your `.env`, so it is connected to your real Supabase project: sign-in and your shows work as they do on the live app.
+It prints a local address, usually `http://localhost:5173/`. Open that in your browser. Now edit a file and save, and the page updates within a second. [[How it works]] tells you what lives in which file.
 
-## 3. Edit and see it update
-
-Edit a file, for example `src/components/ConcertTracker.jsx` or `src/components/AuthScreen.jsx`, and save. The browser updates in under a second. See [[How it works]] for what lives in which file.
-
-## 4. Commit on dev as you go
+Save your progress as you go:
 
 ```sh
 git add .
 git commit -m "tweak stats chart layout"
 ```
 
-## 5. Optional: push dev for a preview
+If you want to try the change on your phone first, push the branch with `git push -u origin dev`. Vercel gives every branch its own preview address, separate from the live app.
 
-Pushing a branch other than `main` gives you a separate Vercel preview address. That's handy for testing on your phone without touching the live app:
+## Making it live
 
-```sh
-git push -u origin dev
-```
-
-## 6. Merge into main to update the live app
-
-When the work is ready, merge it. This is the step that redeploys the live site:
+When you're happy, merge the branch into `main` and push. This is the step that updates the live app.
 
 ```sh
 git checkout main
@@ -53,24 +53,10 @@ git merge dev
 git push
 ```
 
----
+The project has tests, which you can run with `npm test`. They also run automatically before every deploy, so a failing test stops a broken version from going live.
 
-## Tests
+## One thing to be careful with
 
-```sh
-npm test
-```
+The app on your computer talks to the same database as the live app, because it uses the same two values. That's fine for layout and design work, but anything that changes or deletes data does so for real. If you want a safe playground, create a second free Supabase project, run `supabase-schema.sql` in it, and put its values in your `.env` instead.
 
-`npm run build` runs the tests first, and GitHub runs the same build on every push, so a failing test stops a deploy.
-
----
-
-## A note on the shared database
-
-`npm run dev` uses the same Supabase database as the live app, because it reads the same `.env`. That's fine for layout and design work, but risky for anything that changes real data. If you want a true sandbox, create a second free Supabase project, run `supabase-schema.sql` in it, and point a separate `.env` at it.
-
----
-
-## When your change breaks something
-
-See [[Troubleshooting]], which covers a broken deploy, a crash on startup, and how to read errors in the browser.
+If a change breaks something, [[Troubleshooting]] covers a broken deploy, a crash on startup, and how to read error messages in the browser.

@@ -1,77 +1,41 @@
 # Features
 
-The app has five tabs at the bottom: **Shows, Artists, Songs, Venues, Friends**. Stats live behind a small icon at the top-left of the header, and Settings behind the **⋯** icon at the top-right — both are reachable from any tab.
+settracker has five tabs along the bottom: Shows, Artists, Songs, Venues and Friends. Stats sit behind the small chart icon at the top left, and Settings behind the **⋯** at the top right. Both are reachable from anywhere.
 
-For step-by-step instructions, see [[Using the app]].
+This page is a tour. For step-by-step instructions, see [[Using the app]].
 
-## Logging a show
+## Shows
 
-Tap the **+** button (top right of the Shows list) to start. It walks you through three quick questions instead of one long form:
+Shows is the heart of the app: one list with everything you've been to, everything you have tickets for, and everything you'd still like to see. You can search it, sort it by date, rating or price, and filter it by year, type, friend, venue, genre or country. There is a compact view for when the list gets long, and a calendar view for when you think in dates.
 
-1. **What are you logging?** — Offline show / Online show / Festival
-2. **When is it?** — Already happened / Coming up
-3. *(if coming up)* **Got a ticket?** — Yes takes you to the full form; No saves it as **Want to go** instead
+A show can be a concert, a festival or a livestream. Each one holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes.
 
-Want-to-go entries skip the fields that don't apply yet — no rating, no setlist tools, no ticket details — since none of that exists before you've actually been. You can come back later and mark tickets as bought, which brings the rest of the form back.
+Shows you only hope to go to are saved as **Want to go**. They skip everything that doesn't exist yet, like a rating or a setlist, and turn into a normal show once you have a ticket.
 
-The form itself opens with just the essentials (artist, date, venue) and tucks setlist, financial, friends, and notes into labelled sections you open only if you need them.
+## Artists
 
-## Shows tab
+Artists collects everyone you've seen live, whether they headlined, opened for someone else, or played a festival you went to. Tap an artist for the whole history: how often you've seen them, your average rating, which friend you usually go with, what you've spent and which songs you've heard. You can also keep a list of artists you still want to see.
 
-- One list covering Want to go, Upcoming, and Past shows together, with filters to isolate any of them
-- Filter by year (multi-select), type (concert/festival/online), friend, venue, rating, genre, country, solo, has photo
-- Sort by newest / oldest / A-Z / rating / price
-- Compact/expanded list view toggle, plus a calendar view
-- An **Activity** section with a shows-per-year bar/line chart -- tap a bar to filter the list to that year (tap more than one to combine years)
+## Songs
 
-## Artists tab
+Once your shows have setlists, Songs ranks every song you've heard live by how many times you've heard it. Link a song to Spotify and it picks up the album art and other details.
 
-- Every artist you've seen, aggregated across concerts, festival lineups, and support slots
-- Track artists you want to see live, separate from ones you've actually seen
-- Tap an artist for their full history: times seen, avg rating, top friend, money spent, songs heard live
-- Filter by genre, times seen, has upcoming
+## Venues
 
-## Songs tab
+Venues lists every place you've been and puts them on a map. New venues are placed on the map automatically when you add them. Each venue has room for the practical things you'll want next time: parking, public transport, the website and your own tags. Venues you'd still like to visit get their own colour on the map.
 
-- Every song heard live, pulled from setlists
-- Ranked by times heard, with gold/silver/bronze markers for your top 3
-- Link songs to Spotify for album art, duration, and popularity
-- Filter by linked/unlinked, concert/festival
+## Friends
 
-## Venues tab
-
-- Every venue you've been to, with a real map (pins, tap to open in Google Maps) -- new venues are geocoded automatically as you add them
-- Track venues you want to visit, separate from ones you've been to -- shown on the map in their own colour
-- Tap a venue for parking info, public transport notes, website, rooms/stages, and tags you've added yourself
-- Filter by country, minimum visits, want-to-go only
-
-## Friends tab
-
-- Everyone you've been to concerts with
-- Add a friend manually even before you've logged a show with them
-- Tap a friend for shows together, upcoming plans, and a taste-overlap breakdown
-- Filter by minimum shows together, has upcoming
-- Sort by most shows / A-Z / most recent
+Friends shows everyone you've been to shows with. Tap a friend to see the shows you shared, what's coming up, and how much your tastes overlap. You can add a friend before you've logged a show together.
 
 ## Stats
 
-- **Summary** -- total shows/festivals/countries (with a "+N upcoming" badge on each), cumulative shows over time, spending per year, genre and venue-size breakdowns
-- A year filter at the top of Summary scopes everything on the page, including the spending chart
+Stats turns the log into charts: shows per year, genres, venue sizes, countries and spending. A year filter at the top narrows the whole page to the period you pick.
 
 ## Settings
 
-- Light or dark mode, six colour themes
-- Rating system (5-star or 10-star) -- converts your existing ratings automatically if you switch
-- Manage genres, subgenres, languages, venue sizes, merch categories
-- Show/hide parking, transit, rooms, and tags on venue pages individually
-- Export / import data (JSON and CSV)
-- Push notifications for ticket on-sale reminders
-- Log out
+In Settings you choose light or dark mode and a colour theme, switch between 5 and 10 stars (existing ratings convert automatically), and manage the lists the app offers you, such as genres and merch categories. It is also where you export and import your data, and where you sign out.
 
-## Other
+## Good to know
 
-- Works offline once loaded, installable as a PWA (add to home screen) -- changes made offline are sent when you're back online (see [[How it works]])
-- Android back button navigates within the app instead of closing it
-- Guest mode -- try the app with sample concerts, no account needed
-- "Database is napping" screen if Supabase is paused, with a direct restore link
-- Costs (tickets, merch) can be itemised -- e.g. a base ticket plus a fan-club add-on -- and they're summed automatically everywhere stats are shown
+The app installs on your phone's home screen and keeps working without a connection. Changes you make offline are sent once you're back online.
