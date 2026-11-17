@@ -72,7 +72,7 @@ git merge dev
 git push
 ```
 
-If your change would be useful to everyone, open a pull request from your fork on GitHub, or start with an [issue](https://github.com/HoltropAF/concert_tracker/issues) to talk it through.
+If your change would be useful to everyone, open a pull request from your fork on GitHub, or start with an [issue](https://github.com/HoltropAF/concert_tracker/issues) to talk it through. Bug fixes, clearer wording and support for more venue websites are always welcome; for a larger feature, an issue first saves you building something that doesn't fit. settracker is released under the MIT licence, so you are also free to take your copy in your own direction.
 
 One thing to be careful with: the app on your computer talks to the same database as your live app, because it uses the same two values. That's fine for layout and design work, but anything that changes or deletes data does so for real. If you want a safe playground, create a second free Supabase project, run `supabase-schema.sql` in it, and put its values in your `.env` instead.
 

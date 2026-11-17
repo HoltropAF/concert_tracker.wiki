@@ -10,4 +10,18 @@ This wiki has three parts.
 
 **For developers.** The [[Developer guide]] has the system map of where everything runs and lives, and explains how to work on the code.
 
+## Common questions
+
+**Is it free?** Yes. The shared app is free to use, and so is running your own copy.
+
+**Who can see my shows?** Only you. [[Using the app]] explains what is stored and who could technically access it.
+
+**Does it work on iPhone and Android?** Yes, and on a computer. It runs in the browser and can be added to your home screen, where it behaves like a normal app.
+
+**What if I lose my phone?** Your log is stored online, so you sign in on the new phone and everything is there. Only ticket files stay on the device they were added on.
+
+**Can I get my data out?** Yes, as a complete backup or as a spreadsheet, at any time.
+
+**Can I change it or help?** The code is open under the MIT licence. The [[Developer guide]] shows how to work on it.
+
 Built by [@annuhfloor](https://www.threads.com/@annuhfloor).

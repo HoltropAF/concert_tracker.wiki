@@ -42,6 +42,20 @@ All of this comes together on the **Songs** tab, which ranks every song you've h
 
 <br clear="all">
 
+## Connecting Spotify
+
+Spotify is optional, and connecting it takes a few minutes the first time, because Spotify asks every person to register a small "app" of their own. It is free and you only do it once.
+
+1. In settracker, open Settings → **Connections** and tap **Set up Spotify**. The guide there shows the exact web address of your settracker; keep it at hand.
+2. Go to [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), sign in with your normal Spotify account, and create an app. The name and description can be anything.
+3. In that app's settings, add the address from step 1 as a **Redirect URI**, exactly as shown, and save.
+4. Copy the app's **Client ID**, paste it into the box in settracker, and save.
+5. Tap **Connect Spotify** and approve the request.
+
+From then on you can link the songs in your setlists to their Spotify versions, which adds album art, and save any setlist to your Spotify account as a playlist. settracker only asks for permission to create playlists; it cannot see what you listen to.
+
+<br clear="all">
+
 ## Shows you're going to
 
 <img src="images/upcoming-general.png" align="right" hspace="14" width="210" alt="An upcoming show's General tab: 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist">

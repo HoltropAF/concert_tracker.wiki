@@ -52,6 +52,14 @@ A **complete backup** (**1**) is the one to make now and then. **Download comple
 
 One thing a backup doesn't include is your ticket files. They are stored only on the device you added them on and are never sent anywhere, so keep the original PDFs and images. [[Developer guide]] explains what is stored where.
 
-<br clear="all">
+## Who can see your data
+
+On the shared app, your log is yours alone. You sign in with your email address, and the database only ever hands a signed-in person their own shows, settings and photos, so no other user can see or change them. There is no advertising or tracking code in the app.
+
+What is stored about you is your email address, for signing in, and whatever you put in your log. The shared app runs on a database owned by its maker, [@annuhfloor](https://www.threads.com/@annuhfloor). As with any online service, the person who runs the database is technically able to look inside it. If that matters to you, the [[Setup guide]] shows how to run your own copy, where you are the only one with access.
+
+A few features ask outside services for information, and to do that they send the name you're looking up: setlist.fm for setlists, Ticketmaster and MOJO for upcoming shows and times, OpenStreetMap to place a venue on the map, and an image search when you look for an artist photo. Spotify is only involved if you connect it yourself. Ticket files never leave your device.
+
+To remove your data, go to Settings → Offline & data → **Delete all data**. It deletes all your shows, your photos and every setting, and it cannot be undone, so make a backup first if you might want them back. Your sign-in email itself stays registered; ask the app's maker if you want that removed too.
 
 That is all you need to get going. [[Features]] describes everything else the app can do: setlists, shows you have tickets for, your wishlist, photos, favourites, costs, sharing and settings.

@@ -1,6 +1,8 @@
 You don't need this page to use settracker. Anyone can sign in to the [shared app](https://settracker-theta.vercel.app/) with an email address and start logging shows.
 
-This guide is for having your own copy, with your own database and your own web address. It takes about twenty minutes, costs nothing, and involves no coding: you click through three websites and copy two values from one to the other. The one thing to arrange first is a free **GitHub** account. GitHub is where your copy of the app is kept, and Vercel needs it to put that copy online. If you don't have one, go to [github.com/signup](https://github.com/signup), enter your email, choose a password and a username, and confirm with the code GitHub emails you. That's all; you never have to do anything on GitHub itself. For Supabase and Vercel you can then simply choose **Continue with GitHub**, so there are no extra passwords to remember. Supabase also lets you sign up with just an email address if you prefer.
+This guide is for having your own copy, with your own database and your own web address. It takes about twenty minutes, costs nothing, and involves no coding: you click through three websites and copy two values from one to the other. If you'd rather be led through it one screen at a time, the app has a [setup wizard](https://settracker-theta.vercel.app/setup.html) that covers the same ground, in English and Dutch.
+
+The one thing to arrange first is a free **GitHub** account. GitHub is where your copy of the app is kept, and Vercel needs it to put that copy online. If you don't have one, go to [github.com/signup](https://github.com/signup), enter your email, choose a password and a username, and confirm with the code GitHub emails you. That's all; you never have to do anything on GitHub itself. For Supabase and Vercel you can then simply choose **Continue with GitHub**, so there are no extra passwords to remember. Supabase also lets you sign up with just an email address if you prefer.
 
 ## 1. Create your database
 
@@ -22,6 +24,8 @@ Vercel asks you to sign in with GitHub and then makes your own copy of the app. 
 Sign-in works by emailing you a link, and Supabase needs to know where that link should lead. In Supabase, open **Authentication → URL Configuration**. Set **Site URL** to your new address, for example `https://settracker-xyz.vercel.app`, add the same address followed by `/**` under **Redirect URLs**, and save.
 
 That's it. Open your address, enter your email, and tap the link you receive; it comes from Supabase and sometimes lands in spam. To put the app on your phone, open the address there and choose **Add to Home screen** from the Chrome menu on Android, or from the Share menu in Safari on iPhone.
+
+If you were already using the shared app, you can take your shows with you. In the shared app, go to Settings → Offline & data → Backup & import and tap **Download complete backup**. Then sign in to your own copy, open the same screen, and choose that file under **Restore complete backup**. Your shows, settings and photos come across; ticket files don't, since they only ever lived on your device.
 
 Two things are worth doing afterwards, and both are described below: keeping your free database awake, and putting your own name on your copy. Setlist import, venue lookup and artist photo search need extra keys, which are optional; the [[Developer guide]] lists them and is also where to go if you want to change the code or help improve settracker.
 
