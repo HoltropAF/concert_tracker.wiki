@@ -44,7 +44,7 @@ Your shows are stored online, so losing your phone doesn't lose your log. It's s
 
 Everything is in one place: tap **⋯** for Settings, open **Offline & data**, and then **Backup & import**. The screen tells you when you last made a backup and how many shows have never been in one.
 
-A **complete backup** (**1**) is the one to make now and then. **Download complete backup** saves a single file with your shows, your preferences, the details of your friends and venues, and your uploaded photos. Put it somewhere safe, like Google Drive or iCloud. To put it back, choose the file under **Restore complete backup**.
+A **complete backup** (**1**) is the one to make now and then. **Download** saves a single file with your shows, your preferences, the details of your friends and venues, and your uploaded photos. Put it somewhere safe, like Google Drive or iCloud. To put it back, tap **Restore** next to it and choose the file.
 
 **Export** (**2**) is for looking at your shows somewhere else. It gives you a spreadsheet you can open in Excel or Google Sheets, for everything or for one year. It holds the show records only, without your settings and photos, so it is not a replacement for the complete backup.
 
