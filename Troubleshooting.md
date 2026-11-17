@@ -16,16 +16,16 @@ The first half of this page is for everyone. The second half only applies if you
 
 ## Running your own copy
 
-**The app says the database is napping.** Your Supabase project was paused after a week without activity. Sign in at supabase.com, open the project, click **Restore project**, wait half a minute, and tap **try again** in the app. [[Keeping your database alive]] shows how to prevent it.
+**The app says the database is napping.** Your Supabase project was paused after a week without activity. Sign in at supabase.com, open the project, click **Restore project**, wait half a minute, and tap **try again** in the app. [[Setup guide]] shows how to prevent it.
 
 **"Failed to fetch" when signing in.** The app can't reach your database, which nearly always means one of the two Supabase values in Vercel is wrong. In Vercel, open **Settings → Environment Variables** and check that the address ends in `.supabase.co`, that you used the **anon public** key, and that neither value has a stray space. Then open **Deployments** and redeploy.
 
 **The sign-in link is invalid or leads nowhere.** Supabase doesn't know your app's address. In Supabase, open **Authentication → URL Configuration**, set **Site URL** to your exact Vercel address, and add that address followed by `/**` under **Redirect URLs**.
 
-**Setlist import, venue lookup or photo search doesn't work.** Each of these needs its own key in Vercel: `SETLISTFM_API_KEY`, `TICKETMASTER_API_KEY` or `SERPAPI_API_KEY`. Add the missing one under **Settings → Environment Variables**, without a `VITE_` prefix, and redeploy. [[How it works]] lists which feature uses which key.
+**Setlist import, venue lookup or photo search doesn't work.** Each of these needs its own key in Vercel: `SETLISTFM_API_KEY`, `TICKETMASTER_API_KEY` or `SERPAPI_API_KEY`. Add the missing one under **Settings → Environment Variables**, without a `VITE_` prefix, and redeploy. [[Developer guide]] lists which feature uses which key.
 
 **I pushed a change and the app looks broken.** Give Vercel a minute to finish. If it's still broken, open **Deployments** in Vercel, find the last version that worked, and choose **Promote to Production** from its menu. Your app is back while you look for the cause.
 
 **I edited the code and now it won't start.** The browser can usually tell you what's wrong. Open the app on a computer, press **F12** (or Cmd + Option + I on a Mac) and click the **Console** tab. Errors are shown in red and usually name a file and a line number; a missing comma, bracket or quote mark is the usual culprit. If you can't find it, put the file back the way it was with `git restore` followed by the file's name, for example `git restore src/components/ConcertTracker.jsx`.
 
-**I lost my data.** A paused project keeps everything, but a deleted one is gone for good. If you have an export, restore it through **Settings → Data**. This is the reason to make one now and then; see [[Backing up your data]].
+**I lost my data.** A paused project keeps everything, but a deleted one is gone for good. If you have an export, restore it through **Settings → Data**. This is the reason to make one now and then; see [[Using the app]].

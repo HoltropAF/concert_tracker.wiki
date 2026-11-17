@@ -22,7 +22,7 @@ The app also helps while you type. Artists, venues and friends you've used befor
 
 <img src="images/import-export.png" align="right" hspace="14" width="210" alt="Backup and import in Settings: 1 complete backup, 2 export as a spreadsheet, 3 import from XLSX, JSON or CSV">
 
-If your concert history already lives somewhere else, you can bring it in at once. Under Settings → Offline & data → **Backup & import**, the **Import** buttons (**3**) read a spreadsheet (XLSX or CSV) or a JSON file and show you what will be added before anything is saved. The same screen exports your shows as a spreadsheet (**2**) and makes a complete backup, photos included (**1**). [[Backing up your data]] explains those in more detail.
+If your concert history already lives somewhere else, you can bring it in at once. Under Settings → Offline & data → **Backup & import**, the **Import** buttons (**3**) read a spreadsheet (XLSX or CSV) or a JSON file and show you what will be added before anything is saved. The same screen exports your shows as a spreadsheet (**2**) and makes a complete backup, photos included (**1**). [[Using the app]] explains those in more detail.
 
 <br clear="all">
 

@@ -1,6 +1,38 @@
-This page is for people who want to change the code, whether to tweak their own copy or to help improve settracker. If you only want the app running, the [[Setup guide]] is all you need.
+This page is for people who want to know how settracker works under the surface, or who want to change the code, whether to tweak their own copy or to help improve the app. If you only want the app running, the [[Setup guide]] is all you need.
 
-The simplest way to make a change is to edit a file on GitHub and wait a minute for Vercel to update the live app. That works for a one-line fix, but it is slow for anything more, and every mistake goes straight to the app you use. Running the app on your own computer lets you see each change the moment you save, before anything goes live.
+The first half explains where everything runs and where your data lives. The second half shows how to work on the code on your own computer.
+
+## How settracker is built
+
+![System map: the settracker app on your device, Supabase, Vercel, GitHub and the outside services each one calls](images/system-map.png)
+
+The app itself runs on your phone or in your browser. It is a web app that installs like a normal app and keeps a copy of your shows on the device, which is why it opens and works without a connection. **Supabase** is the home of your account and your data: it handles sign-in by emailing you a link, stores your shows and settings in a database, and keeps your photos in private storage. **Vercel** serves the app to your device and runs a handful of small server functions. Those do the things a phone shouldn't do itself: they hold the keys for outside services, and they read websites such as setlist.fm, Ticketmaster and venue agendas on the app's behalf. A few services are simple enough that the app talks to them directly: Spotify, MusicBrainz and OpenStreetMap. The code lives on GitHub, where every push runs the tests and Vercel publishes the new version.
+
+## Where your data lives
+
+Each show is stored in Supabase as a single record holding everything about that night: the setlist, support acts, friends, costs and notes. Your settings are one more record. There are no separate lists of artists, venues, friends or songs anywhere. The app works those out from your shows every time it draws a screen, which is why fixing a misspelled artist in one show immediately fixes the Artists tab too.
+
+Photos are shrunk before upload and stored in a private folder that only your account can open. Every read and write in Supabase is limited to the signed-in person's own data, so one user can never see another's log. Two things never leave your device at all. Ticket files, the PDFs and images you attach as tickets, are stored only where you added them. And if you use the demo without signing in, everything you do stays in that one browser.
+
+When you edit a show, the app first writes the change to your device and updates the screen, so it feels instant and works offline. As soon as there is a connection it sends the change to Supabase. It sends only the fields you touched, and it checks that the show hasn't been changed from another device in the meantime; if it has, it fetches the latest version and applies your change on top. Changes made offline simply wait on the device until you're back online. For keeping your own copy of everything, see [[Using the app]].
+
+## Under the hood
+
+Almost everything you see on screen is in one large file, `src/components/ConcertTracker.jsx`: the tabs, the show editor, the stats and the settings. Smaller pieces that were split off sit next to it in `src/components/`, such as the sign-in screen, the venue map and the Spotify matcher. `src/App.jsx` is the front door that decides whether to show sign-in, the demo or your log. All reading and writing of your data goes through `src/hooks/useSupabase.js`, with `useOfflineLibrary.js` looking after the copy on your device. The `src/lib/` folder holds logic that has no screen of its own, like setlist handling, backups and photos, and most of it comes with tests. `supabase-schema.sql` describes the database and is run once when you set up your own copy.
+
+The server functions live in `api/`, one file each, with shared helpers in `server/`. Three of them need a key, which is set in Vercel and never in the app itself. Without a key, the feature that needs it stops working and the rest of the app carries on.
+
+| Function | What it does | Key |
+|---|---|---|
+| `/api/setlist` | Searches setlist.fm and imports a setlist | `SETLISTFM_API_KEY` |
+| `/api/festival` | Reads a festival's line-up from setlist.fm | none |
+| `/api/upcoming` | Finds upcoming shows on Ticketmaster and Mojo | `TICKETMASTER_API_KEY`, optional |
+| `/api/venues` | Looks up a venue by name and city | `TICKETMASTER_API_KEY` |
+| `/api/show-times` | Finds door and stage times for a show | `TICKETMASTER_API_KEY`, optional |
+| `/api/venue-updates` | Checks a venue's website for an artist you're waiting on | none |
+| `/api/artist-images` | Searches for an artist photo | `SERPAPI_API_KEY` |
+
+The two Supabase values the app needs, `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY`, are a different kind of key. They are built into the app and visible to anyone, which is safe because Supabase only ever hands out a person's own data. Server keys must never get the `VITE_` prefix, since that would publish them the same way.
 
 ## Getting set up
 
@@ -30,7 +62,7 @@ git checkout -b dev
 npm run dev
 ```
 
-It prints a local address, usually `http://localhost:5173/`. Open that in your browser. Now edit a file and save, and the page updates within a second. [[How it works]] tells you what lives in which file. Save your progress as you go with `git add .` followed by `git commit -m "what you changed"`. If you want to try the change on your phone first, push the branch with `git push -u origin dev`; Vercel gives every branch its own preview address, separate from the live app.
+It prints a local address, usually `http://localhost:5173/`. Open that in your browser. Now edit a file and save, and the page updates within a second. The first half of this page tells you what lives in which file. Save your progress as you go with `git add .` followed by `git commit -m "what you changed"`. If you want to try the change on your phone first, push the branch with `git push -u origin dev`; Vercel gives every branch its own preview address, separate from the live app.
 
 When you're happy, merge the branch into `main` and push. This is the step that updates your live app. The project's tests run automatically before every deploy, so a failing test stops a broken version from going live; you can run them yourself with `npm test`.
 

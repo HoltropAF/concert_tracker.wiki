@@ -23,6 +23,47 @@ Sign-in works by emailing you a link, and Supabase needs to know where that link
 
 That's it. Open your address, enter your email, and tap the link you receive; it comes from Supabase and sometimes lands in spam. To put the app on your phone, open the address there and choose **Add to Home screen** from the Chrome menu on Android, or from the Share menu in Safari on iPhone.
 
-Two things are worth doing afterwards. A free database goes to sleep when it isn't used for a week, and [[Keeping your database alive]] shows how to prevent that. And your copy still shows the original creator's links and demo concerts, which [[Personalising your copy]] explains how to change.
+Two things are worth doing afterwards, and both are described below: keeping your free database awake, and putting your own name on your copy. Setlist import, venue lookup and artist photo search need extra keys, which are optional; the [[Developer guide]] lists them and is also where to go if you want to change the code or help improve settracker.
 
-Setlist import, venue lookup and artist photo search need extra keys, which are optional; [[How it works]] lists them. If you want to change the code or help improve settracker, the [[Developer guide]] takes it from here.
+## Keeping your database awake
+
+A free Supabase project goes to sleep after seven days without activity. Nothing is deleted. But Supabase is the one place your shows, settings and photos are kept, so while it sleeps the app can only show the copy that is already on your device, along with a "database is napping" screen.
+
+To wake it up, sign in at **supabase.com**, open your project and click **Restore project**. After about thirty seconds, go back to the app and tap **try again**.
+
+To stop it from happening, a small automatic visit every few days is enough. [cron-job.org](https://cron-job.org) does this for free: create an account, add a new cronjob, give it your Supabase project address (the one ending in `.supabase.co`) and set it to run every five days. If you'd rather not think about it at all, Supabase's paid plan never pauses, but for a personal concert log that is more than you need.
+
+## Making it yours
+
+When you have your own copy, two things still carry the original creator's details: the social links and the demo concerts. You can change both on the GitHub website, without installing anything.
+
+Your copy of the code is in your GitHub account, in the repository Vercel created during setup. To edit a file there, open it, click the pencil icon at the top right, make your change, and click **Commit changes**. Vercel notices and updates your live app within about a minute.
+
+The row of social icons appears twice, at the bottom of the sign-in screen and at the bottom of Settings, and each place has its own list. For the sign-in screen, open `src/components/AuthScreen.jsx` and search for the comment `social links`. You'll find entries like this one:
+
+```js
+{ href: 'https://www.threads.com/@annuhfloor', label: 'Threads', icon: ... },
+```
+
+Replace each `href` with your own profile, and remove the entries you don't want. Then do the same in `src/components/ConcertTracker.jsx`, where the list sits under the comment `follow me on`.
+
+The demo concerts are what someone sees after tapping **Try the demo**. They live in `src/lib/data.js`, in the list called `SAMPLE_CONCERTS`, and each one looks like this:
+
+```js
+{
+  id: 'demo-1',           // any unique text
+  artist: 'Taylor Swift',
+  date: '2023-07-04',     // year-month-day
+  venue: 'Johan Cruyff Arena',
+  city: 'Amsterdam',
+  country: 'Netherlands',
+  type: 'concert',        // 'concert' or 'festival'
+  friends: ['Sarah'],
+  rating: 5,
+  tickets: [{ name: 'Ticket', price: 149 }],
+  merch: [{ item: 'T-shirt', price: '45' }],
+  genre: 'Pop',
+}
+```
+
+If you'd like to go further than this, or see your changes before they go live, the [[Developer guide]] shows how.

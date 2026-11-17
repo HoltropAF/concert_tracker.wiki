@@ -2,10 +2,12 @@ settracker is a personal concert log. You add the shows you've been to, rate the
 
 Most people never need more than the app itself. Open [settracker](https://settracker-theta.vercel.app/), enter your email, tap the link you receive, and you have a private log. If you'd rather look around first, tap **Try the demo** on the sign-in screen.
 
-This wiki is for when you want to know more. If you use the app, [[Using the app]] gets you started with your first shows, and [[Features]] describes everything the app can do, from importing setlists to planning a show day. [[Backing up your data]] shows how to keep a copy of your shows, and [[Troubleshooting]] helps when something goes wrong.
+This wiki has three parts.
 
-settracker is also open source, so you can have your own copy on a free database and free hosting. The [[Setup guide]] gets you there in three steps, with no coding. After that, [[Personalising your copy]] puts your own name and links on it, and [[Keeping your database alive]] stops the free database from going to sleep.
+**Using settracker.** [[Using the app]] gets you started with your first shows and explains how to keep a backup. [[Features]] describes everything the app can do, from importing setlists to planning a show day. [[Troubleshooting]] helps when something goes wrong.
 
-And if you want to change the code, [[How it works]] has the system map of where everything runs and lives, and [[Developer guide]] explains how to work on it on your own computer.
+**Your own copy.** settracker is open source, so you can have your own version on a free database and free hosting. The [[Setup guide]] gets you there in three steps, with no coding, and covers what to do afterwards.
+
+**For developers.** The [[Developer guide]] has the system map of where everything runs and lives, and explains how to work on the code.
 
 Built by [@annuhfloor](https://www.threads.com/@annuhfloor).
