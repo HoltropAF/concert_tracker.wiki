@@ -2,7 +2,7 @@ Ratings, favourites and tags are how you tell your shows apart later. They take 
 
 **Ratings** are the stars you give a show on the Memories tab. The app starts with five stars; if you'd rather be more precise, switch to ten under Settings → Shows & logging → Show defaults, and your existing ratings are converted for you. Ratings drive a lot of what you see elsewhere: the average for an artist, a venue or a friend, and the sort order when you want your best nights on top.
 
-<img src="images/favourite-tags.png" align="right" width="270" alt="The bottom of the Overview tab in the show editor: 1 the Tags dropdown, 2 Mark as an all-time favorite">
+<img src="images/favourite-tags.png" align="right" hspace="14" width="240" alt="The bottom of the Overview tab in the show editor: 1 the Tags dropdown, 2 Mark as an all-time favorite">
 
 Some shows are more than five stars. For those there is the **all-time favourite**, ATF for short. Open the show, tap **Edit**, scroll to the bottom of the Overview tab and tap **Mark as an all-time favorite** (**2**). The show gets a gold star label, and the **ATF** button among the year filters shows only these nights.
 

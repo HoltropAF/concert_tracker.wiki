@@ -4,7 +4,7 @@ A wishlist show is one you add with **Want to go**. It needs only an artist and 
 
 The app keeps an eye on your wishlist. When it finds new details for a show you want to go to, such as a date or a venue, it shows a notice on that show, and nothing changes until you accept it.
 
-<img src="images/discover.png" align="right" width="270" alt="Discover upcoming shows: 1 the search fields, 2 the Find upcoming shows button, 3 Review show on a result">
+<img src="images/discover.png" align="right" hspace="14" width="230" alt="Discover upcoming shows: 1 the search fields, 2 the Find upcoming shows button, 3 Review show on a result">
 
 To find shows you don't know about yet, tap **+** on the Shows tab and choose **Discover upcoming shows**. Fill in an artist, a venue or a city (**1**), pick a country, and tap **Find upcoming shows** (**2**). The results come from Ticketmaster and MOJO and show the date, the venue and whether tickets are on sale. The link under each result opens the seller's page, since settracker doesn't sell tickets and can't tell you what's still available.
 

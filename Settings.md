@@ -1,12 +1,12 @@
 Settings is behind the **⋯** at the top right of every tab. Most people never need it, but it is where you make the app look and behave the way you like.
 
-<img src="images/settings.png" align="right" width="270" alt="The Settings overview with five rows: Shows and logging, Appearance and layout, Connections, Offline and data, Account">
+<img src="images/settings.png" align="right" hspace="14" width="240" alt="The Settings overview with five rows: Shows and logging, Appearance and layout, Connections, Offline and data, Account">
 
 The first screen has five sections. Above them, **Check updates** fetches the newest version of the app and **What's new** tells you what changed. Below them are links for reporting a bug and for this documentation. Changes you make inside a section are kept only when you tap **Save**; colours are the exception and preview straight away.
 
 <br clear="all">
 
-<img src="images/settings-shows.png" align="right" width="270" alt="Shows and logging: 1 Notifications, 2 Show day, 3 Manage categories">
+<img src="images/settings-shows.png" align="left" hspace="14" width="230" alt="Shows and logging: 1 Notifications, 2 Show day, 3 Manage categories">
 
 **Shows & logging** covers how you record shows. Here you choose between 5 and 10 stars, decide the default order of a setlist, and manage the lists of genres, ticket types and other categories (**3**). **Notifications** (**1**) switches the small bubbles on or off: tonight's show, birthdays of artists and band members, and On this day memories. **Show day** (**2**) lets you pick which items are on your Ready to go checklist.
 

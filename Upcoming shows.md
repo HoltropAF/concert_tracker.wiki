@@ -1,6 +1,6 @@
 A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night: when to be there, where your ticket is, who you're going with and what to bring. Add one by choosing **I'm going** when you add a show; it sits in the Upcoming section at the top of your Shows list.
 
-<img src="images/upcoming-general.png" align="right" width="270" alt="An upcoming show's General tab: 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist">
+<img src="images/upcoming-general.png" align="right" hspace="14" width="230" alt="An upcoming show's General tab: 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist">
 
 An upcoming show has four tabs (**1**): General, Timetable, Tickets and Costs.
 
@@ -8,9 +8,9 @@ An upcoming show has four tabs (**1**): General, Timetable, Tickets and Costs.
 
 <br clear="all">
 
-<img src="images/upcoming-timetable.png" align="right" width="270" alt="The Timetable tab: the schedule with four times, 1 the buttons to find times, 2 Enter times manually">
+<img src="images/upcoming-timetable.png" align="left" hspace="14" width="230" alt="The Timetable tab: the schedule with four times, 1 the buttons to find times">
 
-**Timetable** holds the four times of the evening: doors, VIP start, show start and expected end. The app can look these up for you. **Find times** (**1**) checks Ticketmaster, MOJO and the venue's own website, and shows what each one says so you can accept it. When nothing is found, the links next to it open the source so you can look yourself, and **Enter times manually** (**2**) lets you type them in. Times you enter yourself always win over what the app finds. Support acts and their start times can be added here too, and **Add to calendar** at the bottom puts the show in your phone's calendar with the saved times.
+**Timetable** holds the four times of the evening: doors, VIP start, show start and expected end. The app can look these up for you. **Find times** (**1**) checks Ticketmaster, MOJO and the venue's own website, and shows what each one says so you can accept it. When nothing is found, the links next to it open the source so you can look yourself, and **Enter times manually** lets you type them in. Times you enter yourself always win over what the app finds. Support acts and their start times can be added here too, and **Add to calendar** at the bottom puts the show in your phone's calendar with the saved times.
 
 <br clear="all">
 
