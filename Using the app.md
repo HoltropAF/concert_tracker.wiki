@@ -1,4 +1,4 @@
-This page covers the things you'll do most: adding shows and festivals, importing a setlist, and finding a show again. For an overview of what's in each tab, see [[Features]].
+This page covers the things you'll do most: adding shows and festivals, and finding a show again. For an overview of what's in each tab, see [[Features]]; the guides at the bottom of this page go deeper into each part.
 
 ## Adding shows
 
@@ -31,3 +31,7 @@ Upcoming shows sit at the top of the Shows list, apart from past ones. The searc
 <p align="center"><img src="images/how-find.png" alt="The Shows list: 1 the search bar, 2 Sort and Filters, 3 the compact view button" width="340"></p>
 
 Your log follows you: sign in with the same email on any phone or computer and your shows are there. The one exception is ticket files. A PDF or image you attach as a ticket stays on the device you added it on.
+
+## Going further
+
+Each part of the app has its own guide. [[Setlists]] covers importing and editing the songs of a show. [[Upcoming shows]] explains the timetable, saved tickets and the checklist for a night you have a ticket for, and [[Wishlist and finding shows]] is about the ones you're still hoping for. [[Photos and memories]] and [[Favourites and tags]] are about making a show yours, [[Costs and sharing]] about what it cost and how to show it off. [[Artists, friends and venues]] explains the pages the app builds for you, and [[Settings]] how to make it look and behave your way.
