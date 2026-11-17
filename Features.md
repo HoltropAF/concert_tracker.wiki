@@ -2,7 +2,7 @@ This page describes everything settracker can do. The app has five tabs along th
 
 ## Your shows
 
-<img src="images/tab-shows.png" align="right" hspace="14" width="200" alt="The Shows tab: a count of shows attended, search and filters, and a list of show cards">
+<img src="images/tab-shows.png" align="right" hspace="14" width="200" alt="The Shows tab: 57 shows attended, search and filters, the next upcoming show on top and the first show cards">
 
 **Shows** is the heart of the app: one list with everything you've been to, everything you have a ticket for, and everything you'd still like to see. A show can be a concert, a festival or a livestream, and it holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes.
 
@@ -28,15 +28,15 @@ If your concert history already lives somewhere else, you can bring it in at onc
 
 ## Setlists and songs
 
-<img src="images/setlist-view.png" align="right" hspace="14" width="220" alt="A show's Setlist tab: the support act with a + setlist link, and the headliner's nine numbered songs">
+<img src="images/setlist-view.png" align="right" hspace="14" width="220" alt="A show's Setlist tab: the support act's nine songs, then the headliner's set divided into sections">
 
 A setlist is the list of songs played at a show. It turns your log from a list of dates into a record of what you actually heard. You find it on the **Setlist** tab of any show, with a separate list for the headliner and for each support act.
 
-Besides importing from setlist.fm, you can build or correct a setlist by hand. In the editor you add songs one by one and choose where each goes, add **sections** such as "Encore" or a note about where on stage something happened, and group songs that were played together as a **medley**. Songs can be dragged into a different order.
+Besides importing from setlist.fm (**4** in the figure), you can build or correct a setlist by hand. In the editor you add songs one by one with the buttons under the list (**5**) and choose where each goes, add **sections** such as "Encore" or a note about where on stage something happened, and group songs that were played together as a **medley**. Songs can be dragged into a different order by their handles (**1**).
 
-<img src="images/setlist-edit.png" align="left" hspace="14" width="220" alt="The setlist editor: 1 the setlist.fm link box, 2 the Song, Section and Medley buttons, 3 the handles for reordering, 4 the Edit button of a song, 5 a song's extra options">
+<img src="images/setlist-edit.png" align="left" hspace="14" width="220" alt="The setlist editor: 1 the handles for reordering, 2 the Edit button of a song, 3 a song's extra options, 4 the setlist.fm link box, 5 the Song, Section and Medley buttons">
 
-Every song can carry a few extras (**5** in the figure): whether it was a remix or unreleased at the time, a note such as "acoustic version", whose song it was if it was a cover, and which guest joined for it. Two small markers are there for the memories: **Cried here**, and **Changes nightly** for the slot in the set that is different at every show.
+Every song can carry a few extras, which open with its **Edit** button (**2**, **3**): whether it was a remix or unreleased at the time, a note such as "acoustic version", whose song it was if it was a cover, and which guest joined for it. A few small markers are there for the memories: **Cried here**, **Changes nightly** for the slot in the set that is different at every show, and **Knew it already** or **Discovered live** for whether the song was new to you.
 
 All of this comes together on the **Songs** tab, which ranks every song you've heard live by how many times you've heard it, with gold, silver and bronze for your top three. If you connect Spotify in Settings, you can link songs to their Spotify versions for album art, and save a whole setlist as a playlist.
 
@@ -58,13 +58,12 @@ From then on you can link the songs in your setlists to their Spotify versions, 
 
 ## Shows you're going to
 
-<img src="images/upcoming-general.png" align="right" hspace="14" width="210" alt="An upcoming show's General tab: 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist">
+<img src="images/upcoming.png" align="right" hspace="14" width="330" alt="An upcoming show. a: the General tab with 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist. b: the Timetable tab with the times and the buttons to find them">
 
 A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night, spread over four tabs.
 
-**General** is your plan: where and when you meet, a link that opens directions to the venue, who you're going with, and **Ready to go?**, a checklist for the things you don't want to forget. **Timetable** holds the four times of the evening: doors, VIP start, show start and expected end. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
+**General** (panel **a**) is your plan: where and when you meet, a link that opens directions to the venue, who you're going with, and **Ready to go?**, a checklist for the things you don't want to forget. **Timetable** (panel **b**) holds the times of the evening: doors, show start and expected end, plus a VIP start if you switch that on in Settings. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
 
-<img src="images/upcoming-timetable.png" align="left" hspace="14" width="210" alt="The Timetable tab: the schedule with four times, and the buttons to find times">
 
 **Tickets** is where your ticket lives. You can save a PDF or image of it, with a link and a note for finding it again. Ticket files stay on the device you added them on. **Costs** shows what the night is costing you so far.
 
@@ -92,7 +91,7 @@ The **Memories** tab of a show holds what you'll want to look back on: one photo
 
 Ratings start at five stars; you can switch to ten in Settings and your existing ratings are converted. For the nights that deserve more than a rating there is the **all-time favourite**, ATF for short: mark it at the bottom of the show's Overview tab, and the **ATF** button among the year filters shows only those.
 
-<img src="images/favourite-tags.png" align="right" hspace="14" width="210" alt="The bottom of the Overview tab in the show editor: 1 the Tags dropdown, 2 Mark as an all-time favorite">
+<img src="images/favourite-tags.png" align="right" hspace="14" width="210" alt="The bottom of the Overview tab in the show editor: 1 the Tags dropdown, 2 the all-time favourite button, switched on">
 
 **Tags** are free labels for anything else you want to find again. The app comes with one, **Cried**, and you can add your own, such as "front row" or "birthday". Next to tags, each show has fixed labels for genre, subgenre, language, venue size and the kind of ticket you had. You pick each from a list, and the lists are yours to change in Settings.
 
@@ -102,7 +101,7 @@ Sometimes the app brings a memory to you. When today is the anniversary of a sho
 
 ## Artists
 
-<img src="images/artist-page.png" align="right" hspace="14" width="200" alt="An artist page: the name, times seen live, and tabs for Overview, Shows, Songs and Info">
+<img src="images/artist-page.png" align="right" hspace="14" width="200" alt="An artist page: the name, times seen live, tabs for Overview, Shows, Songs and Info, and your rating, their country, debut year and fandom">
 
 You never add an artist on its own. **Artists** collects everyone you've seen live, whether they headlined, opened for someone else, or played a festival you went to. Tap one for their page: how often you've seen them, your average rating, where they're from, when they debuted, how many albums they have and what a ticket cost you on average. Further tabs list every show you saw them at and every song you've heard them play.
 
@@ -112,7 +111,7 @@ The **Info** tab is for what you know about the artist. You can say whether they
 
 ## Friends
 
-<img src="images/friend-page.png" align="left" hspace="14" width="220" alt="A friend's page: tabs for Overview, History, Photos and Stats, with shows, venues and average rating">
+<img src="images/friend-page.png" align="left" hspace="14" width="220" alt="A friend's page: tabs for Overview, History, Photos and Stats, with shows and venues together, the average rating and details such as your first show">
 
 **Friends** shows everyone you've been to shows with, with your most frequent companions on top. A friend's page tells the story of going to shows with that one person: the totals, every night together on one timeline, the photos, what you've spent together, and how much your tastes overlap. You can share that history with them as an image or as text.
 
@@ -122,7 +121,7 @@ If the same person ended up in your log under two names, such as "Sophie" and "S
 
 ## Venues
 
-<img src="images/tab-venues.png" align="right" hspace="14" width="200" alt="The Venues tab: venues visited, shown as pins on a map of the Netherlands and Belgium">
+<img src="images/tab-venues.png" align="right" hspace="14" width="200" alt="The Venues tab: venues visited, shown as pins on a map of north-west Europe">
 
 **Venues** lists every place you've been and puts them on a map, with venues you'd still like to visit in their own colour. A venue's page shows how often you've been, what you've spent there, your average rating and how many artists you've seen, with a link that opens it in your maps app.
 

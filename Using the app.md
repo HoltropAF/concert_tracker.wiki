@@ -18,7 +18,7 @@ Everything else is optional and spread over four tabs (**3**): **Overview** for 
 
 As you type an artist or friend, the app suggests names you've used before. Picking the suggestion keeps your lists free of duplicates.
 
-<img src="images/lineup.png" align="left" hspace="14" width="230" alt="A festival's Lineup tab: six acts over three days, three of them marked with a heart">
+<img src="images/lineup.png" align="left" hspace="14" width="230" alt="A festival's Lineup tab: 24 acts over four days, with the number of hearted acts, a rating per day and each act's rating">
 
 A **festival** works a little differently. It has a name, a start and end date, and a site, but the part that matters is the list of acts. Add each artist you saw, or paste the festival's setlist.fm link to import the line-up in one go. For a multi-day festival you can say which day each act played, and mark your favourites with a heart. The acts are what count: a festival called "Lowlands 2023" never appears in your Artists tab, but every act you list under it does, combined with any other time you saw them.
 
@@ -58,7 +58,7 @@ On the shared app, your log is yours alone. You sign in with your email address,
 
 What is stored about you is your email address, for signing in, and whatever you put in your log. The shared app runs on a database owned by its maker, [@annuhfloor](https://www.threads.com/@annuhfloor). As with any online service, the person who runs the database is technically able to look inside it. If that matters to you, the [[Setup guide]] shows how to run your own copy, where you are the only one with access.
 
-A few features ask outside services for information, and to do that they send the name you're looking up: setlist.fm for setlists, Ticketmaster and MOJO for upcoming shows and times, OpenStreetMap to place a venue on the map, and an image search when you look for an artist photo. Spotify is only involved if you connect it yourself. Ticket files never leave your device.
+A few features ask outside services for information, and to do that they send the name you're looking up: setlist.fm for setlists, Ticketmaster and MOJO for upcoming shows and times, OpenStreetMap to place a venue on the map and to draw the map itself, MusicBrainz for facts about an artist such as their debut and members, and an image search when you look for an artist photo. Spotify is only involved if you connect it yourself. Ticket files never leave your device.
 
 To remove your data, go to Settings → Offline & data → **Delete all data**. It deletes all your shows, your photos and every setting, and it cannot be undone, so make a backup first if you might want them back. Your sign-in email itself stays registered; ask the app's maker if you want that removed too.
 

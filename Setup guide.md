@@ -27,7 +27,11 @@ That's it. Open your address, enter your email, and tap the link you receive; it
 
 If you were already using the shared app, you can take your shows with you. In the shared app, go to Settings → Offline & data → Backup & import and tap **Download complete backup**. Then sign in to your own copy, open the same screen, and choose that file under **Restore complete backup**. Your shows, settings and photos come across; ticket files don't, since they only ever lived on your device.
 
-Two things are worth doing afterwards, and both are described below: keeping your free database awake, and putting your own name on your copy. Setlist import, venue lookup and artist photo search need extra keys, which are optional; the [[Developer guide]] lists them and is also where to go if you want to change the code or help improve settracker.
+Two things are worth doing afterwards, and both are described below: keeping your free database awake, and putting your own name on your copy. Setlist import, venue lookup and artist photo search need extra keys, which are optional and explained next. The [[Developer guide]] is where to go if you want to change the code or help improve settracker.
+
+## Optional extra keys
+
+Three features call outside services that want a key of their own: setlist import uses setlist.fm (`SETLISTFM_API_KEY`), venue lookup and upcoming shows use Ticketmaster (`TICKETMASTER_API_KEY`), and searching online for an artist photo uses SerpApi (`SERPAPI_API_KEY`). All three have a free plan. Create an account with the service, copy your key, and in your Vercel project open Settings → Environment Variables and add it under exactly that name, without a `VITE_` prefix, so it stays on the server. Then redeploy from the Deployments tab so the app picks it up. SerpApi's free plan gives 250 photo searches a month, and a search only runs when you submit one. Without a key, the feature that needs it simply doesn't work and the rest of the app carries on; uploading your own artist photos never needs one.
 
 ## Keeping your database awake
 
@@ -43,13 +47,13 @@ When you have your own copy, two things still carry the original creator's detai
 
 Your copy of the code is in your GitHub account, in the repository Vercel created during setup. To edit a file there, open it, click the pencil icon at the top right, make your change, and click **Commit changes**. Vercel notices and updates your live app within about a minute.
 
-The row of social icons appears twice, at the bottom of the sign-in screen and at the bottom of Settings, and each place has its own list. For the sign-in screen, open `src/components/AuthScreen.jsx` and search for the comment `social links`. You'll find entries like this one:
+The row of social icons appears twice, at the bottom of the sign-in screen and at the bottom of Settings, and each place has its own list. For the sign-in screen, open `src/components/AuthScreen.jsx` and search for the comment `Social links`. You'll find entries like this one:
 
 ```js
 { href: 'https://www.threads.com/@annuhfloor', label: 'Threads', icon: ... },
 ```
 
-Replace each `href` with your own profile, and remove the entries you don't want. Then do the same in `src/components/ConcertTracker.jsx`, where the list sits under the comment `follow me on`.
+Replace each `href` with your own profile, and remove the entries you don't want. Then do the same in `src/components/ConcertTracker.jsx`, where the list is called `socialLinks`.
 
 The demo concerts are what someone sees after tapping **Try the demo**. They live in `src/lib/data.js`, in the list called `SAMPLE_CONCERTS`, and each one looks like this:
 

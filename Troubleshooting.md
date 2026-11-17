@@ -8,7 +8,7 @@ The first half of this page is for everyone. The second half only applies if you
 
 **An artist shows up twice.** The name was typed slightly differently in two shows, for example `nick cave` and `Nick Cave`. Open each of the two entries in the Artists tab to see which shows belong to it, then edit the shows with the wrong spelling. Once the names match, the entries merge by themselves.
 
-**A festival act isn't in the Artists tab.** Only artists listed under a festival's Acts are counted, so mentioning them in the notes isn't enough. Edit the festival and add them to the Acts section.
+**A festival act isn't in the Artists tab.** Only artists listed on a festival's **Lineup** tab are counted, so mentioning them in the notes isn't enough. Edit the festival and add them on its Lineup tab.
 
 **A ticket I added isn't on my other device.** That is how ticket files work: they are stored only on the device you added them on. Add the file again on the other device.
 
@@ -28,4 +28,4 @@ The first half of this page is for everyone. The second half only applies if you
 
 **I edited the code and now it won't start.** The browser can usually tell you what's wrong. Open the app on a computer, press **F12** (or Cmd + Option + I on a Mac) and click the **Console** tab. Errors are shown in red and usually name a file and a line number; a missing comma, bracket or quote mark is the usual culprit. If you can't find it, put the file back the way it was with `git restore` followed by the file's name, for example `git restore src/components/ConcertTracker.jsx`.
 
-**I lost my data.** A paused project keeps everything, but a deleted one is gone for good. If you have an export, restore it through **Settings → Data**. This is the reason to make one now and then; see [[Using the app]].
+**I lost my data.** A paused project keeps everything, but a deleted one is gone for good. If you have a complete backup, put it back under Settings → Offline & data → Backup & import, with **Restore complete backup**. This is the reason to make one now and then; see [[Using the app]].
