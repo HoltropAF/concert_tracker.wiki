@@ -8,8 +8,6 @@ Photos are shrunk before they're stored, so they don't eat your storage, and the
 
 Every photo ends up in one place too. **Memories**, the small camera icon on the Shows tab, is a wall of all your show photos, newest first; tap one to open its show. On a friend's page, the Photos tab shows the nights you shared, and you can tag who is actually in a picture to narrow it down to the ones they're in.
 
-<br clear="all">
-
 Artists can have a photo of their own, separate from any show. Open an artist, tap **Edit**, and either upload a picture or search for one online and pick from the results. In Settings you can choose how artist pages present their photos.
 
 And sometimes the app brings a memory to you. When today is the anniversary of a show you went to, an **On this day** bubble appears; tap it to revisit that night. You can switch this off under Settings → Shows & logging → Notifications.

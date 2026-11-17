@@ -10,6 +10,4 @@ To find shows you don't know about yet, tap **+** on the Shows tab and choose **
 
 When you see one you like, tap **Review show** (**3**). The app fills in the show for you, and you decide whether to save it as Want to go or as a show you're going to. **Copy invite** puts a short message about the show on your clipboard, ready to send to a friend.
 
-<br clear="all">
-
 The same idea works for artists and venues: on the Artists and Venues tabs you can keep a list of ones you still want to see or visit, separate from the ones you already have.

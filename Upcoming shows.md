@@ -6,13 +6,9 @@ An upcoming show has four tabs (**1**): General, Timetable, Tickets and Costs.
 
 **General** is your plan for the night. **Your evening** lists the moments that matter, such as where and when you meet, with a link that opens directions to the venue. Tap **Edit plans** (**2**) to change it. Below that you see who you're going with, and **Ready to go?** (**3**), a checklist for the things you don't want to forget. You can choose which items appear on it in Settings.
 
-<br clear="all">
-
 <img src="images/upcoming-timetable.png" align="left" hspace="14" width="230" alt="The Timetable tab: the schedule with four times, 1 the buttons to find times">
 
 **Timetable** holds the four times of the evening: doors, VIP start, show start and expected end. The app can look these up for you. **Find times** (**1**) checks Ticketmaster, MOJO and the venue's own website, and shows what each one says so you can accept it. When nothing is found, the links next to it open the source so you can look yourself, and **Enter times manually** lets you type them in. Times you enter yourself always win over what the app finds. Support acts and their start times can be added here too, and **Add to calendar** at the bottom puts the show in your phone's calendar with the saved times.
-
-<br clear="all">
 
 **Tickets** is where your ticket lives. Tap **+ Add ticket file** to save a PDF or image of it, up to 20 MB, and under **Ticket details** you can keep a link and a note for finding it again. Ticket files stay on the device you added them on and are removed after the show has passed, unless you choose to keep them. **Costs** shows what the night is costing you so far.
 

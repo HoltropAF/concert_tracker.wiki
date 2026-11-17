@@ -8,8 +8,6 @@ Some shows are more than five stars. For those there is the **all-time favourite
 
 **Tags** (**1**) are free labels for anything else you want to find again. The app comes with one, **Cried**, and **+ Add new…** lets you make your own, such as "front row" or "birthday". A show can have as many as you like, and you can filter your Shows list by them.
 
-<br clear="all">
-
 Besides tags, each show has a few fixed labels on the same tab: **genre** and **subgenre**, the **language** of the performance, the **venue size**, and whether you saw the artist as headliner, support, guest or at a festival. The Costs tab adds the kind of ticket you had, such as seated or VIP. You pick each from a list, which keeps the spelling the same everywhere, and the Stats page uses them for its breakdowns.
 
 Those lists are yours to change. Under Settings → Shows & logging → **Manage categories** you can add, rename and remove the options for music, the show, tickets and money. The app tells you there which ones you've never used, so the lists don't grow forever.

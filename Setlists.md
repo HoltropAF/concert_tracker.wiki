@@ -8,8 +8,6 @@ The fastest way to get a setlist is to let setlist.fm do the work. When you add 
 
 <img src="images/setlist-edit.png" align="left" hspace="14" width="230" alt="The setlist editor: 1 the setlist.fm link box, 2 the Song, Section and Medley buttons, 3 the handles for reordering, 4 the Edit button of a song, 5 a song's extra options">
 
-<br clear="all">
-
 You can also build or correct a setlist by hand. Choose **+ Song** (**2**), type the title and tap **Add**; the dropdown below decides whether it goes at the end, at the beginning, or after a particular song. **+ Section** adds a heading such as "Encore" or a note about where on stage something happened, and **+ Medley** groups several songs that were played as one. To change the order, drag a song by its handle or use the arrows (**3**), and remove one with the **×**.
 
 Every song has an **Edit** button (**4**) that opens a few extras (**5**). You can mark it as a medley or remix, or as unreleased at the time of the show. You can add a note, such as "acoustic version", and say whose song it was if it was a cover. If a guest joined for that song, pick them here; guests are added on the Overview tab first. And there are two small markers for the memories: **Cried here**, and **Changes nightly** for the slot in the set that is different at every show.

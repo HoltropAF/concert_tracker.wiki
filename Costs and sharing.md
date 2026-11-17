@@ -6,8 +6,6 @@ Costs are entered on the **Costs** tab when you add or edit a show. At the top y
 
 On the show's **Financial** tab you get the result: each line, the total, and what the night cost you per song. It closes with a one-line verdict that sets the price against your rating. The same numbers feed the spending charts in Stats, the average ticket price on artist and venue pages, and what you've spent together on a friend's page.
 
-<br clear="all">
-
 <img src="images/share.png" align="left" hspace="14" width="230" alt="The share screen: 1 image colours, 2 Customize export, 3 Copy as text and Copy as image, around a receipt-style preview">
 
 To share a show, open it and tap **Share**. The app turns it into a receipt: the artist, date and venue on top, then the details and the setlist. **Customize export** (**2**) decides what goes on it. You can combine the general details, the setlist, the costs and your notes, and choose whether the songs appear in the order they were played, grouped by album or from A to Z. **Image colours** (**1**) switches the receipt between light, dark, purple and blue.

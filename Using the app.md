@@ -10,8 +10,6 @@ Everything starts with the **+** button at the top right of the Shows tab.
 
 The next screen asks two things. First pick the kind of show (**1**): a concert, an online show or a festival. Then say where it stands (**2**). **I was there** is for a show you've already seen, **I'm going** for one you have a ticket for, and **Want to go** for your wishlist.
 
-<br clear="all">
-
 Then you get the form. Type the artist (**1**), then the date, venue, city and country; those are the only things the app needs. If the show is on setlist.fm, you can skip most of the typing: paste its link into the box under the date (**2**) and tap **Fill**, and the app fills in the details and the setlist for you.
 
 <img src="images/how-add-form.png" align="right" hspace="14" width="230" alt="The Add concert form: 1 the artist field, 2 the setlist.fm link box with the Fill button, 3 the four tabs, 4 the Save button">
@@ -21,8 +19,6 @@ Everything else is optional and spread over four tabs (**3**): **Overview** for 
 As you type an artist or friend, the app suggests names you've used before. Picking the suggestion keeps your lists free of duplicates.
 
 <img src="images/lineup.png" align="left" hspace="14" width="230" alt="A festival's Lineup tab: six acts over three days, three of them marked with a heart">
-
-<br clear="all">
 
 A **festival** works a little differently. It has a name, a start and end date, and a site, but the part that matters is the list of acts. Add each artist you saw, or paste the festival's setlist.fm link to import the line-up in one go. For a multi-day festival you can say which day each act played, and mark your favourites with a heart. The acts are what count: a festival called "Lowlands 2023" never appears in your Artists tab, but every act you list under it does, combined with any other time you saw them.
 
