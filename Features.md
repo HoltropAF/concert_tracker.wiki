@@ -2,7 +2,7 @@ settracker has five tabs along the bottom: Shows, Artists, Songs, Venues and Fri
 
 <img src="images/tab-shows.png" align="right" width="250" alt="The Shows tab: a count of shows attended, search and filters, and a list of show cards">
 
-**Shows** is the heart of the app: one list with everything you've been to, everything you have tickets for, and everything you'd still like to see. You can search it, sort it by date, rating or price, and filter it by year, type, friend, venue, genre or country. There is a compact view for when the list gets long, and a calendar view for when you think in dates.
+**Shows** is the heart of the app: one list with everything you've been to, everything you have tickets for, and everything you'd still like to see. You can search it, sort it by date, rating or price, and filter it by year, type, friend, venue, genre or country. There is a compact view for when the list gets long.
 
 A show can be a concert, a festival or a livestream, and it holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes. Shows you only hope to go to are saved as **Want to go** and turn into a normal show once you have a ticket.
 
