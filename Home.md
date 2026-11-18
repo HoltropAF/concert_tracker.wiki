@@ -1,6 +1,6 @@
 settracker is a personal concert log. You add the shows you've been to, rate the nights, keep the setlists, and over time it shows you the patterns: who you see most, where, with whom, and what it cost you.
 
-Most people never need more than the app itself. Open [settracker](https://settracker-theta.vercel.app/), enter your email, tap the link you receive, and you have a private log. If you'd rather look around first, tap **Try the demo** on the sign-in screen.
+Most people never need more than the app itself. Open [settracker](https://settracker-theta.vercel.app/), enter your email, tap the link you receive, and you have a private log. If you'd rather look around first, tap **Try the demo** on the sign-in screen. The demo lets you try setlist search and show discovery three times each; the other online lookups, such as photo search and venue lookup, need a (free) account.
 
 This wiki has three parts.
 
