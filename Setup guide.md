@@ -1,6 +1,18 @@
-You don't need this page to use settracker. Anyone can sign in to the [shared app](https://settracker-theta.vercel.app/) with an email address and start logging shows.
+There are three ways to use settracker, depending on how much you want to look after yourself.
 
-This guide is for having your own copy, with your own database and your own web address. It takes about twenty minutes, costs nothing, and involves no coding: you click through three websites and copy two values from one to the other. If you'd rather be led through it one screen at a time, the app has a [setup wizard](https://settracker-theta.vercel.app/setup.html) that covers the same ground, in English and Dutch.
+| Level | What you do | What depends on the maintainer |
+|---|---|---|
+| 1. Shared app | Sign in | Everything: hosting, the database, keeping it awake, updates |
+| 2. Your own copy | Set it up once, keep your database awake | Nothing |
+| 3. Your own fork | Set it up once, keep your database awake, pull in updates when you want them | Only the updates you choose to take |
+
+**Shared app.** Anyone can sign in to the [shared app](https://settracker-theta.vercel.app/) with an email address and start logging shows. The maintainer looks after the hosting, the database, keeping it awake and the updates, and you do nothing. The catch is that you depend on that: if the shared database is asleep, or the maintainer ever stops running it, you can't get in until it's back. That's why it's worth making a complete backup now and then ([[Using the app]] shows how), which you can restore into your own copy at any time.
+
+**Your own copy.** Steps 1 to 3 below give you your own version, on your own free Supabase and Vercel accounts. None of the maintainer's accounts are involved and it doesn't count against their limits, so your copy carries on whatever happens to the shared app. In return, keeping your free database awake is up to you; [Keeping your database awake](#keeping-your-database-awake) explains how. The Deploy button makes a plain copy, not a fork, so later improvements to settracker don't reach it. To bring your shows along, download a complete backup in the shared app and restore it in your copy.
+
+**Your own fork.** This is the same as your own copy, except that your code stays linked to the original. You can pull in updates with one click and change the code yourself. [Your own fork](#your-own-fork) at the end of this page shows the few steps that differ. Your shows move across the same way, with a complete backup and a restore.
+
+Setting up your own copy or fork takes about twenty minutes, costs nothing, and involves no coding: you click through three websites and copy two values from one to the other.
 
 The one thing to arrange first is a free **GitHub** account. GitHub is where your copy of the app is kept, and Vercel needs it to put that copy online. If you don't have one, go to [github.com/signup](https://github.com/signup), enter your email, choose a password and a username, and confirm with the code GitHub emails you. That's all; you never have to do anything on GitHub itself. For Supabase and Vercel you can then simply choose **Continue with GitHub**, so there are no extra passwords to remember. Supabase also lets you sign up with just an email address if you prefer.
 
@@ -75,3 +87,16 @@ The demo concerts are what someone sees after tapping **Try the demo**. They liv
 ```
 
 If you'd like to go further than this, or see your changes before they go live, the [[Developer guide]] shows how.
+
+## Your own fork
+
+A fork is your own copy of the code that remembers where it came from. Instead of the Deploy button in step 2, you make the fork first and then put it online:
+
+1. Sign in to GitHub, open [the settracker repository](https://github.com/HoltropAF/concert_tracker) and click **Fork**, then **Create fork**.
+2. Create your database as in step 1 above.
+3. In Vercel, choose **Add New → Project** and import `concert_tracker` from your own GitHub account. Open **Environment Variables**, add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` with the two values from Supabase, and click **Deploy**.
+4. Connect sign-in as in step 3 above.
+
+The app's [setup wizard](https://settracker-theta.vercel.app/setup.html) walks you through this same route one screen at a time, in English and Dutch.
+
+To update later, open your fork on GitHub and click **Sync fork**, then **Update branch**. Vercel notices and updates your live app within about a minute. Then open Supabase's **SQL Editor** once more and run the [setup script](https://github.com/HoltropAF/concert_tracker/blob/main/supabase-schema.sql) again, just as in step 1. It only adds what an update needs and leaves your shows, settings and photos alone, so running it after every sync is harmless. If you have changed files yourself and GitHub can't combine them with the update, it tells you so instead of updating; the [[Developer guide]] helps from there.

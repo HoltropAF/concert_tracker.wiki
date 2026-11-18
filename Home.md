@@ -20,6 +20,8 @@ This wiki has three parts.
 
 **What if I lose my phone?** Your log is stored online, so you sign in on the new phone and everything is there. Only ticket files stay on the device they were added on.
 
+**What if the shared app is down?** Usually its free database is napping, and it's back once the maintainer wakes it up; meanwhile the app shows the copy already on your phone. If you'd rather not depend on anyone, the [[Setup guide]] describes three levels of control, from the shared app to your own copy or fork, and you can move your shows across with a complete backup.
+
 **Can I get my data out?** Yes, as a complete backup or as a spreadsheet, at any time.
 
 **Can I change it or help?** The code is open under the MIT licence. The [[Developer guide]] shows how to work on it.
