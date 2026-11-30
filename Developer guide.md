@@ -16,6 +16,13 @@ Photos are shrunk before upload and stored in a private folder that only your ac
 
 When you edit a show, the app first writes the change to your device and updates the screen, so it feels instant and works offline. As soon as there is a connection it sends the change to Supabase. It sends only the fields you touched, and it checks that the show hasn't been changed from another device in the meantime; if it has, it fetches the latest version and applies your change on top. Changes made offline simply wait on the device until you're back online. For keeping your own copy of everything, see [[Using the app]].
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="images/how-sync-dark.svg">
+    <img src="images/how-sync-light.svg" width="880" alt="Editing a show: the change is saved on your phone first and waits there while you are offline; once online only the changed fields are sent, and if the show changed on another device the app gets the latest version and applies your change again before it is stored in Supabase">
+  </picture>
+</p>
+
 ## Under the hood
 
 Almost everything you see on screen is in one large file, `src/components/ConcertTracker.jsx`: the tabs, the show editor, the stats and the settings. Smaller pieces that were split off sit next to it in `src/components/`, such as the sign-in screen, the venue map and the Spotify matcher. `src/App.jsx` is the front door that decides whether to show sign-in, the demo or your log. All reading and writing of your data goes through `src/hooks/useSupabase.js`, with `useOfflineLibrary.js` looking after the copy on your device. The `src/lib/` folder holds logic that has no screen of its own, like setlist handling, backups and photos, and most of it comes with tests, kept beside the code as `*.test.js` files. The `tests/` folder holds the script that runs them all, `tests/run.mjs`, plus a few checks in `tests/audits/` that exercise the import, backup and share code inside the big component. `supabase-schema.sql` describes the database and is run once when you set up your own copy.
