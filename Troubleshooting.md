@@ -12,7 +12,7 @@ The first half of this page is for everyone. The second half only applies if you
 
 **A ticket I added isn't on my other device.** That is how ticket files work: they are stored only on the device you added them on. Add the file again on the other device.
 
-**Changes in Settings aren't saving.** Some settings, like the colour theme, apply right away. Most need the **Save** button at the top of the Settings page.
+**Changes in Settings aren't saving.** Tap **Save** in the bar that appears at the bottom of the screen; leaving Settings without it discards your changes. Light mode and the colour theme show straight away so you can compare them, but they are only kept once you save. A few actions don't wait for Save, such as switching between 5 and 10 stars.
 
 ## Running your own copy
 
@@ -24,7 +24,7 @@ The first half of this page is for everyone. The second half only applies if you
 
 **Setlist import, venue lookup or photo search doesn't work.** Each of these needs its own key in Vercel: `SETLISTFM_API_KEY`, `TICKETMASTER_API_KEY` or `SERPAPI_API_KEY`. Add the missing one under **Settings → Environment Variables**, without a `VITE_` prefix, and redeploy. [[Developer guide]] lists which feature uses which key.
 
-**"Sign in to use online lookups" or "You have used your demo tries".** Online lookups use paid services, so they are for signed-in people. In the demo you can try setlist search and show discovery three times each; after that, or for anything else, sign in with your email (it's free) and everything works. If you see this message while you *are* signed in, your sign-in has probably expired: sign out and in again.
+**"Sign in to use online lookups" or "You have used your demo tries".** Online lookups use paid services, so they are for signed-in people. In the demo you can try setlist search and show discovery three times each (all demo visitors also share a daily limit); after that, or for anything else, sign in with your email (it's free) and everything works. If you see this message while you *are* signed in, your sign-in has probably expired: sign out and in again.
 
 **I pushed a change and the app looks broken.** Give Vercel a minute to finish. If it's still broken, open **Deployments** in Vercel, find the last version that worked, and choose **Promote to Production** from its menu. Your app is back while you look for the cause.
 

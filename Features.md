@@ -62,7 +62,7 @@ From then on you can link the songs in your setlists to their Spotify versions, 
 
 A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night, spread over four tabs.
 
-**General** (panel **a**) is your plan: where and when you meet, a link that opens directions to the venue, who you're going with, and **Ready to go?**, a checklist for the things you don't want to forget. **Timetable** (panel **b**) holds the times of the evening: doors, show start and expected end, plus a VIP start if you switch that on in Settings. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
+**General** (panel **a**) is your plan: where and when you meet, a link that opens directions to the venue, who you're going with, and **Ready to go?**, a checklist for the things you don't want to forget. **Timetable** (panel **b**) holds the times of the evening: doors, show start, expected end and a VIP start. If you don't need the VIP row, switch it off in Settings under **Shows & logging**, or for a single show. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
 
 
 **Tickets** is where your ticket lives. You can save a PDF or image of it, with a link and a note for finding it again. Ticket files stay on the device you added them on. **Costs** shows what the night is costing you so far.
