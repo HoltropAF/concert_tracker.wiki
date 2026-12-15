@@ -139,6 +139,10 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 <br clear="all">
 
+## Share a show as a collage
+
+On the page of a show you attended, **Share as collage** makes a picture of it: the cover photo (when there is one), the ticket details, your rating and the setlist, with long setlists cut after the first songs. The picture is made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
+
 ## Mood colours
 
 A show page with a cover photo gets a soft stage-light glow at the top, in the main colour of that photo. The colour is worked out on your own device from the photo the app already shows; nothing extra is sent anywhere. It sways slowly, and stays still when Reduce Motion is on. The **Mood colours** switch under **Fun & motion** turns it off.
