@@ -139,6 +139,10 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 <br clear="all">
 
+## The ticket on a show page
+
+At the top of every show page the show appears as a ticket. Tap it to flip it over: the back lists the setlist (the first songs), who you went with, your rating and your note, and only what you have filled in. The first time you open a show you attended in the last week, its stub tears off. Older shows do not replay this. With Reduce Motion on, the ticket flips instantly and nothing tears.
+
 ## Countdown to a show
 
 Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on the day itself "Tonight!" with a soft glow. If you saved a show time, it also says how long is left (for example "in 2h 30m"). It shows on the show cards and in the **Up next** block on Stats, and it follows your phone's clock and time zone. With Reduce Motion on, the glow does not pulse.
