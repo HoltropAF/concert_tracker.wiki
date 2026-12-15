@@ -139,6 +139,10 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 <br clear="all">
 
+## Countdown to a show
+
+Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on the day itself "Tonight!" with a soft glow. If you saved a show time, it also says how long is left (for example "in 2h 30m"). It shows on the show cards and in the **Up next** block on Stats, and it follows your phone's clock and time zone. With Reduce Motion on, the glow does not pulse.
+
 ## Badges
 
 At the top of **Stats** is a **Badges** card (Settings has a link to it too). There are 28 badges, all worked out from the shows you have logged: your first show and first festival, how many shows, venues, cities and countries you have seen, seeing the same artist again and again, ratings, photos, setlists and notes, and a few fun extras such as two days in a row. Several have bronze, silver and gold levels. Badges you have not earned yet show as a silhouette with a hint on how to earn them.
