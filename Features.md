@@ -151,7 +151,7 @@ A show page with a cover photo gets a soft stage-light glow at the top, in the m
 
 ## Year in review
 
-On **Stats**, the **Year** segment opens a short slideshow of a year: how many shows you went to, your top artists, the act you saw most, your top venues, cities and countries, and your best-rated show. Use **Next** and **Back** to move through it, and the **Year** menu to look at earlier years. On the last slide, **Share as image** makes a picture on your device and hands it to your phone's share sheet (or downloads it). Nothing is uploaded by the app. Only shows you attended count, and slides with nothing to say are skipped.
+On **Stats**, the **Year** segment lets you pick a year (or **All time**) and **Play your year**. It opens a story of full-screen slides in bright, plain colours: how many shows you went to, your top artists, the act you saw most, your top venues, the cities, countries and kilometres between your venues, songs you heard live again and again, the friends you went out with most, your average and best ratings, your busiest month and longest run of months, your first and last show, and what you spent on tickets if you saved prices. Slides with nothing to say are skipped. Tap **Next** and **Back**, swipe or use the arrow keys, and tap **Share** on any slide to make a picture of it on your device and hand it to your phone's share sheet (or download it). Numbers count up, and with Reduce Motion on they just appear. Only shows you attended count, and nothing is uploaded by the app.
 
 ## The ticket on a show page
 
