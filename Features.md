@@ -143,7 +143,7 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 ## Share a show as a collage
 
-On the page of a show you attended, **Share as collage** makes a picture of it: the cover photo (when there is one), the ticket details, your rating and the setlist, with long setlists cut after the first songs. The picture is made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
+On the page of a show you attended, **Share as collage** opens a preview of a picture of it: the cover photo (when there is one), the ticket details, your rating and the setlist. Pick a **Square** or a **Story** format. A long setlist always fits: the text gets smaller and moves into more columns, and if it is still too long it is split over two pictures that you share together (use **Previous** and **Next** to look at each). Only an enormous setlist ends with "+N more". Nothing is shared until you tap **Share**. The pictures are made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
 
 ## Mood colours
 
