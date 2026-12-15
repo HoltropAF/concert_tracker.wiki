@@ -125,6 +125,8 @@ If the same person ended up in your log under two names, such as "Sophie" and "S
 
 **Venues** lists every place you've been and puts them on a map, with venues you'd still like to visit in their own colour. A venue's page shows how often you've been, what you've spent there, your average rating and how many artists you've seen, with a link that opens it in your maps app.
 
+The pins drop onto the map one after another (they just appear with Reduce Motion on). Under the map, a line tells you roughly how many kilometres lie between your venues, show to show, counted as a straight line in date order. It only uses map positions already saved in the app, so shows whose venue has no position yet are left out, and it needs no home address. As before, the map itself is drawn from OpenStreetMap tiles, which your device downloads from OpenStreetMap.
+
 There is room for the practical notes you'll want next time: parking, public transport, the website and the rooms inside the building. If a venue is missing from the map, a **Map positions** line appears on the Venues tab, where you let the app look the place up or put the pin there yourself.
 
 <br clear="all">
