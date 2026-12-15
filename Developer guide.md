@@ -88,3 +88,7 @@ If your change would be useful to everyone, open a pull request from your fork o
 One thing to be careful with: the app on your computer talks to the same database as your live app, because it uses the same two values. That's fine for layout and design work, but anything that changes or deletes data does so for real. If you want a safe playground, create a second free Supabase project, run `supabase-schema.sql` in it, and put its values in your `.env` instead.
 
 If a change breaks something, [[Troubleshooting]] covers a broken deploy, a crash on startup, and how to read error messages in the browser.
+
+## Previewing seasonal touches
+
+The seasonal touches (snow, fireworks, hearts, the Halloween bat and so on) only play in their own date window. To see one at any time, open the app with `?season=halloween` (or `snow`, `newyear`, `valentine`, `kingsday`, `easter`, `summer`, `sinterklaas` or `birthday`) added to the address; nothing is stored. Inside the app, **You → Look → Fun & motion → Seasons** has a Preview button for each one. Nothing plays while Reduce Motion is on.

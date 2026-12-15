@@ -40,7 +40,7 @@ Your log follows you: sign in with the same email on any phone or computer and y
 
 Your shows are stored online, so losing your phone doesn't lose your log. It's still worth keeping a copy of your own, especially before a big import or before trying something new.
 
-<img src="images/import-export.png" align="right" hspace="14" width="230" alt="Backup and import in Settings: 1 complete backup, 2 export as a spreadsheet, 3 import from XLSX, JSON or CSV">
+<img src="images/import-export.png" align="right" hspace="14" width="230" alt="Backup and import under You → Data: 1 complete backup, 2 export as a spreadsheet, 3 import from XLSX, JSON or CSV">
 
 Everything is in one place: tap **You** (the person icon, bottom right), open the **Data** tab, and then **Backup & import**. The screen tells you when you last made a backup and how many shows have never been in one.
 
