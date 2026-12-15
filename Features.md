@@ -155,7 +155,7 @@ On **Stats**, the **Year** segment opens a short slideshow of a year: how many s
 
 ## The ticket on a show page
 
-At the top of every show page the show appears as a ticket. Tap it to flip it over: the back lists the setlist (the first songs), who you went with, your rating and your note, and only what you have filled in. The first time you open a show you attended in the last week, its stub tears off. Older shows do not replay this. With Reduce Motion on, the ticket flips instantly and nothing tears.
+At the top of every show page the show is drawn as a small ticket with the artist, date and place. It is only a picture: tapping it does nothing. The first time you open a show you attended in the last week, its stub tears off once. Older shows do not replay this, and with Reduce Motion on nothing tears.
 
 ## Countdown to a show
 

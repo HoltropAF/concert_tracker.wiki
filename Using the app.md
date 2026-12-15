@@ -2,9 +2,9 @@ This page covers the things you'll do most: adding shows and festivals, and find
 
 ## Adding shows
 
-<img src="images/how-add-button.png" align="right" hspace="14" width="230" alt="The top of the Shows tab; the plus button next to the search bar adds a show, as does the round button in the middle of the bottom bar">
+<img src="images/how-add-button.jpg" align="right" hspace="14" width="230" alt="The Shows tab with 1 the plus button next to the search bar and 2 the round add button in the middle of the bottom bar, both of which add a show">
 
-Everything starts with the **+** button at the top right of the Shows tab.
+Everything starts with the **+** button (**1**) next to the search bar on the Shows tab, or with the round music-note button (**2**) in the middle of the bottom bar, which works from every screen.
 
 <img src="images/how-add-choice.png" align="left" hspace="14" width="230" alt="The Add a show screen: 1 marks the show type row, 2 marks the three choices I was there, I'm going and Want to go">
 
