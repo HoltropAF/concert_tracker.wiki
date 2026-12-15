@@ -167,6 +167,10 @@ Settings has five sections. **Shows & logging** covers how you record shows: 5 o
 
 When you delete a show, a bar at the bottom offers **Undo** for a few seconds.
 
+**Seasonal touches** are small surprises tied to the calendar, all behind the one switch and all off while Reduce Motion is on: snow (1 December to 6 January), a fireworks burst when you first open the app on New Year's Day, hearts when you give a top rating during Valentine's week (8 to 14 February), an orange tint on King's Day (27 April), a hidden egg in Settings around Easter, wristband-shaped confetti when you add or attend a festival from June to August, a spooky tint and an occasional bat from 25 to 31 October, and a greeting on 5 December.
+
+In **Account** you can add an optional **Birthday**. Day and month are enough; the year is optional. On the day the title wears a party hat and you get a burst of confetti. The birthday is stored with your other settings, so it is part of your complete backup and is removed by **Delete all data**.
+
 **Connections** links settracker to Spotify and decides which sites the app may consult for shows and times. **Offline & data** shows what is stored on your device and holds backup, import and export. **Account** shows who is signed in and is where you sign out. Changes are kept when you tap **Save**.
 
 <br clear="all">

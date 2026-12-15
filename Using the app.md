@@ -54,7 +54,7 @@ One thing a backup doesn't include is your ticket files. They are stored only on
 
 ## Who can see your data
 
-On the shared app, your log is yours alone. You sign in with your email address, and the database only ever hands a signed-in person their own shows, settings and photos, so no other user can see or change them. There is no advertising or tracking code in the app.
+On the shared app, your log is yours alone. You sign in with your email address, and the database only ever hands a signed-in person their own shows, settings and photos, so no other user can see or change them. There is no advertising or tracking code in the app. If you add an optional birthday in Settings > Account, it is stored with your other settings (on this device in guest mode, in your own account otherwise) and used only for a small surprise on the day.
 
 What is stored about you is your email address, for signing in, and whatever you put in your log. The shared app runs on a database owned by its maker, [@annuhfloor](https://www.threads.com/@annuhfloor). As with any online service, the person who runs the database is technically able to look inside it. If that matters to you, the [[Setup guide]] shows how to run your own copy, where you are the only one with access.
 
