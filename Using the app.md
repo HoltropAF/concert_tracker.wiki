@@ -2,7 +2,7 @@ This page covers the things you'll do most: adding shows and festivals, and find
 
 ## Adding shows
 
-<img src="images/how-add-button.png" align="right" hspace="14" width="230" alt="The top of the Shows tab with the plus button highlighted">
+<img src="images/how-add-button.png" align="right" hspace="14" width="230" alt="The top of the Shows tab; the plus button next to the search bar adds a show, as does the round button in the middle of the bottom bar">
 
 Everything starts with the **+** button at the top right of the Shows tab.
 
@@ -42,7 +42,7 @@ Your shows are stored online, so losing your phone doesn't lose your log. It's s
 
 <img src="images/import-export.png" align="right" hspace="14" width="230" alt="Backup and import in Settings: 1 complete backup, 2 export as a spreadsheet, 3 import from XLSX, JSON or CSV">
 
-Everything is in one place: tap **⋯** for Settings, open **Offline & data**, and then **Backup & import**. The screen tells you when you last made a backup and how many shows have never been in one.
+Everything is in one place: tap **You** (the person icon, bottom right), open the **Data** tab, and then **Backup & import**. The screen tells you when you last made a backup and how many shows have never been in one.
 
 A **complete backup** (**1**) is the one to make now and then. **Download** saves a single file with your shows, your preferences, the details of your friends and venues, and your uploaded photos. Put it somewhere safe, like Google Drive or iCloud. To put it back, tap **Restore** next to it and choose the file.
 
@@ -60,6 +60,6 @@ What is stored about you is your email address, for signing in, and whatever you
 
 A few features ask outside services for information, and to do that they send the name you're looking up: setlist.fm for setlists, Ticketmaster and MOJO for upcoming shows and times, OpenStreetMap to place a venue on the map and to draw the map itself, MusicBrainz for facts about an artist such as their debut and members, and an image search when you look for an artist photo. Spotify is only involved if you connect it yourself. Ticket files never leave your device.
 
-To remove your data, go to Settings → Offline & data → **Delete all data**. It deletes all your shows, your photos and every setting, and it cannot be undone, so make a backup first if you might want them back. Your sign-in email itself stays registered; ask the app's maker if you want that removed too.
+To remove your data, go to You → Data → **Delete all data**. It deletes all your shows, your photos and every setting, and it cannot be undone, so make a backup first if you might want them back. Your sign-in email itself stays registered; ask the app's maker if you want that removed too.
 
 That is all you need to get going. [[Features]] describes everything else the app can do: setlists, shows you have tickets for, your wishlist, photos, favourites, costs, sharing and settings.

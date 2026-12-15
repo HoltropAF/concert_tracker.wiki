@@ -1,8 +1,8 @@
-This page describes everything settracker can do. The app has five tabs along the bottom: Shows, Artists, Songs, Venues and Friends. Stats sit behind the small chart icon at the top left, and Settings behind the **⋯** at the top right. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Charts and Year) and **You** (your profile, settings, badges and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
-<img src="images/tab-shows.png" align="right" hspace="14" width="200" alt="The Shows tab: 57 shows attended, search and filters, the next upcoming show on top and the first show cards">
+<img src="images/tab-shows.jpg" align="right" hspace="14" width="200" alt="The Shows tab with the demo library: the slim strip under the title, search and filters, the upcoming shows, and the icon bar at the bottom with the round add button in the middle">
 
 **Shows** is the heart of the app: one list with everything you've been to, everything you have a ticket for, and everything you'd still like to see. A show can be a concert, a festival or a livestream, and it holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes.
 
@@ -22,7 +22,7 @@ The app also helps while you type. Artists, venues and friends you've used befor
 
 <img src="images/import-export.png" align="right" hspace="14" width="210" alt="Backup and import in Settings: 1 complete backup, 2 export as a spreadsheet, 3 import from XLSX, JSON or CSV">
 
-If your concert history already lives somewhere else, you can bring it in at once. Under Settings → Offline & data → **Backup & import**, the **Import** buttons (**3**) read a spreadsheet (XLSX or CSV) or a JSON file and show you what will be added before anything is saved. The same screen exports your shows as a spreadsheet (**2**) and makes a complete backup, photos included (**1**). [[Using the app]] explains those in more detail.
+If your concert history already lives somewhere else, you can bring it in at once. Under You → Data → **Backup & import**, the **Import** buttons (**3**) read a spreadsheet (XLSX or CSV) or a JSON file and show you what will be added before anything is saved. The same screen exports your shows as a spreadsheet (**2**) and makes a complete backup, photos included (**1**). [[Using the app]] explains those in more detail.
 
 <br clear="all">
 
@@ -46,7 +46,7 @@ All of this comes together on the **Songs** tab, which ranks every song you've h
 
 Spotify is optional, and connecting it takes a few minutes the first time, because Spotify asks every person to register a small "app" of their own. It is free and you only do it once.
 
-1. In settracker, open Settings → **Connections** and tap **Set up Spotify**. The guide there shows the exact web address of your settracker; keep it at hand.
+1. In settracker, open You → **Links** and tap **Set up Spotify**. The guide there shows the exact web address of your settracker; keep it at hand.
 2. Go to [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), sign in with your normal Spotify account, and create an app. The name and description can be anything.
 3. In that app's settings, add the address from step 1 as a **Redirect URI**, exactly as shown, and save.
 4. Copy the app's **Client ID**, paste it into the box in settracker, and save.
@@ -121,13 +121,13 @@ If the same person ended up in your log under two names, such as "Sophie" and "S
 
 ## Venues
 
-<img src="images/tab-venues.png" align="right" hspace="14" width="200" alt="The Venues tab: venues visited, shown as pins on a map of north-west Europe">
+<img src="images/tab-venues.jpg" align="right" hspace="14" width="200" alt="Library with the Venues segment selected: venues visited, shown as pins on a map of north-west Europe">
 
 **Venues** lists every place you've been and puts them on a map, with venues you'd still like to visit in their own colour. A venue's page shows how often you've been, what you've spent there, your average rating and how many artists you've seen, with a link that opens it in your maps app.
 
 The pins drop onto the map one after another (they just appear with Reduce Motion on). Under the map, a line tells you roughly how many kilometres lie between your venues, show to show, counted as a straight line in date order. It only uses map positions already saved in the app, so shows whose venue has no position yet are left out, and it needs no home address. As before, the map itself is drawn from OpenStreetMap tiles, which your device downloads from OpenStreetMap.
 
-There is room for the practical notes you'll want next time: parking, public transport, the website and the rooms inside the building. If a venue is missing from the map, a **Map positions** line appears on the Venues tab, where you let the app look the place up or put the pin there yourself.
+There is room for the practical notes you'll want next time: parking, public transport, the website and the rooms inside the building. If a venue is missing from the map, a **Map positions** line appears in Library → Venues, where you let the app look the place up or put the pin there yourself.
 
 <br clear="all">
 
@@ -151,7 +151,7 @@ A show page with a cover photo gets a soft stage-light glow at the top, in the m
 
 ## Year in review
 
-On **Stats**, the **Your 2026 in review** card opens a short slideshow of a year: how many shows you went to, your top artists, the act you saw most, your top venues, cities and countries, and your best-rated show. Use **Next** and **Back** to move through it, and the **Year** menu to look at earlier years. On the last slide, **Share as image** makes a picture on your device and hands it to your phone's share sheet (or downloads it). Nothing is uploaded by the app. Only shows you attended count, and slides with nothing to say are skipped.
+On **Stats**, the **Year** segment opens a short slideshow of a year: how many shows you went to, your top artists, the act you saw most, your top venues, cities and countries, and your best-rated show. Use **Next** and **Back** to move through it, and the **Year** menu to look at earlier years. On the last slide, **Share as image** makes a picture on your device and hands it to your phone's share sheet (or downloads it). Nothing is uploaded by the app. Only shows you attended count, and slides with nothing to say are skipped.
 
 ## The ticket on a show page
 
@@ -163,7 +163,7 @@ Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on th
 
 ## Badges
 
-At the top of **Stats** is a **Badges** card (Settings has a link to it too). There are 28 badges, all worked out from the shows you have logged: your first show and first festival, how many shows, venues, cities and countries you have seen, seeing the same artist again and again, ratings, photos, setlists and notes, and a few fun extras such as two days in a row. Several have bronze, silver and gold levels. Badges you have not earned yet show as a silhouette with a hint on how to earn them.
+Badges live in **You → Badges**, and the medal in the slim strip under the title opens them. There are 28 badges, all worked out from the shows you have logged: your first show and first festival, how many shows, venues, cities and countries you have seen, seeing the same artist again and again, ratings, photos, setlists and notes, and a few fun extras such as two days in a row. Several have bronze, silver and gold levels. Badges you have not earned yet show as a silhouette with a hint on how to earn them.
 
 Only shows you attended count: not your wishlist, not shows still to come, and a show entered twice counts once. When you unlock a badge you get a small pop, a burst of confetti and a message, once. Because badges come from your shows, they come back after you restore a backup; the app only remembers on each device which ones it has already celebrated. Delete all data starts a fresh log, which can celebrate again. The Celebrations switch under Fun & motion turns the confetti and messages off.
 
@@ -179,9 +179,9 @@ When it looks right, copy it as an image to paste into a chat or a post, or as p
 
 ## Settings
 
-<img src="images/settings.png" align="left" hspace="14" width="220" alt="The Settings overview with five rows: Shows and logging, Appearance and layout, Connections, Offline and data, Account">
+<img src="images/settings.jpg" align="left" hspace="14" width="220" alt="The You page with tabs Profile, Shows, Look, Links, Data and Badges, here on the Look tab">
 
-Settings has five sections. **Shows & logging** covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Appearance & layout** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages. It also holds **Fun & motion**, with five switches: Animations, Haptics (a short buzz on supported phones), Mood colours (a stage-light glow on show pages), Celebrations (confetti and friendly messages for milestones such as your 10th show) and Seasonal touches (gentle snow in December and early January). They take effect at once and are remembered on that device, and nothing moves, buzzes or snows while your device's Reduce Motion is on. Not sure where a setting lives? Type it in the search box at the top of Settings.
+**You** is one page with six tabs, no sub pages: **Profile** (your name, optional birthday, sign-out, help and links), **Shows** (shows and logging), **Look** (appearance and layout), **Links** (connections), **Data** (offline, backup and delete) and **Badges**. A search box at the top finds any setting. Shows & logging covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Look** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages. It also holds **Fun & motion**, with five switches: Animations, Haptics (a short buzz on supported phones), Mood colours (a stage-light glow on show pages), Celebrations (confetti and friendly messages for milestones such as your 10th show) and Seasonal touches (gentle snow in December and early January). They take effect at once and are remembered on that device, and nothing moves, buzzes or snows while your device's Reduce Motion is on. Not sure where a setting lives? Type it in the search box at the top of Settings.
 
 When you delete a show, a bar at the bottom offers **Undo** for a few seconds.
 

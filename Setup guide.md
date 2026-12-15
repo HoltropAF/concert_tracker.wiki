@@ -37,7 +37,7 @@ Sign-in works by emailing you a link, and Supabase needs to know where that link
 
 That's it. Open your address, enter your email, and tap the link you receive; it comes from Supabase and sometimes lands in spam. To put the app on your phone, open the address there and choose **Add to Home screen** from the Chrome menu on Android, or from the Share menu in Safari on iPhone.
 
-If you were already using the shared app, you can take your shows with you. In the shared app, go to Settings → Offline & data → Backup & import and tap **Download** under Complete backup. Then sign in to your own copy, open the same screen, and choose that file with **Restore** under Complete backup. Your shows, settings and photos come across; ticket files don't, since they only ever lived on your device.
+If you were already using the shared app, you can take your shows with you. In the shared app, go to You → Data → Backup & import and tap **Download** under Complete backup. Then sign in to your own copy, open the same screen, and choose that file with **Restore** under Complete backup. Your shows, settings and photos come across; ticket files don't, since they only ever lived on your device.
 
 Two things are worth doing afterwards, and both are described below: keeping your free database awake, and putting your own name on your copy. Setlist import, venue lookup and artist photo search need extra keys, which are optional and explained next. The [[Developer guide]] is where to go if you want to change the code or help improve settracker.
 
