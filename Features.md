@@ -139,6 +139,12 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 <br clear="all">
 
+## Badges
+
+At the top of **Stats** is a **Badges** card (Settings has a link to it too). There are 28 badges, all worked out from the shows you have logged: your first show and first festival, how many shows, venues, cities and countries you have seen, seeing the same artist again and again, ratings, photos, setlists and notes, and a few fun extras such as two days in a row. Several have bronze, silver and gold levels. Badges you have not earned yet show as a silhouette with a hint on how to earn them.
+
+Only shows you attended count: not your wishlist, not shows still to come, and a show entered twice counts once. When you unlock a badge you get a small pop, a burst of confetti and a message, once. Because badges come from your shows, they come back after you restore a backup; the app only remembers on each device which ones it has already celebrated. Delete all data starts a fresh log, which can celebrate again. The Celebrations switch under Fun & motion turns the confetti and messages off.
+
 ## Sharing a show
 
 <img src="images/share.png" align="right" hspace="14" width="210" alt="The share screen: 1 image colours, 2 Customize export, 3 Copy as text and Copy as image, around a receipt-style preview">
@@ -153,7 +159,9 @@ When it looks right, copy it as an image to paste into a chat or a post, or as p
 
 <img src="images/settings.png" align="left" hspace="14" width="220" alt="The Settings overview with five rows: Shows and logging, Appearance and layout, Connections, Offline and data, Account">
 
-Settings has five sections. **Shows & logging** covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Appearance & layout** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages.
+Settings has five sections. **Shows & logging** covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Appearance & layout** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages. It also holds **Fun & motion**, with four switches: Animations, Haptics (a short buzz on supported phones), Celebrations (confetti and friendly messages for milestones such as your 10th show) and Seasonal touches (gentle snow in December and early January). They take effect at once and are remembered on that device, and nothing moves, buzzes or snows while your device's Reduce Motion is on. Not sure where a setting lives? Type it in the search box at the top of Settings.
+
+When you delete a show, a bar at the bottom offers **Undo** for a few seconds.
 
 **Connections** links settracker to Spotify and decides which sites the app may consult for shows and times. **Offline & data** shows what is stored on your device and holds backup, import and export. **Account** shows who is signed in and is where you sign out. Changes are kept when you tap **Save**.
 
