@@ -139,6 +139,10 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 <br clear="all">
 
+## Mood colours
+
+A show page with a cover photo gets a soft stage-light glow at the top, in the main colour of that photo. The colour is worked out on your own device from the photo the app already shows; nothing extra is sent anywhere. It sways slowly, and stays still when Reduce Motion is on. The **Mood colours** switch under **Fun & motion** turns it off.
+
 ## Year in review
 
 On **Stats**, the **Your 2026 in review** card opens a short slideshow of a year: how many shows you went to, your top artists, the act you saw most, your top venues, cities and countries, and your best-rated show. Use **Next** and **Back** to move through it, and the **Year** menu to look at earlier years. On the last slide, **Share as image** makes a picture on your device and hands it to your phone's share sheet (or downloads it). Nothing is uploaded by the app. Only shows you attended count, and slides with nothing to say are skipped.
