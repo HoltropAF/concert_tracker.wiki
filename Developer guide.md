@@ -92,3 +92,13 @@ If a change breaks something, [[Troubleshooting]] covers a broken deploy, a cras
 ## Previewing seasonal touches
 
 The seasonal touches (snow, fireworks, hearts, the Halloween bat and so on) only play in their own date window. To see one at any time, open the app with `?season=halloween` (or `snow`, `newyear`, `valentine`, `kingsday`, `easter`, `summer`, `sinterklaas` or `birthday`) added to the address; nothing is stored. Inside the app, **You → Look → Fun & motion → Seasons** has a Preview button for each one. Nothing plays while Reduce Motion is on.
+
+## Branches and releases (for maintainers)
+
+Work flows `feature/*` -> `dev` -> `main`, and Vercel only builds `main`.
+
+- **Feature work**: branch off `dev` (for example `feature/year-story`) and open a pull request into `dev`. The GitHub check (tests and build, `.github/workflows/check.yml`) runs on every push and every pull request, whatever the branch, so it also runs for pull requests into `dev`. Vercel does not build these branches.
+- **Releases**: collect several changes on `dev`, then bump the version (`package.json`, the lockfile and `APP_VERSION` in `ConcertTracker.jsx`) and add one entry per release to `public/changelog.md`. Open ONE pull request `dev` -> `main` and merge it with a **merge commit** (not a squash), so `dev` and `main` keep the same history and `dev` never needs resetting. Merging to `main` is the one thing that triggers a Vercel build and updates the live app.
+- **Why**: Vercel's free plan limits deployments, and every branch push used to start a build. `vercel.json` has `"ignoreCommand": "[ \"$VERCEL_GIT_COMMIT_REF\" != \"main\" ]"`: Vercel runs it before each build and skips the build when it exits 0, which it does for every branch except `main`. Branch previews are therefore off; to look at a change before a release, run it locally.
+- **Preview locally**: `npm ci`, then `npm run dev` (or `npm run build && npm run preview` for a production build); in guest mode no Supabase project is needed. Check a seasonal touch with `?season=halloween`.
+- **Keeping `dev` level**: after a release `dev` and `main` hold the same content. If `dev` ever falls behind `main` (the very first release, v1.1.62, was merged straight into `main`, and a hotfix on `main` would do the same), bring it up with `git checkout dev && git merge --ff-only main` and push.
