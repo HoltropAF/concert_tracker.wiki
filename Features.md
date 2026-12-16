@@ -1,4 +1,4 @@
-This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Charts and Year) and **You** (your profile, settings, badges and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Charts, Year and Bands) and **You** (your profile, settings, badges and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
@@ -137,7 +137,7 @@ There is room for the practical notes you'll want next time: parking, public tra
 
 On a show's **Costs** tab you record what kind of ticket you had and what it cost. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
 
-**Stats** turns the whole log into numbers and charts. **Summary** shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick; **Charts** goes deeper; **Year** is the story of a year, described below. You can hide the charts you don't care about in You → Look → Summary & stats.
+**Stats** turns the whole log into numbers and charts. **Summary** shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick; **Charts** goes deeper; **Year** is the story of a year and **Bands** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
 
 <br clear="all">
 
@@ -153,6 +153,24 @@ A show page with a cover photo gets a soft stage-light glow at the top, in the m
 
 On **Stats**, the **Year** segment lets you pick a year (or **All time**) and **Play your year**. It opens a story of full-screen slides in bright, plain colours: how many shows you went to, your top artists, the act you saw most, your top venues, the cities, countries and kilometres between your venues, songs you heard live again and again, the friends you went out with most, your average and best ratings, your busiest month and longest run of months, your first and last show, and what you spent on tickets if you saved prices. Slides with nothing to say are skipped. Tap **Next** and **Back**, swipe or use the arrow keys, and tap **Share** on any slide to make a picture of it on your device and hand it to your phone's share sheet (or download it). Numbers count up, and with Reduce Motion on they just appear. Only shows you attended count, and nothing is uploaded by the app.
 
+## Festival wristbands
+
+<img src="images/festival-bands.jpg" align="right" hspace="14" width="200" alt="Stats, Bands: one wristband per festival">
+
+On **Stats**, the **Bands** segment shows one wristband for every festival you attended, with the number of editions, days and acts. Tap a band to open the festival page. A year at the end of the name is ignored, so "Lowlands 2023" and "Lowlands" are the same festival.
+
+<img src="images/festival-page.jpg" align="right" hspace="14" width="200" alt="A festival page with the editions stacked as little bands and the Days segment">
+
+The page shows the big band, the dates and place, and every edition as a little band you can tap. Under it are three segments:
+
+- **Days**: the acts you saw per day with your hearts and ratings. Tap an act to add a time, a stage and a one-line note.
+- **Stats**: acts, days, artists that are new to you, the stage you saw most, the average rating per day, the editions side by side, who went with you ("went together 3×") and the festival badges.
+- **Memories**: a **Camped** and a **Muddy** tag, one sentence about the best moment of each day, and a "My Lowlands 2023" picture with the band and your top 5 acts to share. The picture is drawn on your device.
+
+The time, stage, notes, sentences and tags are saved with your settings: they are in the complete backup and are removed by **Delete all data**. They are not in the spreadsheet export.
+
+<br clear="all">
+
 ## The ticket on a show page
 
 At the top of every show page the show is drawn as a small ticket with the artist, date and place. It is only a picture: tapping it does nothing. The first time you open a show you attended in the last week, its stub tears off once. Older shows do not replay this, and with Reduce Motion on nothing tears.
@@ -165,7 +183,7 @@ Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on th
 
 <img src="images/badges.jpg" align="right" hspace="14" width="200" alt="You, Badges: your level and XP, a showcase of pinned badges and the badges closest to unlocking">
 
-Badges live in **You → Badges**, and the medal in the slim strip under the title opens them. There are 104 of them, all worked out from the shows you have logged and a few things you do in the app, in twelve categories: **Shows**, **Festivals**, **Artists**, **Venues & cities**, **Travel**, **Songs & setlists**, **Ratings & notes**, **Friends**, **Streaks & dates**, **Collector**, **Seasonal** and **Secret**. Most badges have levels (bronze, silver, gold and, for the big ladders, platinum and diamond); a locked badge shows as a silhouette with a hint on how to earn it. Secret badges stay hidden as ??? until you unlock them.
+Badges live in **You → Badges**, and the medal in the slim strip under the title opens them. There are 108 of them, all worked out from the shows you have logged and a few things you do in the app, in twelve categories: **Shows**, **Festivals**, **Artists**, **Venues & cities**, **Travel**, **Songs & setlists**, **Ratings & notes**, **Friends**, **Streaks & dates**, **Collector**, **Seasonal** and **Secret**. Most badges have levels (bronze, silver, gold and, for the big ladders, platinum and diamond); a locked badge shows as a silhouette with a hint on how to earn it. Secret badges stay hidden as ??? until you unlock them.
 
 Every level you reach earns XP, and XP lifts you through levels with titles, from Newcomer up to Living legend. At the top of the page are your level, a **Showcase** of up to three badges you pinned (open an earned badge and choose **Pin to showcase**), and the badges **closest to unlocking**. Below that you can search and filter by category, or by earned and locked. Open any badge to see its levels, and share an earned one as a picture made on your device.
 
