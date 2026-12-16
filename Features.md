@@ -143,7 +143,7 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 ## Share a show as a collage
 
-On the page of a show you attended, **Share as collage** opens a preview of a picture of it: the cover photo (when there is one), the ticket details, your rating and the setlist. Pick a **Square** or a **Story** format. A long setlist always fits: the text gets smaller and moves into more columns, and if it is still too long it is split over two pictures that you share together (use **Previous** and **Next** to look at each). Only an enormous setlist ends with "+N more". Nothing is shared until you tap **Share**. The pictures are made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
+Tap **Share** on a show you attended and a small pop-up asks what to share: the **Receipt** (below) or the **Collage**. The collage is a preview of a picture of the show: the cover photo (when there is one), the date and place, your rating and the setlist. Pick a **Square** or a **Story** format. A long setlist always fits: the text gets smaller and moves into more columns, and if it is still too long it is split over two pictures that you share together (use **Previous** and **Next** to look at each). Only an enormous setlist ends with "+N more". Nothing is shared until you tap **Share**. The pictures are made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
 
 ## Mood colours
 
@@ -152,6 +152,8 @@ A show page with a cover photo gets a soft stage-light glow at the top, in the m
 ## Year in review
 
 On **Stats**, the **Year** segment lets you pick a year (or **All time**) and **Play your year**. It opens a story of full-screen slides in bright, plain colours: how many shows you went to, your top artists, the act you saw most, your top venues, the cities, countries and kilometres between your venues, songs you heard live again and again, the friends you went out with most, your average and best ratings, your busiest month and longest run of months, your first and last show, and what you spent on tickets if you saved prices. Slides with nothing to say are skipped. Tap **Next** and **Back**, swipe or use the arrow keys, and tap **Share** on any slide to make a picture of it on your device and hand it to your phone's share sheet (or download it). Numbers count up, and with Reduce Motion on they just appear. Only shows you attended count, and nothing is uploaded by the app.
+
+When your shows have cover photos, the story uses them: the most-seen act and the best-rated show show their cover, and a last slide, **Your year in pictures**, collects up to six covers. Only photos you already stored are used, and a slide without a photo looks as before.
 
 ## Festival wristbands
 
@@ -189,9 +191,11 @@ Only shows you attended count: not your wishlist, not shows still to come, not c
 
 ## Sharing a show
 
+<img src="images/share-popup.jpg" align="left" hspace="14" width="190" alt="The Share pop-up: Receipt or Collage, a centred card with the show dimmed behind it">
+
 <img src="images/share.png" align="right" hspace="14" width="210" alt="The share screen: 1 image colours, 2 Customize export, 3 Copy as text and Copy as image, around a receipt-style preview">
 
-Tap **Share** on any show and the app turns it into a receipt: the artist, date and venue on top, then the details and the setlist. You decide what goes on it by combining the general details, the setlist, the costs and your notes, and you choose whether the songs appear in the order they were played, grouped by album or from A to Z. The receipt comes in light, dark, purple and blue.
+Tap **Share** on any show (on a show you attended, choose **Receipt** in the pop-up) and the app turns it into a receipt: the artist, date and venue on top, then the details and the setlist. You decide what goes on it by combining the general details, the setlist, the costs and your notes, and you choose whether the songs appear in the order they were played, grouped by album or from A to Z. The receipt comes in light, dark, purple and blue.
 
 When it looks right, copy it as an image to paste into a chat or a post, or as plain text.
 
