@@ -1,4 +1,4 @@
-This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Year and Bands) and **You** (your profile, settings, badges and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Year, Bands and Badges) and **You** (your profile, settings and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
@@ -171,19 +171,15 @@ The time, stage, notes, sentences and tags are saved with your settings: they ar
 
 <br clear="all">
 
-## The ticket on a show page
-
-At the top of every show page the show is drawn as a small ticket with the artist, date and place. It is only a picture: tapping it does nothing. The first time you open a show you attended in the last week, its stub tears off once. Older shows do not replay this, and with Reduce Motion on nothing tears.
-
 ## Countdown to a show
 
 Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on the day itself "Tonight!" with a soft glow. If you saved a show time, it also says how long is left (for example "in 2h 30m"). It shows on the show cards and in the **Up next** block on Stats, and it follows your phone's clock and time zone. With Reduce Motion on, the glow does not pulse.
 
 ## Badges
 
-<img src="images/badges.jpg" align="right" hspace="14" width="200" alt="You, Badges: your level and XP, a showcase of pinned badges and the badges closest to unlocking">
+<img src="images/badges.jpg" align="right" hspace="14" width="200" alt="Stats, Badges: your level and XP, a showcase of pinned badges and the badges closest to unlocking">
 
-Badges live in **You → Badges**, and the medal in the slim strip under the title opens them. There are 108 of them, all worked out from the shows you have logged and a few things you do in the app, in twelve categories: **Shows**, **Festivals**, **Artists**, **Venues & cities**, **Travel**, **Songs & setlists**, **Ratings & notes**, **Friends**, **Streaks & dates**, **Collector**, **Seasonal** and **Secret**. Most badges have levels (bronze, silver, gold and, for the big ladders, platinum and diamond); a locked badge shows as a silhouette with a hint on how to earn it. Secret badges stay hidden as ??? until you unlock them.
+Badges live in **Stats → Badges**, and the medal in the slim strip under the title opens them. There are 108 of them, all worked out from the shows you have logged and a few things you do in the app, in twelve categories: **Shows**, **Festivals**, **Artists**, **Venues & cities**, **Travel**, **Songs & setlists**, **Ratings & notes**, **Friends**, **Streaks & dates**, **Collector**, **Seasonal** and **Secret**. Most badges have levels (bronze, silver, gold and, for the big ladders, platinum and diamond); a locked badge shows as a silhouette with a hint on how to earn it. Secret badges stay hidden as ??? until you unlock them.
 
 Every level you reach earns XP, and XP lifts you through levels with titles, from Newcomer up to Living legend. At the top of the page are your level, a **Showcase** of up to three badges you pinned (open an earned badge and choose **Pin to showcase**), and the badges **closest to unlocking**. Below that you can search and filter by category, or by earned and locked. Open any badge to see its levels, and share an earned one as a picture made on your device.
 
@@ -209,7 +205,7 @@ When it looks right, copy it as an image to paste into a chat or a post, or as p
 
 When you delete a show, a bar at the bottom offers **Undo** for a few seconds.
 
-**Seasonal touches** are small surprises tied to the calendar, all behind the one switch and all off while Reduce Motion is on: snow (1 December to 6 January), a fireworks burst when you first open the app on New Year's Day, hearts when you give a top rating during Valentine's week (8 to 14 February), an orange tint on King's Day (27 April), a hidden egg at the bottom of You → Profile around Easter, wristband-shaped confetti when you add or attend a festival from June to August, a spooky tint and an occasional bat from 25 to 31 October, and a greeting on 5 December.
+**Seasonal touches** are small surprises tied to the calendar, all behind the one switch and all off while Reduce Motion is on: snow (1 December to 31 January), a fireworks burst when you first open the app on New Year's Day, hearts when you give a top rating during Valentine's week (8 to 14 February), an orange tint on King's Day (27 April), a hidden egg at the bottom of You → Profile around Easter, wristband-shaped confetti when you add or attend a festival from June to August, a spooky tint and an occasional bat from 25 to 31 October, and a greeting on 5 December.
 
 To see which touches are on right now and which come next, open **Seasons** in You → Look → Fun & motion (or tap the season in the slim strip under the title). Every season is listed with its dates, **ACTIVE NOW** when it is on, when it starts next, its own switch and a **Preview** button that plays it for a few seconds; one switch at the top turns them all off. Previews are off while Reduce Motion is on, and the switches are saved on that device only.
 

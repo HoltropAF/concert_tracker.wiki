@@ -26,6 +26,23 @@ To change a show later, tap it to open it and then tap **Edit** at the top right
 
 <br clear="all">
 
+### Importing a list of shows with an AI
+
+On **Add a show**, **Import from an AI** helps when your concerts live in a list, a spreadsheet or your memory. The app gives you a ready-made prompt: copy it, give it to an AI together with your list, and paste the answer into the box. The app sends nothing anywhere.
+
+Choose what the shows are (**I was there**, **I'm going** or **Want to go**), tap **Check the list** and you see a preview: what is ready, what is already in your log (left out unless you tick the box) and which lines need a fix, with the reason. Nothing is saved until you tap **Save**.
+
+The format is one show per line, fields separated by `|`:
+
+```
+settracker import v1
+date | artist | venue | city | country | type | rating | notes
+2023-10-14 | The National | AFAS Live | Amsterdam | Netherlands | concert | 4 | Great night
+2023-08-18 | Lowlands | Walibi Holland | Biddinghuizen | Netherlands | festival | 5 |
+```
+
+Only the date and the artist are needed (for **Want to go** the date may be empty). `type` is `concert` or `festival`, `rating` a whole number from 1 to 5 and `notes` a short text. Dates are best as YYYY-MM-DD; day-month-year (14-10-2023) and "14 Oct 2023" are understood too. Code fences, the header line, bullets and markdown tables in the AI's answer are fine. **Restore a backup** on the same screen restores a complete backup, just like **You → Data**.
+
 ## Finding them again
 
 <img src="images/how-find.png" align="right" hspace="14" width="230" alt="The Shows list: 1 the search bar, 2 Sort and Filters, 3 the compact view button">
