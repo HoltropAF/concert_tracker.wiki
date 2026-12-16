@@ -30,7 +30,7 @@ To change a show later, tap it to open it and then tap **Edit** at the top right
 
 On **Add a show**, **Import from an AI** helps when your concerts live in a list, a spreadsheet or your memory. The app gives you a ready-made prompt: copy it, give it to an AI together with your list, and paste the answer into the box. The app sends nothing anywhere.
 
-Choose what the shows are (**I was there**, **I'm going** or **Want to go**), tap **Check the list** and you see a preview: what is ready, what is already in your log (left out unless you tick the box) and which lines need a fix, with the reason. Nothing is saved until you tap **Save**.
+It works in four small steps (**copy the prompt**, **paste the answer**, **choose what the shows are**: **I was there**, **I'm going** or **Want to go**, then **check and save**). **Check the list** shows a preview: what is ready, what is already in your log (left out unless you tick the box) and which lines need a fix, with the reason. Nothing is saved until you tap **Save**.
 
 The format is one show per line, fields separated by `|`:
 

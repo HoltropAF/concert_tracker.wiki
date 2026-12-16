@@ -1,4 +1,4 @@
-This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Year, Bands and Badges) and **You** (your profile, settings and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Year, Festivals and Badges) and **You** (your profile, settings and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
@@ -137,7 +137,7 @@ There is room for the practical notes you'll want next time: parking, public tra
 
 On a show's **Costs** tab you record what kind of ticket you had and what it cost. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
 
-**Stats** turns the whole log into numbers and charts. **Summary** shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick; **Year** is the story of a year and **Bands** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
+**Stats** turns the whole log into numbers and charts. **Summary** shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick; **Year** is the story of a year and **Festivals** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
 
 <br clear="all">
 
@@ -153,13 +153,13 @@ A show page with a cover photo gets a soft stage-light glow at the top, in the m
 
 On **Stats**, the **Year** segment lets you pick a year (or **All time**) and **Play your year**. It opens a story of full-screen slides in bright, plain colours: how many shows you went to, your top artists, the act you saw most, your top venues, the cities, countries and kilometres between your venues, songs you heard live again and again, the friends you went out with most, your average and best ratings, your busiest month and longest run of months, your first and last show, and what you spent on tickets if you saved prices. Slides with nothing to say are skipped. Tap **Next** and **Back**, swipe or use the arrow keys, and tap **Share** on any slide to make a picture of it on your device and hand it to your phone's share sheet (or download it). Numbers count up, and with Reduce Motion on they just appear. Only shows you attended count, and nothing is uploaded by the app.
 
-When your shows have cover photos, the story uses them: the most-seen act and the best-rated show show their cover, and a last slide, **Your year in pictures**, collects up to six covers. Only photos you already stored are used, and a slide without a photo looks as before.
+When your shows have cover photos, the story uses them: the most-seen act and the best-rated show put their cover behind the text, and a last slide, **Your year in pictures**, shows one big cover with three small ones (plain tiles when there are fewer). The best show is the one rated 5 stars; if several are, the one you cried at, then an all-time favourite, otherwise the first of the year. Only photos you already stored are used, and a slide without a photo looks as before.
 
 ## Festival wristbands
 
-<img src="images/festival-bands.jpg" align="right" hspace="14" width="200" alt="Stats, Bands: one wristband per festival">
+<img src="images/festival-bands.jpg" align="right" hspace="14" width="200" alt="Stats, Festivals: one wristband per festival">
 
-On **Stats**, the **Bands** segment shows one wristband for every festival you attended, with the number of editions, days and acts. Tap a band to open the festival page. A year at the end of the name is ignored, so "Lowlands 2023" and "Lowlands" are the same festival.
+On **Stats**, the **Festivals** segment shows one wristband for every festival you attended, with the number of editions, days and acts. Tap a band to open the festival page. A year at the end of the name is ignored, so "Lowlands 2023" and "Lowlands" are the same festival.
 
 <img src="images/festival-page.jpg" align="right" hspace="14" width="200" alt="A festival page with the editions stacked as little bands and the Days segment">
 
