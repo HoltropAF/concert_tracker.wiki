@@ -1,4 +1,4 @@
-This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Charts, Year and Bands) and **You** (your profile, settings, badges and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar of icons along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round music-note button in the middle that adds a show, **Stats** (Summary, Year and Bands) and **You** (your profile, settings, badges and data). Press and hold an icon to see its name. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
@@ -137,7 +137,7 @@ There is room for the practical notes you'll want next time: parking, public tra
 
 On a show's **Costs** tab you record what kind of ticket you had and what it cost. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
 
-**Stats** turns the whole log into numbers and charts. **Summary** shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick; **Charts** goes deeper; **Year** is the story of a year and **Bands** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
+**Stats** turns the whole log into numbers and charts. **Summary** shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick; **Year** is the story of a year and **Bands** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
 
 <br clear="all">
 
