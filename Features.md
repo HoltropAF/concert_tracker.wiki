@@ -101,7 +101,7 @@ Sometimes the app brings a memory to you. When today is the anniversary of a sho
 
 ## Artists
 
-<img src="images/artist-page.png" align="right" hspace="14" width="200" alt="An artist page: the name, times seen live, tabs for Overview, Shows, Songs and Info, and your rating, their country, debut year and number of albums">
+<img src="images/artist-page.png" align="right" hspace="14" width="200" alt="An artist page: the name, times seen live, tabs for Overview, Shows, Songs and Info, and your rating, their country, debut year and fandom">
 
 You never add an artist on its own. **Artists** collects everyone you've seen live, whether they headlined, opened for someone else, or played a festival you went to. Tap one for their page: how often you've seen them, your average rating, where they're from, when they debuted, how many albums they have and what a ticket cost you on average. Further tabs list every show you saw them at and every song you've heard them play.
 
