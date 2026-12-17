@@ -153,7 +153,7 @@ Tap the star on one song to make it the **song of the night** and write why. Mom
 
 <img src="images/where-you-were.jpg" align="left" hspace="14" width="200" alt="Where you were: the layout choice, the venue drawing with a map pin, the arrow buttons and the block and row boxes">
 
-**Where you were:** on a past show, tap the picture at the top (it says **Tap for venue**) and it turns into the venue drawing; tap **Add your pin** or **Edit pin**, then tap the drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is a general end stage and two arena stages (a runway into a U-shaped pit, and an I stage with standing blocks S1 to S6). Ziggo Dome shows also get two drawings of that hall, with its section numbers, and BTS shows the centre stage from Paris. You can add your own by pasting a layout code. Tap the drawing again to go back to the picture, and **Add a picture of where I was** puts it next to the setlist sheet when you share.
+**Where you were:** on a past show, tap the picture at the top (it says **Tap for venue**) and it turns into the venue drawing; tap **Add your pin** or **Edit pin**, then tap the drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is a general end stage and two arena stages (a runway into a U-shaped pit, and an S-shaped stage with standing blocks S1 to S6). Ziggo Dome shows also get two drawings of that hall, with its section numbers, and BTS shows the centre stage from Paris. You can add your own by pasting a layout code. Tap the drawing again to go back to the picture, and **Add a picture of where I was** puts it next to the setlist sheet when you share.
 
 <br clear="all">
 
