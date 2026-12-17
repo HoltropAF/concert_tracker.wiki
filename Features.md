@@ -149,7 +149,7 @@ Tap the star on one song to make it the **song of the night** and write why. Mom
 
 **Make a Spotify playlist of this night** (with Spotify connected) shows what goes in, in the order of the night, and lists the songs that are not linked. Nothing is made until you tap **Create private playlist**.
 
-**Where you were:** on a past show, tap the venue drawing to drop your pin and add block and row if you like. There is an end-stage and a centre-stage drawing, and you can add your own by pasting a layout code.
+**Where you were:** on a past show, tap the venue drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is an end-stage drawing and a centre-stage one (BTS in Paris), and you can add your own by pasting a layout code.
 
 ## Share a show as a collage
 
