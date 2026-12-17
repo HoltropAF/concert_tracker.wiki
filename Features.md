@@ -169,7 +169,7 @@ When your shows have cover photos, the story uses them: the most-seen act and th
 
 <img src="images/festival-bands.jpg" align="right" hspace="14" width="200" alt="Stats, Festivals: one wristband per festival">
 
-On **Stats**, the **Festivals** segment shows one wristband for every festival you attended, with the number of editions, days and acts. Tap a band to open the festival page. A year at the end of the name is ignored, so "Lowlands 2023" and "Lowlands" are the same festival.
+On **Stats**, the **Festivals** segment shows one wristband for every festival you attended, with the number of editions, days and acts. Tap a band to open the festival page. A year at the end of the name is ignored, so "Lowlands 2023" and "Lowlands" are the same festival. The bands come in three colour families, Sunset, Dusk and Meadow, which you choose on the same page.
 
 <img src="images/festival-page.jpg" align="right" hspace="14" width="200" alt="A festival page with the editions stacked as little bands and the Days segment">
 
