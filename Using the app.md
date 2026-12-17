@@ -2,9 +2,9 @@ This page covers the things you'll do most: adding shows and festivals, and find
 
 ## Adding shows
 
-<img src="images/how-add-button.jpg" align="right" hspace="14" width="230" alt="The Shows tab with 1 the plus button next to the search bar and 2 the round add button in the middle of the bottom bar, both of which add a show">
+<img src="images/how-add-button.jpg" align="right" hspace="14" width="230" alt="The Shows tab with 1 the plus button next to the search bar and 2 the round compass button in the middle of the bottom bar, both of which add a show">
 
-Everything starts with the **+** button (**1**) next to the search bar on the Shows tab, or with the round music-note button (**2**) in the middle of the bottom bar, which works from every screen.
+Everything starts with the **+** button (**1**) above the search bar on the Shows tab, or with the round compass button (**2**) in the middle of the bottom bar, which works from every screen.
 
 <img src="images/how-add-choice.png" align="left" hspace="14" width="230" alt="The Add a show screen: 1 marks the show type row, 2 marks the three choices I was there, I'm going and Want to go">
 
@@ -18,9 +18,9 @@ Everything else is optional and spread over four tabs (**3**): **Overview** for 
 
 As you type an artist or friend, the app suggests names you've used before. Picking the suggestion keeps your lists free of duplicates.
 
-<img src="images/lineup.png" align="left" hspace="14" width="230" alt="A festival's Lineup tab: 24 acts over four days, with the number of hearted acts, a rating per day and each act's rating">
+<img src="images/lineup.png" align="left" hspace="14" width="230" alt="A festival's Lineup tab: six acts seen over three days, listed per day, with the hearted ones marked">
 
-A **festival** works a little differently. It has a name, a start and end date, and a site, but the part that matters is the list of acts. Add each artist you saw, or paste the festival's setlist.fm link to import the line-up in one go. For a multi-day festival you can say which day each act played, and mark your favourites with a heart. The acts are what count: a festival called "Lowlands 2023" never appears in your Artists tab, but every act you list under it does, combined with any other time you saw them.
+A **festival** works a little differently. It has a name, a start and end date, and a site, but the part that matters is the list of acts. Add each artist you saw, or paste the festival's setlist.fm link to import the line-up in one go. For a multi-day festival you can say which day each act played, and mark your favourites with a heart. The acts are what count: a festival called "Lowlands 2023" never appears under Library → Artists, but every act you list under it does, combined with any other time you saw them.
 
 To change a show later, tap it to open it and then tap **Edit** at the top right. Delete is at the bottom of the edit screen.
 
@@ -59,7 +59,7 @@ Your shows are stored online, so losing your phone doesn't lose your log. It's s
 
 <img src="images/import-export.png" align="right" hspace="14" width="230" alt="Backup and import under You → Data: 1 complete backup, 2 export as a spreadsheet, 3 import from XLSX, JSON or CSV">
 
-Everything is in one place: tap **You** (the person icon, bottom right), open the **Data** tab, and then **Backup & import**. The screen tells you when you last made a backup and how many shows have never been in one.
+Everything is in one place: tap **You** (bottom right), open the **Data** tab, and then **Backup & import**. The screen tells you when you last made a backup and how many shows have never been in one.
 
 A **complete backup** (**1**) is the one to make now and then. **Download** saves a single file with your shows, your preferences, the details of your friends and venues, and your uploaded photos. Put it somewhere safe, like Google Drive or iCloud. To put it back, tap **Restore** next to it and choose the file.
 
@@ -71,7 +71,7 @@ One thing a backup doesn't include is your ticket files. They are stored only on
 
 ## Who can see your data
 
-On the shared app, your log is yours alone. You sign in with your email address, and the database only ever hands a signed-in person their own shows, settings and photos, so no other user can see or change them. There is no advertising or tracking code in the app. If you add an optional birthday in Settings > Account, it is stored with your other settings (on this device in guest mode, in your own account otherwise) and used only for a small surprise on the day.
+On the shared app, your log is yours alone. You sign in with your email address, and the database only ever hands a signed-in person their own shows, settings and photos, so no other user can see or change them. There is no advertising or tracking code in the app. If you add an optional birthday in You → Profile, it is stored with your other settings (on this device in guest mode, in your own account otherwise) and used only for a small surprise on the day.
 
 What is stored about you is your email address, for signing in, and whatever you put in your log. The shared app runs on a database owned by its maker, [@annuhfloor](https://www.threads.com/@annuhfloor). As with any online service, the person who runs the database is technically able to look inside it. If that matters to you, the [[Setup guide]] shows how to run your own copy, where you are the only one with access.
 

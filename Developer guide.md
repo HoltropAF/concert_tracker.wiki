@@ -10,7 +10,7 @@ The app itself runs on your phone or in your browser. It is a web app that insta
 
 ## Where your data lives
 
-Each show is stored in Supabase as a single record holding everything about that night: the setlist, support acts, friends, costs and notes. Your settings are one more record. There are no separate lists of artists, venues, friends or songs anywhere. The app works those out from your shows every time it draws a screen, which is why fixing a misspelled artist in one show immediately fixes the Artists tab too.
+Each show is stored in Supabase as a single record holding everything about that night: the setlist, support acts, friends, costs and notes. Your settings are one more record. There are no separate lists of artists, venues, friends or songs anywhere. The app works those out from your shows every time it draws a screen, which is why fixing a misspelled artist in one show immediately fixes Library → Artists too.
 
 Photos are shrunk before upload and stored in a private folder that only your account can open. Every read and write in Supabase is limited to the signed-in person's own data, so one user can never see another's log. Two things never leave your device at all. Ticket files, the PDFs and images you attach as tickets, are stored only where you added them. And if you use the demo without signing in, everything you do stays in that one browser.
 

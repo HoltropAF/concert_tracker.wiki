@@ -2,13 +2,13 @@ This page describes everything settracker can do. The app has a bar along the bo
 
 ## Your shows
 
-<img src="images/tab-shows.jpg" align="right" hspace="14" width="200" alt="The Shows tab with the demo library: the slim strip under the title, search and filters, the upcoming shows, and the icon bar at the bottom with the round add button in the middle">
+<img src="images/tab-shows.jpg" align="right" hspace="14" width="200" alt="The Shows tab with the demo library: the slim strip under the title, search and filters, the upcoming shows, and the bottom bar with the names under its icons and the round compass button in the middle">
 
 **Shows** is the heart of the app: one list with everything you've been to, everything you have a ticket for, and everything you'd still like to see. A show can be a concert, a festival or a livestream, and it holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes.
 
 The list is easy to cut down to what you're looking for. The search bar looks through artists, venues, cities, friends and tour names. You can sort by date, name, rating or price, and filter by year, type, friend, venue, rating, genre, country, or whether a show had guests or support acts. Upcoming shows sit at the top, apart from the past ones, and a compact view fits more shows on the screen.
 
-A **festival** is one entry with a list of acts underneath. You say which day each act played and mark your favourites with a heart, and every act then counts in your Artists tab as if you'd seen them at their own show.
+A **festival** is one entry with a list of acts underneath. You say which day each act played and mark your favourites with a heart, and every act then counts under Library → Artists as if you'd seen them at their own show.
 
 <br clear="all">
 
@@ -28,9 +28,9 @@ If your concert history already lives somewhere else, you can bring it in at onc
 
 ## Setlists and songs
 
-<img src="images/setlist-view.png" align="right" hspace="14" width="220" alt="A show's Setlist tab: the support act's nine songs, then the headliner's set divided into sections">
+<img src="images/setlist-view.png" align="right" hspace="14" width="220" alt="A show's Setlist tab as a timeline of the night: where you were, the doors and show times, the support act opening, then the show and a moment in the middle of it">
 
-A setlist is the list of songs played at a show. It turns your log from a list of dates into a record of what you actually heard. You find it on the **Setlist** tab of any show, with a separate list for the headliner and for each support act.
+A setlist is the list of songs played at a show. It turns your log from a list of dates into a record of what you actually heard. You find it on the **Setlist** tab of a past show, with a separate list for the headliner and for each support act.
 
 Besides importing from setlist.fm (**4** in the figure), you can build or correct a setlist by hand. In the editor you add songs one by one with the buttons under the list (**5**) and choose where each goes, add **sections** such as "Encore" or a note about where on stage something happened, and group songs that were played together as a **medley**. Songs can be dragged into a different order by their handles (**1**).
 
@@ -38,7 +38,7 @@ Besides importing from setlist.fm (**4** in the figure), you can build or correc
 
 Every song can carry a few extras, which open with its **Edit** button (**2**, **3**): whether it was a remix or unreleased at the time, a note such as "acoustic version", whose song it was if it was a cover, and which guest joined for it. A few small markers are there for the memories: **Cried here**, **Changes nightly** for the slot in the set that is different at every show, and **Knew it already** or **Discovered live** for whether the song was new to you.
 
-All of this comes together on the **Songs** tab, which ranks every song you've heard live by how many times you've heard it, with gold, silver and bronze for your top three. If you connect Spotify in You → Links, you can link songs to their Spotify versions for album art, and save a whole setlist as a playlist.
+All of this comes together under **Library → Songs**, which ranks every song you've heard live by how many times you've heard it, with gold, silver and bronze for your top three. If you connect Spotify in You → Links, you can link songs to their Spotify versions for album art, and make a playlist of the night.
 
 <br clear="all">
 
@@ -52,13 +52,13 @@ Spotify is optional, and connecting it takes a few minutes the first time, becau
 4. Copy the app's **Client ID**, paste it into the box in settracker, and save.
 5. Tap **Connect Spotify** and approve the request.
 
-From then on you can link the songs in your setlists to their Spotify versions, which adds album art, and save any setlist to your Spotify account as a playlist. settracker only asks for permission to create playlists; it cannot see what you listen to.
+From then on you can link the songs in your setlists to their Spotify versions, which adds album art, and make a private playlist of a night in your Spotify account. settracker only asks for permission to create playlists; it cannot see what you listen to. Spotify has its own limits for these personal apps: the account that owns the app needs Premium, and at most five accounts can use it.
 
 <br clear="all">
 
 ## Shows you're going to
 
-<img src="images/upcoming.png" align="right" hspace="14" width="330" alt="An upcoming show. a: the General tab with 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist. b: the Timetable tab with the times and the buttons to find them">
+<img src="images/upcoming.png" align="right" hspace="14" width="330" alt="An upcoming show. a: the General tab with 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist. b: the Timetable tab with the times and, below them, the places to find or enter them">
 
 A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night, spread over four tabs.
 
@@ -101,7 +101,7 @@ Sometimes the app brings a memory to you. When today is the anniversary of a sho
 
 ## Artists
 
-<img src="images/artist-page.png" align="right" hspace="14" width="200" alt="An artist page: the name, times seen live, tabs for Overview, Shows, Songs and Info, and your rating, their country, debut year and fandom">
+<img src="images/artist-page.png" align="right" hspace="14" width="200" alt="An artist page: the name, times seen live, tabs for Overview, Shows, Songs and Info, and your rating, their country, debut year and number of albums">
 
 You never add an artist on its own. **Artists** collects everyone you've seen live, whether they headlined, opened for someone else, or played a festival you went to. Tap one for their page: how often you've seen them, your average rating, where they're from, when they debuted, how many albums they have and what a ticket cost you on average. Further tabs list every show you saw them at and every song you've heard them play.
 
@@ -145,15 +145,21 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 On a show you attended, the **Setlist** tab reads as the evening: the support act opens, then the show, a moment somewhere in the venue, back on stage and the encore, each as a chapter on a line. Tap **Share** and choose **Setlist sheet** for a picture of the whole night, as the paper taped on stage; a very long night is split over two pictures.
 
+<img src="images/setlist-sheet.jpg" align="right" hspace="14" width="200" alt="The Setlist sheet preview: the night's songs on one sheet of paper, with a Share button">
+
 Tap the star on one song to make it the **song of the night** and write why. Moments you noted between songs sit on the line too, and doors and show time show when you logged them.
 
 **Make a Spotify playlist of this night** (with Spotify connected) shows what goes in, in the order of the night, and lists the songs that are not linked. Nothing is made until you tap **Create private playlist**.
 
-**Where you were:** on a past show, tap the venue drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is an end-stage drawing and a centre-stage one (BTS in Paris), and you can add your own by pasting a layout code.
+<img src="images/where-you-were.jpg" align="left" hspace="14" width="200" alt="Where you were: the layout choice, the venue drawing with a map pin, the arrow buttons and the block and row boxes">
+
+**Where you were:** on a past show, tap the venue drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is an end-stage drawing and a centre-stage one (BTS in Paris), and you can add your own by pasting a layout code. You find it on the **General** and **Setlist** tabs, and **Add a picture of where I was** puts it next to the setlist sheet when you share.
+
+<br clear="all">
 
 ## Share a show as a collage
 
-Tap **Share** on a show you attended and a small pop-up asks what to share: the **Receipt** (below) or the **Collage**. The collage is a preview of a picture of the show: the cover photo (when there is one), the date and place, your rating and the setlist. Pick a **Square** or a **Story** format. A long setlist always fits: the text gets smaller and moves into more columns, and if it is still too long it is split over two pictures that you share together (use **Previous** and **Next** to look at each). Only an enormous setlist ends with "+N more". Nothing is shared until you tap **Share**. The pictures are made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
+Tap **Share** on a show you attended and a small pop-up asks what to share: the **Receipt** (below), the **Collage** or, when there is a setlist, the **Setlist sheet**. The collage is a preview of a picture of the show: the cover photo (when there is one), the date and place, your rating and the setlist. Pick a **Square** or a **Story** format. A long setlist always fits: the text gets smaller and moves into more columns, and if it is still too long it is split over two pictures that you share together (use **Previous** and **Next** to look at each). Only an enormous setlist ends with "+N more". Nothing is shared until you tap **Share**. The pictures are made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
 
 ## Mood colours
 
@@ -201,7 +207,7 @@ Only shows you attended count: not your wishlist, not shows still to come, not c
 
 ## Sharing a show
 
-<img src="images/share-popup.jpg" align="left" hspace="14" width="190" alt="The Share pop-up: Receipt or Collage, a centred card with the show dimmed behind it">
+<img src="images/share-popup.jpg" align="left" hspace="14" width="190" alt="The Share pop-up: Receipt, Collage or Setlist sheet, a centred card with the show dimmed behind it">
 
 <img src="images/share.png" align="right" hspace="14" width="210" alt="The share screen: 1 image colours, 2 Customize export, 3 Copy as text and Copy as image, around a receipt-style preview">
 
@@ -213,9 +219,9 @@ When it looks right, copy it as an image to paste into a chat or a post, or as p
 
 ## Settings
 
-<img src="images/settings.jpg" align="left" hspace="14" width="220" alt="The You page with tabs Profile, Shows, Look, Links, Data and Badges, here on the Look tab">
+<img src="images/settings.jpg" align="left" hspace="14" width="220" alt="The You page with tabs Profile, Shows, Look, Links and Data, here on the Look tab with Fun & motion open">
 
-**You** is one page with six tabs, no sub pages: **Profile** (your name, optional birthday, sign-out, help and links), **Shows** (shows and logging), **Look** (appearance and layout), **Links** (connections), **Data** (offline, backup and delete) and **Badges**. A search box at the top finds any setting. Shows & logging covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Look** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages. It also holds **Fun & motion**, with five switches: Animations, Haptics (a short buzz on supported phones), Mood colours (a stage-light glow on show pages), Celebrations (confetti and friendly messages for milestones such as your 10th show) and Seasonal touches (small touches through the year, described below). They take effect at once and are remembered on that device, and nothing moves, buzzes or snows while your device's Reduce Motion is on. Not sure where a setting lives? Type it in the search box at the top of Settings.
+**You** is one page with five tabs, no sub pages: **Profile** (your name, optional birthday, sign-out, help and links), **Shows** (shows and logging), **Look** (appearance and layout), **Links** (connections) and **Data** (offline, backup and delete). A search box at the top finds any setting. Shows & logging covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Look** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages. It also holds **Fun & motion**, with five switches: Animations, Haptics (a short buzz on supported phones), Mood colours (a stage-light glow on show pages), Celebrations (confetti and friendly messages for milestones such as your 10th show) and Seasonal touches (small touches through the year, described below). They take effect at once and are remembered on that device, and nothing moves, buzzes or snows while your device's Reduce Motion is on. Not sure where a setting lives? Type it in the search box at the top of Settings.
 
 When you delete a show, a bar at the bottom offers **Undo** for a few seconds.
 

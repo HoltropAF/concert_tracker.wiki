@@ -6,9 +6,9 @@ The first half of this page is for everyone. The second half only applies if you
 
 **A show I added isn't in the list.** It is most likely there, just not where you're looking. A show with a date in the future sits in the Upcoming section at the top, apart from past shows. If it really is missing, the form was probably closed before tapping **Save**.
 
-**An artist shows up twice.** The name was typed slightly differently in two shows, for example `nick cave` and `Nick Cave`. Open each of the two entries in the Artists tab to see which shows belong to it, then edit the shows with the wrong spelling. Once the names match, the entries merge by themselves.
+**An artist shows up twice.** The name was typed slightly differently in two shows, for example `nick cave` and `Nick Cave`. Open each of the two entries under Library → Artists to see which shows belong to it, then edit the shows with the wrong spelling. Once the names match, the entries merge by themselves.
 
-**A festival act isn't in the Artists tab.** Only artists listed on a festival's **Lineup** tab are counted, so mentioning them in the notes isn't enough. Edit the festival and add them on its Lineup tab.
+**A festival act isn't under Library → Artists.** Only artists listed on a festival's **Lineup** tab are counted, so mentioning them in the notes isn't enough. Edit the festival and add them on its Lineup tab.
 
 **A ticket I added isn't on my other device.** That is how ticket files work: they are stored only on the device you added them on. Add the file again on the other device.
 
