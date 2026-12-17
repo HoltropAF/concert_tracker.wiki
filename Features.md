@@ -149,6 +149,8 @@ Tap the star on one song to make it the **song of the night** and write why. Mom
 
 **Make a Spotify playlist of this night** (with Spotify connected) shows what goes in, in the order of the night, and lists the songs that are not linked. Nothing is made until you tap **Create private playlist**.
 
+**Where you were:** on a past show, tap the venue drawing to drop your pin and add block and row if you like. There is an end-stage and a centre-stage drawing, and you can add your own by pasting a layout code.
+
 ## Share a show as a collage
 
 Tap **Share** on a show you attended and a small pop-up asks what to share: the **Receipt** (below) or the **Collage**. The collage is a preview of a picture of the show: the cover photo (when there is one), the date and place, your rating and the setlist. Pick a **Square** or a **Story** format. A long setlist always fits: the text gets smaller and moves into more columns, and if it is still too long it is split over two pictures that you share together (use **Previous** and **Next** to look at each). Only an enormous setlist ends with "+N more". Nothing is shared until you tap **Share**. The pictures are made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
