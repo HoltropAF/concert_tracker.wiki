@@ -145,6 +145,10 @@ On a show's **Costs** tab you record what kind of ticket you had and what it cos
 
 On a show you attended, the **Setlist** tab reads as the evening: the support act opens, then the show, a moment somewhere in the venue, back on stage and the encore, each as a chapter on a line. Tap **Share** and choose **Setlist sheet** for a picture of the whole night, as the paper taped on stage; a very long night is split over two pictures.
 
+Tap the star on one song to make it the **song of the night** and write why. Moments you noted between songs sit on the line too, and doors and show time show when you logged them.
+
+**Make a Spotify playlist of this night** (with Spotify connected) shows what goes in, in the order of the night, and lists the songs that are not linked. Nothing is made until you tap **Create private playlist**.
+
 ## Share a show as a collage
 
 Tap **Share** on a show you attended and a small pop-up asks what to share: the **Receipt** (below) or the **Collage**. The collage is a preview of a picture of the show: the cover photo (when there is one), the date and place, your rating and the setlist. Pick a **Square** or a **Story** format. A long setlist always fits: the text gets smaller and moves into more columns, and if it is still too long it is split over two pictures that you share together (use **Previous** and **Next** to look at each). Only an enormous setlist ends with "+N more". Nothing is shared until you tap **Share**. The pictures are made on your device and handed to your phone's share sheet, or downloaded when sharing is not available. Nothing is uploaded by the app.
