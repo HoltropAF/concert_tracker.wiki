@@ -1,8 +1,8 @@
-This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round compass button in the middle that adds a show, **Stats** (Summary, Year, Festivals and Badges) and **You** (your profile, settings and data). Every button has its name under it, and the bar follows your accent colour and theme, in dark and light. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round compass button in the middle, which is Home (**all the music**, your numbers at a glance), **Stats** (Year, Festivals and Badges) and **You** (your profile, settings and data). A round **+** at the top of Shows and Home adds a show. The other buttons have their names under them, and the bar follows your accent colour and theme, in dark and light. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
-<img src="images/tab-shows.jpg" align="right" hspace="14" width="200" alt="The Shows tab with the demo library: the slim strip under the title, search and filters, the upcoming shows, and the bottom bar with the names under its icons and the round compass button in the middle">
+<img src="images/tab-shows.jpg" align="right" hspace="14" width="200" alt="The Shows tab with the demo library: the slim strip under the title, search and filters, the upcoming shows, and the bottom bar with the compass Home button in the middle">
 
 **Shows** is the heart of the app: one list with everything you've been to, everything you have a ticket for, and everything you'd still like to see. A show can be a concert, a festival or a livestream, and it holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes.
 
@@ -28,7 +28,7 @@ If your concert history already lives somewhere else, you can bring it in at onc
 
 ## Setlists and songs
 
-<img src="images/setlist-view.png" align="right" hspace="14" width="220" alt="A show's Setlist tab as a timeline of the night: where you were, the doors and show times, the support act opening, then the show and a moment in the middle of it">
+<img src="images/setlist-view.png" align="right" hspace="14" width="220" alt="A show's Setlist tab as a timeline of the night: the doors and show times, the support act opening, then the show and a moment in the middle of it">
 
 A setlist is the list of songs played at a show. It turns your log from a list of dates into a record of what you actually heard. You find it on the **Setlist** tab of a past show, with a separate list for the headliner and for each support act.
 
@@ -77,7 +77,7 @@ On the day itself, a floating **Today** button appears. It opens a panel for ton
 
 Shows you only hope to go to are saved as **Want to go**. They need just an artist and whatever else you already know, and they skip everything that doesn't exist yet. The app keeps an eye on them: when it finds new details, such as a date or a venue, it shows a notice on that show, and nothing changes until you accept it. Once you have a ticket, the show becomes an upcoming one.
 
-To find shows you don't know about yet, tap **+** on the Shows tab and choose **Discover upcoming shows**. Search by artist, venue or city and the app lists what Ticketmaster and MOJO have, with the date, the venue and whether tickets are on sale. **Review show** adds one to your log, and **Copy invite** gives you a short message to send to a friend. settracker doesn't sell tickets; the link under each result opens the seller.
+To find shows you don't know about yet, tap **+** at the top of the Shows tab and choose **Discover upcoming shows**. Search by artist, venue or city and the app lists what Ticketmaster and MOJO have, with the date, the venue and whether tickets are on sale. **Review show** adds one to your log, and **Copy invite** gives you a short message to send to a friend. settracker doesn't sell tickets; the link under each result opens the seller.
 
 You can keep a wishlist of artists you still want to see and venues you still want to visit in the same way, on their own tabs.
 
@@ -137,7 +137,7 @@ There is room for the practical notes you'll want next time: parking, public tra
 
 On a show's **Costs** tab you record what kind of ticket you had and what it cost. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
 
-**Stats** turns the whole log into numbers and charts. **Summary** shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick; **Year** is the story of a year and **Festivals** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
+**Home** (the compass) turns the whole log into numbers and charts: it shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick. On **Stats**, **Year** is the story of a year and **Festivals** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
 
 <br clear="all">
 
@@ -149,11 +149,11 @@ On a show you attended, the **Setlist** tab reads as the evening: the support ac
 
 Tap the star on one song to make it the **song of the night** and write why. Moments you noted between songs sit on the line too, and doors and show time show when you logged them.
 
-**Make a Spotify playlist of this night** (with Spotify connected) shows what goes in, in the order of the night, and lists the songs that are not linked. Nothing is made until you tap **Create private playlist**.
+**Make a Spotify playlist of this night** (with Spotify connected) shows what goes in, in the order of the night, and lists the songs that are not linked. Nothing is made until you tap **Create private playlist**. A night has one playlist: afterwards you get **Open playlist** and **Update playlist**, which replaces its songs.
 
 <img src="images/where-you-were.jpg" align="left" hspace="14" width="200" alt="Where you were: the layout choice, the venue drawing with a map pin, the arrow buttons and the block and row boxes">
 
-**Where you were:** on a past show, tap the venue drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is an end-stage drawing and a centre-stage one (BTS in Paris), and you can add your own by pasting a layout code. You find it on the **General** and **Setlist** tabs, and **Add a picture of where I was** puts it next to the setlist sheet when you share.
+**Where you were:** on a past show, tap the picture at the top and it turns into the venue drawing; tap **Add your pin** or **Edit pin**, then tap the drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is an end-stage drawing and a centre-stage one (BTS in Paris), and you can add your own by pasting a layout code. Tap the drawing again to go back to the picture, and **Add a picture of where I was** puts it next to the setlist sheet when you share.
 
 <br clear="all">
 
@@ -191,7 +191,7 @@ The time, stage, notes, sentences and tags are saved with your settings: they ar
 
 ## Countdown to a show
 
-Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on the day itself "Tonight!" with a soft glow. If you saved a show time, it also says how long is left (for example "in 2h 30m"). It shows on the show cards and in the **Up next** block on Stats, and it follows your phone's clock and time zone. With Reduce Motion on, the glow does not pulse.
+Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on the day itself "Tonight!" with a soft glow. If you saved a show time, it also says how long is left (for example "in 2h 30m"). It shows on the show cards and in the **Up next** block on Home, and it follows your phone's clock and time zone. With Reduce Motion on, the glow does not pulse.
 
 ## Badges
 
