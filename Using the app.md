@@ -2,9 +2,9 @@ This page covers the things you'll do most: adding shows and festivals, and find
 
 ## Adding shows
 
-<img src="images/how-add-button.jpg" align="right" hspace="14" width="230" alt="The Shows tab with 1 the round plus button at the top, which adds a show, and 2 the compass in the middle of the bottom bar, which opens Home">
+<img src="images/how-add-button.jpg" align="right" hspace="14" width="230" alt="The Shows tab with 1 the round plus button at the bottom right, which adds a show, and 2 the compass in the middle of the bottom bar, which opens Home">
 
-Everything starts with the round **+** button (**1**) at the top of the Shows tab, or of Home, which the compass (**2**) in the middle of the bottom bar opens.
+Everything starts with the round **+** button (**1**) at the bottom right of the Shows tab. The compass (**2**) in the middle of the bottom bar is Home.
 
 <img src="images/how-add-choice.png" align="left" hspace="14" width="230" alt="The Add a show screen: 1 marks the show type row, 2 marks the three choices I was there, I'm going and Want to go">
 

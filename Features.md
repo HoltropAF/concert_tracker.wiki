@@ -1,4 +1,4 @@
-This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round compass button in the middle, which is Home (**all the music**, your numbers at a glance), **Stats** (Year, Festivals and Badges) and **You** (your profile, settings and data). A round **+** at the top of Shows and Home adds a show. The other buttons have their names under them, and the bar follows your accent colour and theme, in dark and light. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round compass button in the middle, which is Home (**all the music**, your numbers at a glance), **Stats** (Year, Festivals and Badges) and **You** (your profile, settings and data). A round **+** floating at the bottom right of Shows adds a show. The other buttons have their names under them, and the bar follows your accent colour and theme, in dark and light. Under the title, a slim strip shows your next show, your badge count and the season that is on right now; tap a part of it to open the details. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
@@ -77,7 +77,7 @@ On the day itself, a floating **Today** button appears. It opens a panel for ton
 
 Shows you only hope to go to are saved as **Want to go**. They need just an artist and whatever else you already know, and they skip everything that doesn't exist yet. The app keeps an eye on them: when it finds new details, such as a date or a venue, it shows a notice on that show, and nothing changes until you accept it. Once you have a ticket, the show becomes an upcoming one.
 
-To find shows you don't know about yet, tap **+** at the top of the Shows tab and choose **Discover upcoming shows**. Search by artist, venue or city and the app lists what Ticketmaster and MOJO have, with the date, the venue and whether tickets are on sale. **Review show** adds one to your log, and **Copy invite** gives you a short message to send to a friend. settracker doesn't sell tickets; the link under each result opens the seller.
+To find shows you don't know about yet, tap the round **+** on the Shows tab and choose **Discover upcoming shows**. Search by artist, venue or city and the app lists what Ticketmaster and MOJO have, with the date, the venue and whether tickets are on sale. **Review show** adds one to your log, and **Copy invite** gives you a short message to send to a friend. settracker doesn't sell tickets; the link under each result opens the seller.
 
 You can keep a wishlist of artists you still want to see and venues you still want to visit in the same way, on their own tabs.
 
@@ -153,7 +153,7 @@ Tap the star on one song to make it the **song of the night** and write why. Mom
 
 <img src="images/where-you-were.jpg" align="left" hspace="14" width="200" alt="Where you were: the layout choice, the venue drawing with a map pin, the arrow buttons and the block and row boxes">
 
-**Where you were:** on a past show, tap the picture at the top and it turns into the venue drawing; tap **Add your pin** or **Edit pin**, then tap the drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is an end-stage drawing and a centre-stage one (BTS in Paris), and you can add your own by pasting a layout code. Tap the drawing again to go back to the picture, and **Add a picture of where I was** puts it next to the setlist sheet when you share.
+**Where you were:** on a past show, tap the picture at the top (it says **Tap for venue**) and it turns into the venue drawing; tap **Add your pin** or **Edit pin**, then tap the drawing to drop your pin, then drag it or nudge it with the arrows, and add block and row if you like. There is a general end stage and two arena stages (a runway into a U-shaped pit, and an I stage with standing blocks S1 to S6). Ziggo Dome shows also get two drawings of that hall, with its section numbers, and BTS shows the centre stage from Paris. You can add your own by pasting a layout code. Tap the drawing again to go back to the picture, and **Add a picture of where I was** puts it next to the setlist sheet when you share.
 
 <br clear="all">
 
@@ -229,7 +229,7 @@ When you delete a show, a bar at the bottom offers **Undo** for a few seconds.
 
 To see which touches are on right now and which come next, open **Seasons** in You → Look → Fun & motion (or tap the season in the slim strip under the title). Every season is listed with its dates, **ACTIVE NOW** when it is on, when it starts next, its own switch and a **Preview** button that plays it for a few seconds; one switch at the top turns them all off. Previews are off while Reduce Motion is on, and the switches are saved on that device only.
 
-In **Profile** you can add an optional **Birthday**. Day and month are enough; the year is optional. On the day the title wears a party hat and you get a burst of confetti. The birthday is stored with your other settings, so it is part of your complete backup and is removed by **Delete all data**.
+In **Profile** you can add an optional **Birthday** with the pen button. Day and month are enough; the year is optional. On the day the title wears a party hat and you get a burst of confetti. The birthday is stored with your other settings, so it is part of your complete backup and is removed by **Delete all data**.
 
 **Links** connects settracker to Spotify and decides which sites the app may consult for shows and times. **Data** shows what is stored on your device and holds backup, import, export and Delete all data. **Profile** shows who is signed in and is where you sign out. Changes to settings are kept when you tap **Save**; the Fun & motion and Seasons switches take effect at once.
 
