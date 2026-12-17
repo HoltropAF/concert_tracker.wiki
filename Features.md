@@ -1,12 +1,12 @@
-This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round compass button in the middle, which is Home (**all the music**, your numbers at a glance), **Stats** (Year, Festivals and Badges) and **You** (your profile, settings and data). A round **+** floating at the bottom right of Shows adds a show. The other buttons have their names under them, and the bar follows your accent colour and theme, in dark and light. On Shows, one line under the title gives your number of shows and your next one; tap it to open that show. Swipe left or right to move between the sections of Library and of Stats. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round compass button in the middle, which is Home (**all the music**), **Stats** (Year and Badges) and **Settings**. A round **+** floating at the bottom right of Shows adds a show. The other buttons have their names under them, and the bar follows your accent colour and theme, in dark and light. On Shows, one line under the title gives your number of shows and the days until the next one; tap it to open that show. Swipe left or right to move between the sections of Library and of Stats. If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
-<img src="images/tab-shows.jpg" align="right" hspace="14" width="200" alt="The Shows tab with the demo library: the count line, the filter pills and search field, the upcoming shows, and the bottom bar with the compass Home button in the middle">
+<img src="images/tab-shows.jpg" align="right" hspace="14" width="200" alt="The Shows tab with the demo library: the title with its icons, the type tabs, Upcoming and Want to go, and past shows grouped by year, each with a square picture">
 
 **Shows** is the heart of the app: one list with everything you've been to, everything you have a ticket for, and everything you'd still like to see. A show can be a concert, a festival or a livestream, and it holds as much or as little as you want: the tour, support acts, a rating, a photo, what the ticket and merch cost, who came along, the setlist and your notes.
 
-The list is easy to cut down to what you're looking for. The search bar looks through artists, venues, cities, friends and tour names. You can sort by date, name, rating or price, and filter by year, type, friend, venue, rating, genre, country, or whether a show had guests or support acts. Upcoming shows sit at the top, apart from the past ones, and a compact view fits more shows on the screen.
+Past shows are grouped by year, each on a card with a square picture (or the artist's first letter), tinted by what it was: concert, festival or online, which also gets a 📺. A 💧 marks a night you cried. **Upcoming** and **Want to go** are two buttons above the list; each opens in the middle of the screen. The icons beside the title open the search bar with **Sort** and **Filters** inside, the photo wall, and the compact view, which fits more shows on the screen.
 
 A **festival** is one entry with a list of acts underneath. You say which day each act played and mark your favourites with a heart, and every act then counts under Library → Artists as if you'd seen them at their own show.
 
@@ -20,9 +20,9 @@ You rarely have to type a whole show. If it is on setlist.fm, paste its link int
 
 The app also helps while you type. Artists, venues and friends you've used before appear as suggestions, your most visited venues are one tap away, and a new venue is placed on the map automatically.
 
-<img src="images/import-export.png" align="right" hspace="14" width="210" alt="Backup and import under You → Data: 1 complete backup, 2 export as a spreadsheet, 3 import from XLSX, JSON or CSV">
+<img src="images/import-export.png" align="right" hspace="14" width="210" alt="Settings, Data: 1 download a backup, 2 export a spreadsheet, 3 import from a file or AI">
 
-If your concert history already lives somewhere else, you can bring it in at once. Under You → Data → **Backup & import**, the **Import** buttons (**3**) read a spreadsheet (XLSX or CSV) or a JSON file and show you what will be added before anything is saved. The same screen exports your shows as a spreadsheet (**2**) and makes a complete backup, photos included (**1**). [[Using the app]] explains those in more detail.
+If your concert history already lives somewhere else, you can bring it in at once. Under Settings → Data, **Import from a file or AI** (**3**) reads a spreadsheet (XLSX or CSV) or a JSON file and shows you what will be added before anything is saved. The same list exports your shows as a spreadsheet (**2**) and downloads a complete backup, photos included (**1**). [[Using the app]] explains those in more detail.
 
 <br clear="all">
 
@@ -38,7 +38,7 @@ Besides importing from setlist.fm (**4** in the figure), you can build or correc
 
 Every song can carry a few extras, which open with its **Edit** button (**2**, **3**): whether it was a remix or unreleased at the time, a note such as "acoustic version", whose song it was if it was a cover, and which guest joined for it. A few small markers are there for the memories: **Cried here**, **Changes nightly** for the slot in the set that is different at every show, and **Knew it already** or **Discovered live** for whether the song was new to you.
 
-All of this comes together under **Library → Songs**, which ranks every song you've heard live by how many times you've heard it, with gold, silver and bronze for your top three. If you connect Spotify in You → Links, you can link songs to their Spotify versions for album art, and make a playlist of the night.
+All of this comes together under **Library → Songs**, which ranks every song you've heard live by how many times you've heard it, with gold, silver and bronze for your top three. If you connect Spotify in Settings → Links, you can link songs to their Spotify versions for album art, and make a playlist of the night.
 
 <br clear="all">
 
@@ -46,7 +46,7 @@ All of this comes together under **Library → Songs**, which ranks every song y
 
 Spotify is optional, and connecting it takes a few minutes the first time, because Spotify asks every person to register a small "app" of their own. It is free and you only do it once.
 
-1. In settracker, open You → **Links** and tap **Set up Spotify**. The guide there shows the exact web address of your settracker; keep it at hand.
+1. In settracker, open Settings → **Links** and tap **Set up** next to Spotify. The guide there shows the exact web address of your settracker; keep it at hand.
 2. Go to [developer.spotify.com/dashboard](https://developer.spotify.com/dashboard), sign in with your normal Spotify account, and create an app. The name and description can be anything.
 3. In that app's settings, add the address from step 1 as a **Redirect URI**, exactly as shown, and save.
 4. Copy the app's **Client ID**, paste it into the box in settracker, and save.
@@ -62,7 +62,7 @@ From then on you can link the songs in your setlists to their Spotify versions, 
 
 A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night, spread over four tabs.
 
-**General** (panel **a**) is your plan: where and when you meet, a link that opens directions to the venue, who you're going with, and **Ready to go?**, a checklist for the things you don't want to forget. **Timetable** (panel **b**) holds the times of the evening: doors, show start, expected end and a VIP start. If you don't need the VIP row, switch it off in Settings under **Shows & logging**, or for a single show. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
+**General** (panel **a**) is your plan: where and when you meet, a link that opens directions to the venue, who you're going with, and **Ready to go?**, a checklist for the things you don't want to forget. **Timetable** (panel **b**) holds the times of the evening: doors, show start, expected end and a VIP start. If you don't need the VIP row, switch it off under Settings → Shows → **Show day**, or for a single show. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
 
 
 **Tickets** is where your ticket lives. You can save a PDF or image of it, with a link and a note for finding it again. Ticket files stay on the device you added them on. **Costs** shows what the night is costing you so far.
@@ -89,7 +89,7 @@ You can keep a wishlist of artists you still want to see and venues you still wa
 
 The **Memories** tab of a show holds what you'll want to look back on: one photo, who was there, your rating and your notes. The photo appears on the show's card and at the top of its page. All your show photos together form the **Memories** wall, reachable from the camera icon on the Shows tab. Photos are private to your account, and a copy stays on your device so they show offline too.
 
-Ratings start at five stars; you can switch to ten in You → Shows and your existing ratings are converted. For the nights that deserve more than a rating there is the **all-time favourite**, ATF for short: mark it at the bottom of the show's Overview tab, and the **ATF** button among the year filters shows only those.
+Ratings start at five stars; you can switch to ten in Settings → Shows and your existing ratings are converted. For the nights that deserve more than a rating there is the **all-time favourite**, ATF for short: mark it at the bottom of the show's Overview tab, and the **ATF** button among the year filters shows only those.
 
 <img src="images/favourite-tags.png" align="right" hspace="14" width="210" alt="The bottom of the Overview tab in the show editor: 1 the Tags dropdown, 2 the all-time favourite button, switched on">
 
@@ -137,7 +137,7 @@ There is room for the practical notes you'll want next time: parking, public tra
 
 On a show's **Costs** tab you record what kind of ticket you had and what it cost. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
 
-**Home** (the compass) turns the whole log into numbers and charts: it shows shows per year, genres, venue sizes, countries and spending, with a year filter that narrows the page to the period you pick. On **Stats**, **Year** is the story of a year and **Festivals** collects your festivals as wristbands, both described below. You can hide the charts you don't care about in You → Look → Summary & stats.
+**Home** (the compass) is **all the music**: one line with your concerts, festivals and the days until your next show, and one plot with your shows above and your spending below. **All** shows it per year and a year shows it per month; swipe to move between them. **ATF** shows your all-time favourites on a timeline, and the pen picks up to five. Under the plot are shortcuts to add a show, log last night, open your library and finish shows that miss a setlist, rating or photo.
 
 <br clear="all">
 
@@ -167,39 +167,42 @@ A show page with a cover photo gets a soft stage-light glow at the top, in the m
 
 ## Year in review
 
-On **Stats**, the **Year** segment lets you pick a year (or **All time**) and **Play your year**. It opens a story of full-screen slides in bright, plain colours: how many shows you went to, your top artists, the act you saw most, your top venues, the cities, countries and kilometres between your venues, songs you heard live again and again, the friends you went out with most, your average and best ratings, your busiest month and longest run of months, your first and last show, and what you spent on tickets if you saved prices. Slides with nothing to say are skipped. Tap **Next** and **Back**, swipe or use the arrow keys, and tap **Share** on any slide to make a picture of it on your device and hand it to your phone's share sheet (or download it). Numbers count up, and with Reduce Motion on they just appear. Only shows you attended count, and nothing is uploaded by the app.
+On **Stats**, **Year** shows one year at a time with its shows, festivals, cities, countries, genres, venue sizes, costs and highlights; swipe or tap a year to change it. Tap the record to play your year. It opens a story of full-screen slides in bright, plain colours: how many shows you went to, your top artists, the act you saw most, your top venues, the cities, countries and kilometres between your venues, songs you heard live again and again, the friends you went out with most, your average and best ratings, your busiest month and longest run of months, your first and last show, and what you spent on tickets if you saved prices. Slides with nothing to say are skipped. Tap **Next** and **Back**, swipe or use the arrow keys, and tap **Share** on any slide to make a picture of it on your device and hand it to your phone's share sheet (or download it). Numbers count up, and with Reduce Motion on they just appear. Only shows you attended count, and nothing is uploaded by the app.
 
 When your shows have cover photos, the story uses them: the most-seen act and the best-rated show put their cover behind the text, and a last slide, **Your year in pictures**, shows one big cover with three small ones (plain tiles when there are fewer). The best show is the one rated 5 stars; if several are, the one you cried at, then an all-time favourite, otherwise the first of the year. Only photos you already stored are used, and a slide without a photo looks as before.
 
 ## Festival wristbands
 
-<img src="images/festival-bands.jpg" align="right" hspace="14" width="200" alt="Stats, Festivals: one wristband per festival">
+<img src="images/festival-bands.jpg" align="right" hspace="14" width="200" alt="Shows, Fest: one wristband per festival">
 
-On **Stats**, the **Festivals** segment shows one wristband for every festival you attended, with the number of editions, days and acts. Tap a band to open the festival page. A year at the end of the name is ignored, so "Lowlands 2023" and "Lowlands" are the same festival. The bands come in three colour families, Sunset, Dusk and Meadow, which you choose on the same page.
+On **Shows**, the **Fest** tab shows one wristband for every festival you attended, with the number of editions, days and acts. Tap a band to open the festival page. A year at the end of the name is ignored, so "Lowlands 2023" and "Lowlands" are the same festival. The bands come in three colour families, Sunset, Dusk and Meadow, under Settings → Look → Wristband colours.
 
-<img src="images/festival-page.jpg" align="right" hspace="14" width="200" alt="A festival page with the editions stacked as little bands and the Days segment">
+<img src="images/festival-page.jpg" align="right" hspace="14" width="200" alt="A festival page: the wristband with the year, the four tabs and the General tab with a photo and the basics">
 
-The page shows the big band, the dates and place, and every edition as a little band you can tap. Under it are three segments:
+The year sits on the wristband with arrows to move between editions, and each year has its own colour. Under it are four tabs:
 
-- **Days**: the acts you saw per day with your hearts and ratings. Tap an act to add a time, a stage and a one-line note.
-- **Stats**: acts, days, artists that are new to you, the stage you saw most, the average rating per day, the editions side by side, who went with you ("went together 3×") and the festival badges.
-- **Memories**: a **Camped** and a **Muddy** tag, one sentence about the best moment of each day, and a "My Lowlands 2023" picture with the band and your top 5 acts to share. The picture is drawn on your device.
+- **General**: a photo, when, where, who with, your rating and **how it was**, with tags such as Camped, Muddy or Sunny.
+- **Line-up**: one day at a time, grouped by stage. Tap an act to add a time, a stage and a one-line note.
+- **Stats**: acts, days, artists new to you, a bar per year, your favourite stage, best day, who you went with most and a row of festival badges; tap one to see what it is for.
+- **Memories**: each day on a timeline with one sentence and a photo, and a "My Lowlands 2023" picture with your top 5 acts to share. **Use on General** picks which day's photo shows first. Adding photos needs an account.
 
-The time, stage, notes, sentences and tags are saved with your settings: they are in the complete backup and are removed by **Delete all data**. They are not in the spreadsheet export.
+<img src="images/festival-memories.jpg" align="right" hspace="14" width="200" alt="The Memories tab of a festival: a timeline with a sentence and a photo for each day">
+
+The times, stages, notes, sentences, tags and day photos are saved with your settings: they are in the complete backup and are removed by **Delete all data**. They are not in the spreadsheet export.
 
 <br clear="all">
 
 ## Countdown to a show
 
-Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on the day itself "Tonight!" with a soft glow. If you saved a show time, it also says how long is left (for example "in 2h 30m"). It shows on the show cards and in the **Up next** block on Home, and it follows your phone's clock and time zone. With Reduce Motion on, the glow does not pulse.
+Upcoming shows carry a small countdown: "in 12 days", then "Tomorrow", and on the day itself "Tonight!" with a soft glow. If you saved a show time, it also says how long is left (for example "in 2h 30m"). It shows in the line under the Shows title, on **all the music** and in the Upcoming list, and it follows your phone's clock and time zone. With Reduce Motion on, the glow does not pulse.
 
 ## Badges
 
-<img src="images/badges.jpg" align="right" hspace="14" width="200" alt="Stats, Badges: your level and XP, a showcase of pinned badges and the badges closest to unlocking">
+<img src="images/badges.jpg" align="right" hspace="14" width="200" alt="Stats, Badges: your level on a record with pinned badges beside it, what is nearly yours and the badges you are working on">
 
 Badges live in **Stats → Badges**. There are 108 of them, all worked out from the shows you have logged and a few things you do in the app, in twelve categories: **Shows**, **Festivals**, **Artists**, **Venues & cities**, **Travel**, **Songs & setlists**, **Ratings & notes**, **Friends**, **Streaks & dates**, **Collector**, **Seasonal** and **Secret**. Most badges have levels (bronze, silver, gold and, for the big ladders, platinum and diamond); a locked badge shows as a silhouette with a hint on how to earn it. Secret badges stay hidden as ??? until you unlock them.
 
-Every level you reach earns XP, and XP lifts you through levels with titles, from Newcomer up to Living legend. At the top of the page are your level, a **Showcase** of up to three badges you pinned (open an earned badge and choose **Pin to showcase**), and the badges **closest to unlocking**. Below that you can search and filter by category, or by earned and locked. Open any badge to see its levels, and share an earned one as a picture made on your device.
+Every level you reach earns XP, and XP lifts you through levels with titles, from Newcomer up to Living legend. At the top your level sits on a record, with up to three pinned badges beside it (open an earned badge and tap **Pin it**). Under it are the three that are nearly yours and a collage of the ones you are working on; **all 108 badges** opens the full list with search and filters. Below that you can search and filter by category, or by earned and locked. Open any badge to see its levels, and share an earned one as a picture made on your device.
 
 Only shows you attended count: not your wishlist, not shows still to come, not cancelled shows, and a show entered twice counts once. When you unlock a badge you get a small pop, a burst of confetti and a message, once; if several unlock at once (for example after a restore) you get one summary message instead. Because badges come from your shows, they come back after you restore a backup; the app only remembers on each device which ones it has already celebrated, and **Delete all data** starts a fresh log that can celebrate again. The **Celebrations** switch under **Fun & motion** turns the confetti and messages off. Nothing about money counts towards a badge.
 
@@ -219,19 +222,19 @@ When it looks right, copy it as an image to paste into a chat or a post, or as p
 
 ## Settings
 
-<img src="images/settings.jpg" align="left" hspace="14" width="220" alt="The You page with tabs Profile, Shows, Look, Links and Data, here on the Look tab with Fun & motion open">
+<img src="images/settings.jpg" align="left" hspace="14" width="220" alt="The Settings page with tabs Profile, Shows, Look, Links and Data, here on the Look tab with Fun & motion open">
 
-**You** is one page with five tabs, no sub pages: **Profile** (your name, optional birthday, sign-out, help and links), **Shows** (shows and logging), **Look** (appearance and layout), **Links** (connections) and **Data** (offline, backup and delete). A search box at the top finds any setting. Shows & logging covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Look** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages. It also holds **Fun & motion**, with five switches: Animations, Haptics (a short buzz on supported phones), Mood colours (a stage-light glow on show pages), Celebrations (confetti and friendly messages for milestones such as your 10th show) and Seasonal touches (small touches through the year, described below). They take effect at once and are remembered on that device, and nothing moves, buzzes or snows while your device's Reduce Motion is on. Not sure where a setting lives? Type it in the search box at the top of Settings.
+**Settings** (the gear) is one page with five tabs: **Profile** (your name, optional birthday, sign-out, help and links), **Shows** (shows and logging), **Look** (appearance and layout), **Links** (connections) and **Data** (backup, import, storage and privacy). **Shows** covers how you record shows: 5 or 10 stars, the lists of genres and other categories, which notification bubbles you want (tonight's show, birthdays, On this day), and what is on your Ready to go checklist. **Look** is about looks: light or dark mode, the colour theme, which screen the app opens on, and what is shown on cards and pages. It also holds **Fun & motion**, with five switches: Animations, Haptics (a short buzz on supported phones), Mood colours (a stage-light glow on show pages), Celebrations (confetti and friendly messages for milestones such as your 10th show) and Seasonal touches (small touches through the year, described below). They take effect at once and are remembered on that device, and nothing moves, buzzes or snows while your device's Reduce Motion is on. Not sure where a setting lives? Type it in the search box at the top of Settings.
 
 When you delete a show, a bar at the bottom offers **Undo** for a few seconds.
 
-**Seasonal touches** are small surprises tied to the calendar, all behind the one switch and all off while Reduce Motion is on: snow (1 December to 31 January), a fireworks burst when you first open the app on New Year's Day, hearts when you give a top rating during Valentine's week (8 to 14 February), an orange tint on King's Day (27 April), a hidden egg at the bottom of You → Profile around Easter, wristband-shaped confetti when you add or attend a festival from June to August, a spooky tint and an occasional bat from 25 to 31 October, and a greeting on 5 December.
+**Seasonal touches** are small surprises tied to the calendar, all behind the one switch and all off while Reduce Motion is on: snow (1 December to 31 January), a fireworks burst when you first open the app on New Year's Day, hearts when you give a top rating during Valentine's week (8 to 14 February), an orange tint on King's Day (27 April), a hidden egg at the bottom of Settings → Profile around Easter, wristband-shaped confetti when you add or attend a festival from June to August, a spooky tint and an occasional bat from 25 to 31 October, and a greeting on 5 December.
 
-To see which touches are on right now and which come next, open **Seasons** in You → Look → Fun & motion. Every season is listed with its dates, **ACTIVE NOW** when it is on, when it starts next, its own switch and a **Preview** button that plays it for a few seconds; one switch at the top turns them all off. Previews are off while Reduce Motion is on, and the switches are saved on that device only.
+To see which touches are on right now and which come next, open **Seasons** in Settings → Look → Fun & motion. Every season is listed with its dates, **ACTIVE NOW** when it is on, when it starts next, its own switch and a **Preview** button that plays it for a few seconds; one switch at the top turns them all off. Previews are off while Reduce Motion is on, and the switches are saved on that device only.
 
-The first tab, **Profile**, starts with your account: tap the **…** button for your name and initials, your optional **Birthday** (the pen button) and logging out. Under it are the settings search and quick links. Day and month are enough; the year is optional. On the day the title wears a party hat and you get a burst of confetti. The birthday is stored with your other settings, so it is part of your complete backup and is removed by **Delete all data**.
+The first tab, **Profile**, starts with your account: tap the **…** button for your name and initials, your optional **Birthday** (the pen button) and logging out. Under it are your numbers and quick links. Day and month are enough; the year is optional. On the day the title wears a party hat and you get a burst of confetti. The birthday is stored with your other settings, so it is part of your complete backup and is removed by **Delete all data**.
 
-**Links** connects settracker to Spotify and decides which sites the app may consult for shows and times. **Data** shows what is stored on your device and holds backup, import, export and Delete all data. **Profile** shows who is signed in and is where you sign out. Changes to settings are kept when you tap **Save**; the Fun & motion and Seasons switches take effect at once.
+**Links** connects settracker to Spotify and decides which sites the app may consult for shows and times. **Data** holds sync, photos, backups, the spreadsheet, import and saved tickets, a note on privacy, and **Delete all data** under **Advanced**. **Profile** shows who is signed in and is where you sign out. Changes to settings are kept when you tap **Save**; the Fun & motion and Seasons switches take effect at once.
 
 <br clear="all">
 

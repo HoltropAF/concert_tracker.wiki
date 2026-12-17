@@ -91,7 +91,7 @@ If a change breaks something, [[Troubleshooting]] covers a broken deploy, a cras
 
 ## Previewing seasonal touches
 
-The seasonal touches (snow, fireworks, hearts, the Halloween bat and so on) only play in their own date window. To see one at any time, open the app with `?season=halloween` (or `snow`, `newyear`, `valentine`, `kingsday`, `easter`, `summer`, `sinterklaas` or `birthday`) added to the address; nothing is stored. Inside the app, **You → Look → Fun & motion → Seasons** has a Preview button for each one. Nothing plays while Reduce Motion is on.
+The seasonal touches (snow, fireworks, hearts, the Halloween bat and so on) only play in their own date window. To see one at any time, open the app with `?season=halloween` (or `snow`, `newyear`, `valentine`, `kingsday`, `easter`, `summer`, `sinterklaas` or `birthday`) added to the address; nothing is stored. Inside the app, **Settings → Look → Fun & motion → Seasons** has a Preview button for each one. Nothing plays while Reduce Motion is on.
 
 ## Branches and releases (for maintainers)
 

@@ -4,7 +4,7 @@ The first half of this page is for everyone. The second half only applies if you
 
 **The sign-in email never arrived.** Check your spam folder first, and make sure the address was typed correctly. If you asked for several links in a row, wait a while before trying again; only a few emails can be sent per hour.
 
-**A show I added isn't in the list.** It is most likely there, just not where you're looking. A show with a date in the future sits in the Upcoming section at the top, apart from past shows. If it really is missing, the form was probably closed before tapping **Save**.
+**A show I added isn't in the list.** It is most likely there, just not where you're looking. A show with a date in the future is behind the **Upcoming** button, apart from past shows. If it really is missing, the form was probably closed before tapping **Save**.
 
 **An artist shows up twice.** The name was typed slightly differently in two shows, for example `nick cave` and `Nick Cave`. Open each of the two entries under Library → Artists to see which shows belong to it, then edit the shows with the wrong spelling. Once the names match, the entries merge by themselves.
 
@@ -30,4 +30,4 @@ The first half of this page is for everyone. The second half only applies if you
 
 **I edited the code and now it won't start.** The browser can usually tell you what's wrong. Open the app on a computer, press **F12** (or Cmd + Option + I on a Mac) and click the **Console** tab. Errors are shown in red and usually name a file and a line number; a missing comma, bracket or quote mark is the usual culprit. If you can't find it, put the file back the way it was with `git restore` followed by the file's name, for example `git restore src/components/ConcertTracker.jsx`.
 
-**I lost my data.** A paused project keeps everything, but a deleted one is gone for good. If you have a complete backup, put it back under You → Data → Backup & import, with **Restore** under Complete backup. This is the reason to make one now and then; see [[Using the app]].
+**I lost my data.** A paused project keeps everything, but a deleted one is gone for good. If you have a complete backup, put it back under Settings → Data → **Restore a backup**. This is the reason to make one now and then; see [[Using the app]].
