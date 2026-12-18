@@ -6,9 +6,9 @@ This page covers the things you'll do most: adding shows and festivals, and find
 
 Everything starts with the round **+** button (**1**) at the bottom right of the Shows tab. The compass (**2**) in the middle of the bottom bar is Home. Every button in the bar works from anywhere, also from inside a show; tap the tab you are on to go back to its start.
 
-<img src="images/how-add-choice.png" align="left" hspace="14" width="230" alt="The Add a show screen: 1 marks the show type row, 2 marks the three choices I was there, I'm going and Want to go">
+<img src="images/how-add-choice.png" align="left" hspace="14" width="230" alt="The Add a show screen: 1 marks the show type row, 2 marks the three choices Want to go, I have tickets and I went">
 
-The next screen asks two things. First pick the kind of show (**1**): a concert, an online show or a festival. Then say where it stands (**2**). **I was there** is for a show you've already seen, **I'm going** for one you have a ticket for, and **Want to go** for your wishlist.
+The next screen asks two things. First pick the kind of show (**1**): a concert, an online show or a festival. Then say where it stands (**2**). **Want to go** is for your wishlist, **I have tickets** for one you have a ticket for, and **I went** for a show you've already seen. A show then walks three steps, shown in a small strip at the top of its page: Want to go, Tickets, Went.
 
 Then you get the form. Type the artist (**1**), then the date, venue, city and country; those are the only things the app needs. If the show is on setlist.fm, you can skip most of the typing: paste its link into the box under the date (**2**) and tap **Fill**, and the app fills in the details and the setlist for you.
 
@@ -30,7 +30,7 @@ To change a show later, tap it to open it and then tap **Edit** at the top right
 
 On **Add a show**, **Import from an AI** helps when your concerts live in a list, a spreadsheet or your memory. The app gives you a ready-made prompt: copy it, give it to an AI together with your list, and paste the answer into the box. The app sends nothing anywhere.
 
-It works in four small steps (**copy the prompt**, **paste the answer**, **choose what the shows are**: **I was there**, **I'm going** or **Want to go**, then **check and save**). **Check the list** shows a preview: what is ready, what is already in your log (left out unless you tick the box) and which lines need a fix, with the reason. Nothing is saved until you tap **Save**.
+It works in four small steps (**copy the prompt**, **paste the answer**, **choose what the shows are**: **Want to go**, **I have tickets** or **I went**, then **check and save**). **Check the list** shows a preview: what is ready, what is already in your log (left out unless you tick the box) and which lines need a fix, with the reason. Nothing is saved until you tap **Save**.
 
 The format is one show per line, fields separated by `|`:
 

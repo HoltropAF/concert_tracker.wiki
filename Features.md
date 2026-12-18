@@ -58,7 +58,7 @@ From then on you can link the songs in your setlists to their Spotify versions, 
 
 ## Shows you're going to
 
-<img src="images/upcoming.png" align="right" hspace="14" width="330" alt="An upcoming show. a: the General tab with 1 the four tabs, 2 Edit plans, 3 the Ready to go checklist. b: the Timetable tab with the times and, below them, the places to find or enter them">
+<img src="images/upcoming.png" align="right" hspace="14" width="330" alt="An upcoming show. a: the General tab with 1 the four tabs, 2 the pencil that adds to Your evening, 3 the faces of the people you go with, under the steps strip Want to go, Tickets, Went. b: the Timetable tab with the times">
 
 A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night, spread over four tabs.
 
@@ -75,7 +75,11 @@ On the day itself, a floating **Today** button appears. It opens a panel for ton
 
 <img src="images/discover.png" align="right" hspace="14" width="210" alt="Discover upcoming shows: 1 the search fields, 2 the Find upcoming shows button, 3 Review show on a result">
 
-Shows you only hope to go to are saved as **Want to go**. They need just an artist and whatever else you already know, and they skip everything that doesn't exist yet. The app keeps an eye on them: when it finds new details, such as a date or a venue, it shows a notice on that show, and nothing changes until you accept it. Once you have a ticket, the show becomes an upcoming one.
+<img src="images/want-to-go.png" align="right" hspace="14" width="230" alt="A Want to go show: the steps strip, a Tickets box and a Decide box, and the buttons I got tickets and Not going">
+
+Shows you only hope to go to are saved as **Want to go**. They need just an artist and whatever else you already know, and they skip everything that doesn't exist yet. The app keeps an eye on them: when it finds new details, such as a date or a venue, it shows a notice on that show, and nothing changes until you accept it. The page is two soft boxes: **Tickets** (on sale, buy at, price, ticket options, and **Advanced** for missing details, sources and updates) and **Decide** (going with, budget, notes). Tap a row to change it. **I got tickets** moves the show on; **Not going** asks first, then removes it.
+
+On the Tickets page the evening counts down the days, **Take with you** appears the day before, and **I went** shows up from 23:00 on the day. The people you go with sit as small faces beside the title (or "just me"). **Your evening** has a small pencil to add a stop (Leave home, Dinner, VIP entry …) or to pick a row from the timetable.
 
 To find shows you don't know about yet, tap the round **+** on the Shows tab and choose **Discover upcoming shows**. Search by artist, venue or city and the app lists what Ticketmaster and MOJO have, with the date, the venue and whether tickets are on sale. **Review show** adds one to your log, and **Copy invite** gives you a short message to send to a friend. settracker doesn't sell tickets; the link under each result opens the seller.
 
