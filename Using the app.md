@@ -4,7 +4,7 @@ This page covers the things you'll do most: adding shows and festivals, and find
 
 <img src="images/how-add-button.jpg" align="right" hspace="14" width="230" alt="The Shows tab with 1 the round plus button at the bottom right, which adds a show, and 2 the compass in the middle of the bottom bar, which opens Home">
 
-Everything starts with the round **+** button (**1**) at the bottom right of the Shows tab. The compass (**2**) in the middle of the bottom bar is Home.
+Everything starts with the round **+** button (**1**) at the bottom right of the Shows tab. The compass (**2**) in the middle of the bottom bar is Home. Every button in the bar works from anywhere, also from inside a show; tap the tab you are on to go back to its start.
 
 <img src="images/how-add-choice.png" align="left" hspace="14" width="230" alt="The Add a show screen: 1 marks the show type row, 2 marks the three choices I was there, I'm going and Want to go">
 
