@@ -58,14 +58,16 @@ From then on you can link the songs in your setlists to their Spotify versions, 
 
 ## Shows you're going to
 
-<img src="images/upcoming.png" align="right" hspace="14" width="330" alt="An upcoming show. a: the General tab with 1 the four tabs, 2 the pencil that adds to Your evening, 3 the faces of the people you go with, under the steps strip Want to go, Tickets, Went. b: the Timetable tab with the times">
+<img src="images/upcoming.png" align="right" hspace="14" width="330" alt="An upcoming show. a: the General tab with 1 the tabs, 2 the pencil that adds to Your evening, 3 the faces of the people you go with, under the steps strip Want to go, Tickets, Went. b: the Timetable tab with the times">
 
-A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night, spread over four tabs.
+A show you have a ticket for looks different from one you've already seen. Instead of a rating and a setlist, it gives you what you need before and on the night, spread over a few tabs.
 
-**General** (panel **a**) is your plan: where and when you meet, a link that opens directions to the venue, who you're going with, and **Ready to go?**, a checklist for the things you don't want to forget. **Timetable** (panel **b**) holds the times of the evening: doors, show start, expected end and a VIP start. If you don't need the VIP row, switch it off under Settings → Shows → **Show day**, or for a single show. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
+**General** (panel **a**) is your plan: **Your evening** with where and when you meet, a link that opens directions to the venue and the times of the night, and the faces of who you're going with. **Timetable** (panel **b**) holds the times of the evening: doors, show start, expected end and a VIP start. If you don't need the VIP row, switch it off under Settings → Shows → **Show day**, or for a single show. The app can look these up on Ticketmaster, MOJO and the venue's own website and shows what each one says, or you type them in yourself. From there you can also add the show to your phone's calendar.
 
 
-**Tickets** is where your ticket lives. You can save a PDF or image of it, with a link and a note for finding it again. Ticket files stay on the device you added them on. **Costs** shows what the night is costing you so far.
+<img src="images/tickets.png" align="left" hspace="14" width="230" alt="The Tickets tab: a Your ticket box with type, price, seller, order number and seat map, and a box that says where your ticket is">
+
+**Tickets** is where your ticket lives. **Your ticket** lists the type and block, price, where you bought it, the order number and a seat map picture you add yourself; tap a row to change it. **Where your ticket is** holds a PDF or photo, a link, or the name of the app it is in. Ticket files and the seat map stay on the device you added them on. While the ticket is your only cost there is no **Costs** tab; add more with **Other costs**. **Costs** then shows the total with a coloured bar for tickets, merch, travel and the rest, and what is left of your budget.
 
 On the day itself, a floating **Today** button appears. It opens a panel for tonight's show with your ticket, your plan, your companions and your checklist, so everything is one tap away at the door. Afterwards the entry becomes a normal past show, ready for a rating, photos and the setlist.
 
