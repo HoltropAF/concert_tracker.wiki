@@ -30,7 +30,9 @@ To change a show later, tap it to open it and then tap **Edit** at the top right
 
 On **Add a show**, **Import from an AI** helps when your concerts live in a list, a spreadsheet or your memory. The app gives you a ready-made prompt: copy it, give it to an AI together with your list, and paste the answer into the box. The app sends nothing anywhere.
 
-It works in four small steps (**copy the prompt**, **paste the answer**, **choose what the shows are**: **Want to go**, **I have tickets** or **I went**, then **check and save**). **Check the list** shows a preview: what is ready, what is already in your log (left out unless you tick the box) and which lines need a fix, with the reason. Nothing is saved until you tap **Save**.
+It works in four small steps: **choose what the shows are** (**I went**, **I have tickets** or **Want to go**), **copy the prompt**, **paste the answer**, then **check and save**. The preview shows what is ready, what is already in your log (left out unless you tick the box) and which lines need a fix, with the reason. Nothing is saved until you tap **Save**.
+
+**Want to go** has its own prompt. Give the AI some artists, a tour post or a screenshot; artists without a date yet are kept, and if it knows when tickets go on sale, that time is saved with the show.
 
 The format is one show per line, fields separated by `|`:
 

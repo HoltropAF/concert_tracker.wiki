@@ -1,4 +1,4 @@
-This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends as four segments), the round compass button in the middle, which is Home (**all the music**), **Stats** (Year and Badges) and **Settings**. A round **+** floating at the bottom right of Shows adds a show. The other buttons have their names under them, and the bar follows your accent colour and theme, in dark and light. On Shows, one line under the title gives your number of shows and the days until the next one; tap it to open that show. Swipe left or right to move between the sections of Library and of Stats. If you just want to get started, [[Using the app]] shows how to add your first show.
+This page describes everything settracker can do. The app has a bar along the bottom: **Shows**, **Library** (Artists, Songs, Venues and Friends, in a purple bar across the top), the round compass button in the middle, which is Home (**all the music**), **Stats** (Year and Badges) and **Settings**. A round **+** floating at the bottom right of Shows adds a show. The other buttons have their names under them, and the bar follows your accent colour and theme, in dark and light. On Shows, one line under the title gives your number of shows and the days until the next one; tap it to open that show. Swipe left or right to move between the sections of Library and of Stats (on Venues, swipe above or below the map, since dragging on it moves the map). If you just want to get started, [[Using the app]] shows how to add your first show.
 
 ## Your shows
 
@@ -127,7 +127,7 @@ If the same person ended up in your log under two names, such as "Sophie" and "S
 
 ## Venues
 
-<img src="images/tab-venues.jpg" align="right" hspace="14" width="200" alt="Library with the Venues segment selected: venues visited, shown as pins on a map of north-west Europe">
+<img src="images/tab-venues.jpg" align="right" hspace="14" width="200" alt="Library with Venues selected in the purple bar: venues visited, shown as pins on a map of north-west Europe">
 
 **Venues** lists every place you've been and puts them on a map, with venues you'd still like to visit in their own colour. A venue's page shows how often you've been, what you've spent there, your average rating and how many artists you've seen, with a link that opens it in your maps app.
 
