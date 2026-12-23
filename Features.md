@@ -91,6 +91,12 @@ You can keep a wishlist of artists you still want to see and venues you still wa
 
 ## Photos, ratings and favourites
 
+<img src="images/card-icons.png" align="right" hspace="14" width="230" alt="The Shows page with small icons under the stars of each show">
+
+**Card icons** sit under the stars on the Shows page: your tags (such as Cried), ticket add-ons (barricade, VIP, soundcheck, hi-touch, send-off, early entry) and things the app notices itself (surprise song, live debut, online, abroad, festival, ticket sale). A card shows up to two; pick which when you edit, add or log a show. Under **Settings → Look → Tags & icons** you choose colourful or theme icons and make your own tags. Abroad needs a default country in your settings.
+
+<br clear="all">
+
 <img src="images/memories.png" align="left" hspace="14" width="210" alt="The Memories tab of the show editor: 1 Add a photo, 2 who you went with, 3 the rating, 4 notes">
 
 The **Memories** tab of a show you attended shows your notes, the song of the night and the song you cried at, and the Spotify playlist button. Frame a photo once for both shapes: a square and a wide box, each dragged on the whole picture. When you edit a show, the Memories tab holds what you'll want to look back on: one photo, who was there, your rating and your notes. A show without a photo of its own uses the artist's picture on its card. The photo appears on the show's card and at the top of its page. All your show photos together form the **Memories** wall, reachable from the camera icon on the Shows tab. Photos are private to your account, and a copy stays on your device so they show offline too.
