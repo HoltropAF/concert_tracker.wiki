@@ -10,11 +10,21 @@ Everything starts with the round **+** button (**1**) at the bottom right of the
 
 The next screen asks two things. First pick the kind of show (**1**): a concert, an online show or a festival. Then say where it stands (**2**). **Want to go** is for your wishlist, **I have tickets** for one you have a ticket for, and **I went** for a show you've already seen. A show then walks three steps, shown in a small strip at the top of its page: Want to go, Tickets, Went.
 
-Then you get the form. Type the artist (**1**), then the date, venue, city and country; those are the only things the app needs. If the show is on setlist.fm, you can skip most of the typing: paste its link into the box under the date (**2**) and tap **Fill**, and the app fills in the details and the setlist for you.
+<img src="images/how-add-steps.png" align="right" hspace="14" width="230" alt="Adding a concert: six numbered steps at the top, Who, Where, Night, Photo, Songs and Costs, with the Who step open">
 
-<img src="images/how-add-form.png" align="right" hspace="14" width="230" alt="The Add concert form: 1 the artist field, 2 the setlist.fm link box with the Fill button, 3 the four tabs, 4 the Save button">
+Then a concert is filled in a few short steps, with **Next** and **Back** at the bottom. You can tap any step at the top to jump to it, and **Save** works as soon as the required fields are there.
 
-Everything else is optional and spread over four tabs (**3**): **Overview** for the basics and who you went with, **Setlist** for the songs, **Memories** for photos and notes, and **Costs** for tickets and merch. Ticket costs can be split into several lines, for example a base ticket and a fan-club add-on, and the app adds them up. When you're done, tap **Save** (**4**).
+- **I went:** Who, Where, Night (rating, who you went with, tags, notes), Photo, Songs and Costs. Only the artist, date, venue, city and country are required.
+- **Want to go:** Who, Where and Sale. Only the artist is required.
+- **I have tickets:** Who, Where and Tickets (price, type, seat, a ticket file and who is going).
+
+Later you don't type things twice. **I got tickets** on a Want to go show, and **Log this show** after the night, open the same steps with **Already filled in** at the top.
+
+For the setlist, the **Songs** step walks you through it: search on setlist.fm, copy the link of the right show, paste it and tap **Import**. You can also add songs yourself.
+
+A photo is framed on the whole picture: tap **Square** (lists, ATF and Memories) or **Wide** (the show page), then drag the frame.
+
+Festivals are still filled in on one form with tabs.
 
 As you type an artist or friend, the app suggests names you've used before. Picking the suggestion keeps your lists free of duplicates.
 
