@@ -97,13 +97,13 @@ You can keep a wishlist of artists you still want to see and venues you still wa
 
 <br clear="all">
 
-<img src="images/memories.png" align="left" hspace="14" width="210" alt="The Memories tab of the show editor: 1 Add a photo, 2 who you went with, 3 the rating, 4 notes">
+<img src="images/memories.png" align="left" hspace="14" width="210" alt="The Night step when editing a past show: 1 the rating, 2 who you went with, 3 notes">
 
-The **Memories** tab of a show you attended shows your notes, the song of the night and the song you cried at, and the Spotify playlist button. Frame a photo once for both shapes: a square and a wide box, each dragged on the whole picture. When you edit a show, the Memories tab holds what you'll want to look back on: one photo, who was there, your rating and your notes. A show without a photo of its own uses the artist's picture on its card. The photo appears on the show's card and at the top of its page. All your show photos together form the **Memories** wall, reachable from the camera icon on the Shows tab. Photos are private to your account, and a copy stays on your device so they show offline too.
+The **Memories** tab of a show you attended shows your notes, the song of the night and the song you cried at, and the Spotify playlist button. Frame a photo once for both shapes: a square and a wide box, each dragged on the whole picture. **Edit** on a past show walks the same six steps as adding one (Who, Where, Night, Photo, Songs, Costs); tap a step to jump to it and save from any of them. Who was there, your rating and your notes are on **Night**, the photo on **Photo**. A show without a photo of its own uses the artist's picture on its card. The photo appears on the show's card and at the top of its page. All your show photos together form the **Memories** wall, reachable from the camera icon on the Shows tab. Photos are private to your account, and a copy stays on your device so they show offline too.
 
-Ratings start at five stars; you can switch to ten in Settings → Shows and your existing ratings are converted. For the nights that deserve more than a rating there is the **all-time favourite**, ATF for short: mark it at the bottom of the show's Overview tab, and the **ATF** button among the year filters shows only those.
+Ratings start at five stars; you can switch to ten in Settings → Shows and your existing ratings are converted. For the nights that deserve more than a rating there is the **all-time favourite**, ATF for short: mark it under **Tags** on the **Night** step, and the **ATF** button among the year filters shows only those.
 
-<img src="images/favourite-tags.png" align="right" hspace="14" width="210" alt="The bottom of the Overview tab in the show editor: 1 the Tags dropdown, 2 the all-time favourite button, switched on">
+<img src="images/favourite-tags.png" align="right" hspace="14" width="300" alt="The Tags card on the Night step: 1 a tag, 2 the all-time favourite button">
 
 **Tags** are free labels for anything else you want to find again. The app comes with one, **Cried**, and you can add your own, such as "front row" or "birthday". Next to tags, each show has fixed labels for genre, subgenre, language, venue size and the kind of ticket you had. You pick each from a list, and the lists are yours to change in Settings.
 
@@ -145,9 +145,9 @@ There is room for the practical notes you'll want next time: parking, public tra
 
 ## Costs and stats
 
-<img src="images/costs-edit.png" align="left" hspace="14" width="200" alt="The Costs tab of the show editor: 1 ticket type and add-ons, 2 a ticket price line, 3 a merch line, 4 Add cost">
+<img src="images/costs-edit.png" align="left" hspace="14" width="200" alt="The Costs step: 1 ticket type and add-ons, 2 the tickets line, 3 the merch line, 4 add another cost">
 
-On a show's **Costs** tab you record what kind of ticket you had and what it cost. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
+On the **Costs** step, when you add or edit a show, you record what kind of ticket you had and what it cost; tap the tickets or merch line to change its amounts. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
 
 **Home** (the compass) is **all the music**: one line with your concerts, festivals and the days until your next show, and one plot with your shows above and your spending below. **All** shows it per year and a year shows it per month; swipe to move between them. **ATF** shows your all-time favourites as a ranking with number 1 on top, each with a gold, silver, bronze or plain number, its photo, tour name and year; the pen picks up to five and moves each one up or down. Under the plot are shortcuts to add a show, log last night, open your library and finish shows that miss a setlist, rating or photo.
 
