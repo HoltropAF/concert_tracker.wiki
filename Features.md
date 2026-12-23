@@ -143,7 +143,7 @@ There is room for the practical notes you'll want next time: parking, public tra
 
 On a show's **Costs** tab you record what kind of ticket you had and what it cost. A ticket can have several lines, such as the ticket itself, a fee and an add-on, and the app adds them up. Merch works the same way, and anything else, like travel or a hotel, goes under other costs. The show's **Financial** tab then gives you the total, the cost per song, and a one-line verdict that sets the price against your rating.
 
-**Home** (the compass) is **all the music**: one line with your concerts, festivals and the days until your next show, and one plot with your shows above and your spending below. **All** shows it per year and a year shows it per month; swipe to move between them. **ATF** shows your all-time favourites as a ranking with number 1 on top; the pen picks up to five and moves each one up or down. Under the plot are shortcuts to add a show, log last night, open your library and finish shows that miss a setlist, rating or photo.
+**Home** (the compass) is **all the music**: one line with your concerts, festivals and the days until your next show, and one plot with your shows above and your spending below. **All** shows it per year and a year shows it per month; swipe to move between them. **ATF** shows your all-time favourites as a ranking with number 1 on top, each with a gold, silver, bronze or plain number, its photo, tour name and year; the pen picks up to five and moves each one up or down. Under the plot are shortcuts to add a show, log last night, open your library and finish shows that miss a setlist, rating or photo.
 
 <br clear="all">
 
