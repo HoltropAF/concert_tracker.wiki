@@ -93,7 +93,7 @@ You can keep a wishlist of artists you still want to see and venues you still wa
 
 <img src="images/card-icons.png" align="right" hspace="14" width="230" alt="The Shows page with small icons under the stars of each show">
 
-**Card icons** sit under the stars on the Shows page: your tags (such as Cried), ticket add-ons (barricade, VIP, soundcheck, hi-touch, send-off, early entry) and things the app notices itself (surprise song, live debut, online, abroad, festival, ticket sale). A card shows up to two; pick which when you edit, add or log a show. Under **Settings → Look → Tags & icons** you choose colourful or theme icons and make your own tags. Abroad needs a default country in your settings.
+**Card icons** sit under the stars on the Shows page: your tags (such as Cried), ticket add-ons (barricade, VIP, soundcheck, hi-touch, send-off, early entry) and things the app notices itself (surprise song, live debut, online, abroad, festival, ticket sale). A card shows up to two; pick which when you edit, add or log a show. Barricade is always one of the choices; picking it also ticks the add-on on your ticket. Under **Settings → Look → Tags & icons** you choose colourful or theme icons and make your own tags. Abroad needs a default country in your settings.
 
 <br clear="all">
 
